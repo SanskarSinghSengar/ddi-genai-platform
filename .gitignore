@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+node_modules/
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets, caches, model weights, and generated artifacts
+data/raw/**
+data/interim/**
+data/processed/**
+data/external/**
+data/cache/**
+artifacts/**
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+!artifacts/checkpoints/.gitkeep
+!artifacts/data_audit/.gitkeep
+!artifacts/experiments/.gitkeep
+!artifacts/experiments/
+artifacts/experiments/*
+!artifacts/experiments/.gitkeep
+!artifacts/experiments/baseline/
+artifacts/experiments/baseline/*
+!artifacts/experiments/baseline/.gitkeep
+!artifacts/reports/.gitkeep
+
+# Editors and operating systems
+.idea/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db

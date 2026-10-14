@@ -1,0 +1,14 @@
+[project]
+name = "ddi-genai-platform"
+seed = 42
+
+[runtime]
+device = "auto"
+
+[logging]
+level = "INFO"
+format = "json"
+
+[paths]
+data = "data"
+artifacts = "artifacts"

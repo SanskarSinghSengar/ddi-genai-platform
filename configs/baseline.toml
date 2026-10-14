@@ -1,0 +1,22 @@
+[paths]
+train_csv = "data/raw/train.csv"
+output_dir = "artifacts/experiments/baseline"
+
+[validation]
+seed = 42
+n_splits = 5
+validation_fold = 0
+
+[features]
+ngram_min = 2
+ngram_max = 4
+max_features = 12000
+min_df = 3
+
+[models]
+logistic_c = 1.0
+ridge_alpha = 1.0
+max_iter = 150
+tolerance = 0.001
+ridge_max_iter = 100
+ridge_tolerance = 0.001
