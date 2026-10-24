@@ -1,0 +1,38 @@
+{
+  "status": "running",
+  "created_utc": "2026-10-23T21:51:02.786542+00:00",
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "rows": 15284,
+  "seed": 42,
+  "outer_split": "ddi-pair-fold-v1, seed 42, unordered raw-SMILES pair",
+  "models": {
+    "fingerprint_logistic": {
+      "estimator": "SGDClassifier(loss=log_loss, L2)",
+      "max_iter": 35,
+      "alpha": 0.0001,
+      "class_weight": "balanced per target"
+    },
+    "fingerprint_mlp": {
+      "hidden": [
+        384,
+        192
+      ],
+      "dropout": [
+        0.25,
+        0.15
+      ],
+      "optimizer": "AdamW(lr=0.0007, wd=0.0001)",
+      "early_stopping": "inner grouped stop split; validation total loss; patience=6",
+      "refit": "outer-train for selected epoch count"
+    }
+  },
+  "features": "Morgan+MACCS+physchem symmetric pair blocks [a+b, abs(a-b), a*b]",
+  "device": "cuda",
+  "runtime": {
+    "python": "3.11.16",
+    "pytorch": "2.11.0+cu130",
+    "sklearn": "1.9.1",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "folds": []
+}

@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "created_utc": "2026-10-23T21:55:58.254773+00:00",
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "rows": 15284,
+  "seed": 42,
+  "outer_split": "ddi-pair-fold-v1, seed 42, unordered raw-SMILES pair",
+  "models": {
+    "fingerprint_logistic": {
+      "estimator": "linear multinomial logistic severity head plus 50 independent logistic binary heads",
+      "optimizer": "AdamW(lr=0.0007, wd=0.0001)",
+      "early_stopping": "inner grouped stop split; validation total loss; patience=6",
+      "refit": "outer-train for selected epoch count"
+    },
+    "fingerprint_mlp": {
+      "hidden": [
+        384,
+        192
+      ],
+      "dropout": [
+        0.25,
+        0.15
+      ],
+      "optimizer": "AdamW(lr=0.0007, wd=0.0001)",
+      "early_stopping": "inner grouped stop split; validation total loss; patience=6",
+      "refit": "outer-train for selected epoch count"
+    }
+  },
+  "features": "Morgan+MACCS+physchem symmetric pair blocks [a+b, abs(a-b), a*b]",
+  "device": "cuda",
+  "runtime": {
+    "python": "3.11.16",
+    "pytorch": "2.11.0+cu130",
+    "sklearn": "1.9.1",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train_rows": 12222,
+      "validation_rows": 3062,
+      "fingerprint_logistic_selected_epoch": 18,
+      "fingerprint_logistic_duration_seconds": 38.203049700008705,
+      "fingerprint_mlp_selected_epoch": 9,
+      "fingerprint_mlp_duration_seconds": 26.610868599964306,
+      "duration_seconds": 64.81815659999847
+    },
+    {
+      "fold": 1,
+      "train_rows": 12290,
+      "validation_rows": 2994,
+      "fingerprint_logistic_selected_epoch": 15,
+      "fingerprint_logistic_duration_seconds": 26.483580700005405,
+      "fingerprint_mlp_selected_epoch": 5,
+      "fingerprint_mlp_duration_seconds": 17.29632990004029,
+      "duration_seconds": 43.78470279998146
+    },
+    {
+      "fold": 2,
+      "train_rows": 12223,
+      "validation_rows": 3061,
+      "fingerprint_logistic_selected_epoch": 33,
+      "fingerprint_logistic_duration_seconds": 50.18102400004864,
+      "fingerprint_mlp_selected_epoch": 10,
+      "fingerprint_mlp_duration_seconds": 26.733828800031915,
+      "duration_seconds": 76.91905540006701
+    },
+    {
+      "fold": 3,
+      "train_rows": 12175,
+      "validation_rows": 3109,
+      "fingerprint_logistic_selected_epoch": 14,
+      "fingerprint_logistic_duration_seconds": 27.600776999955997,
+      "fingerprint_mlp_selected_epoch": 9,
+      "fingerprint_mlp_duration_seconds": 25.552175200078636,
+      "duration_seconds": 53.156844299985096
+    },
+    {
+      "fold": 4,
+      "train_rows": 12226,
+      "validation_rows": 3058,
+      "fingerprint_logistic_selected_epoch": 20,
+      "fingerprint_logistic_duration_seconds": 32.49932130007073,
+      "fingerprint_mlp_selected_epoch": 10,
+      "fingerprint_mlp_duration_seconds": 26.946986899944022,
+      "duration_seconds": 59.45144680002704
+    }
+  ],
+  "total_seconds": 298.1302059000591
+}

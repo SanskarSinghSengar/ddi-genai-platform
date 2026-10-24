@@ -1,0 +1,62 @@
+{
+  "status": "running",
+  "model": "classical L2 SGD logistic-loss severity and one-vs-rest binary classifiers; positive-only masked SGD PRR regressors",
+  "seed": 42,
+  "created_utc": "2026-10-23T20:09:10.701639+00:00",
+  "dataset": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "rows": 15284,
+  "fold_protocol": "ddi-pair-fold-v1; seed 42; unordered raw-SMILES pair; outer folds 0..4",
+  "inner_protocol": "same seed-42 pair hashes; stop fold=(outer fold+1)%5; fixed estimators require no hyperparameter selection; final estimators fit all outer-training rows",
+  "feature_sets": {
+    "morgan": [
+      "morgan"
+    ],
+    "maccs": [
+      "maccs"
+    ],
+    "physchem": [
+      "descriptors"
+    ],
+    "fingerprints": [
+      "morgan",
+      "maccs"
+    ],
+    "all": [
+      "morgan",
+      "maccs",
+      "descriptors"
+    ]
+  },
+  "severity_configuration": {
+    "estimator": "SGDClassifier(log_loss)",
+    "penalty": "L2",
+    "alpha": 0.0001,
+    "max_iter": 100,
+    "tol": 0.001,
+    "class_weight": "balanced"
+  },
+  "binary_configuration": {
+    "estimator": "one SGDClassifier(log_loss) per target",
+    "penalty": "L2",
+    "alpha": 0.0001,
+    "max_iter": 100,
+    "tol": 0.001,
+    "class_weight": "balanced",
+    "threshold": 0.5
+  },
+  "prr_configuration": {
+    "estimator": "SGDRegressor(squared_error)",
+    "penalty": "L2",
+    "alpha": 0.0001,
+    "max_iter": 100,
+    "target": "positive-only log1p(PRR); fit-scope train mean/std; inverse with expm1 and clip at zero"
+  },
+  "runtime": {
+    "python": "3.11.16",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  },
+  "fold_results": [],
+  "feature_ablation_scope": "severity head only; fixed SGDClassifier estimator across feature subsets"
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "fold": 4,
+  "fit_rows": 12226,
+  "inner_selection_rows": 9164,
+  "inner_stop_rows": 3062,
+  "validation_rows": 3058,
+  "feature_dimension": 6678,
+  "descriptor_scaler_fit_scope": "unique drugs in outer-training pairs",
+  "threshold": 0.5,
+  "hyperparameter_tuning": "none; fixed documented estimators"
+}

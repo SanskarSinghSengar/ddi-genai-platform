@@ -1,67 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { DrugPicker } from './DrugPicker.jsx';
+import { formatProbabilityPercent } from './formatting.js';
 import './style.css';
 
 const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
-const PAGE_SIZE = Math.max(1, Math.min(100, Number(import.meta.env.VITE_CATALOG_PAGE_SIZE || 12)));
-
-function DrugPicker({ title, value, onSelect }) {
-  const [query, setQuery] = useState('');
-  const [items, setItems] = useState([]);
-  const [open, setOpen] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [page, setPage] = useState({ total: 0, has_more: false });
-  const [error, setError] = useState('');
-  useEffect(() => {
-    if (!open || value) return undefined;
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
-      setLoading(true); setError('');
-      try {
-        const response = await fetch(`${API}/drugs/search?q=${encodeURIComponent(query)}&limit=${PAGE_SIZE}&offset=0`, { signal: controller.signal });
-        const data = await response.json();
-        if (!response.ok) throw new Error(data.detail || 'Search failed');
-        setItems(data.items || []); setPage(data);
-      } catch (e) { if (e.name !== 'AbortError') setError(e.message || 'Could not reach the model service.'); }
-      finally { if (!controller.signal.aborted) setLoading(false); }
-    }, 300);
-    return () => { clearTimeout(timer); controller.abort(); };
-  }, [query, open, value]);
-  async function loadMore() {
-    setLoading(true); setError('');
-    try {
-      const response = await fetch(`${API}/drugs/search?q=${encodeURIComponent(query)}&limit=${PAGE_SIZE}&offset=${items.length}`);
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.detail || 'Could not load more results');
-      setItems(previous => [...previous, ...(data.items || [])]); setPage(data);
-    } catch (e) { setError(e.message || 'Could not load more results.'); }
-    finally { setLoading(false); }
-  }
-  async function useSmiles() {
-    setError('');
-    setLoading(true);
-    try {
-      const response = await fetch(`${API}/drugs/resolve`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ identifier: query }) });
-      const profile = await response.json();
-      if (!response.ok) throw new Error(profile.detail || 'Invalid SMILES');
-      onSelect({ ...profile, label: profile.display_name || 'Unknown compound' }); setOpen(false); setQuery('');
-    } catch (e) { setError(e.message); }
-    finally { setLoading(false); }
-  }
-  return <div className="picker">
-    <label>{title}</label>
-    <input aria-label={title} value={value ? (value.display_name || 'Unknown compound') : query} placeholder="Search compound name, molecule ID, or SMILES" onFocus={() => setOpen(true)} onChange={e => { onSelect(null); setQuery(e.target.value); setOpen(true); }} />
-    {error && <small className="error">{error}</small>}
-    {open && !value && <div className="options">
-      {loading && <p className="search-state">Searching the full structure catalogue…</p>}
-      {!loading && !error && items.length === 0 && <p className="search-state">No matching catalog structures. You can enter a valid SMILES below.</p>}
-      {items.map(item => <button type="button" key={item.drug_id} onClick={() => { onSelect({ ...item, label: item.display_name }); setQuery(''); setOpen(false); }}><b>{item.display_name || 'Unknown compound'}</b><span>{item.drug_id} · {item.smiles.slice(0, 110)}{item.smiles.length > 110 ? '…' : ''}</span></button>)}
-      {page.has_more && <button type="button" className="resolve-option" onClick={loadMore} disabled={loading}>Load more ({items.length} of {page.total})</button>}
-      {query && <button type="button" className="resolve-option" onClick={useSmiles} disabled={loading}><b>Use typed value as SMILES</b><span>Uncatalogued structures have no local pharmacology text or evidence.</span></button>}
-    </div>}
-    {value && <div className="selected"><b>{value.display_name || 'Unknown compound'}</b><span>{value.drug_id}</span><code>{value.smiles.slice(0, 110)}{value.smiles.length > 110 ? '…' : ''}</code><button onClick={() => { onSelect(null); setOpen(true); }}>Change</button></div>}
-  </div>;
-}
 
 function App() {
   const [a, setA] = useState(null), [b, setB] = useState(null);
@@ -114,7 +57,7 @@ function App() {
         <article className="card"><p className="eyebrow">MODEL TRANSPARENCY</p><h3>How to read these estimates</h3><p>{prediction.explainability.description}</p><p>Uncertainty indicator: <b>{(prediction.explainability.severity_uncertainty * 100).toFixed(1)}%</b> (1 minus the largest class score; not calibrated).</p><p className="muted">Reference validation: severity F1 {info?.reference_oof_metrics?.severity_macro_f1?.toFixed(3) ?? '—'} on grouped five-fold OOF. These are not test-set metrics.</p></article>
       </div>
       <article className="card"><div className="section-heading"><div><p className="eyebrow">50 BINARY MODEL OUTPUTS</p><h3>Side-effect estimates</h3></div><select aria-label="Filter effects" value={filter} onChange={e => setFilter(e.target.value)}><option value="all">All 50</option><option value="predicted">Predicted present</option><option value="high">Score ≥ 0.5</option></select></div>
-        <div className="table-wrap"><table><thead><tr><th>Event</th><th>Model score</th><th>Threshold output</th><th>Paired PRR estimate</th></tr></thead><tbody>{effects.map(event => { const prr = prediction.prr.find(p => p.name === event.name); return <tr key={event.name}><td>{event.name.replaceAll('_', ' ')}</td><td>{(event.probability * 100).toFixed(1)}%</td><td><span className={event.present ? 'pill yes' : 'pill'}>{event.present ? '1 · flagged' : '0 · not flagged'}</span></td><td>{prr ? prr.value.toFixed(3) : '—'}</td></tr>; })}</tbody></table></div><p className="footnote">Binary labels use the model’s fixed 0.5 threshold. PRR is a reporting-ratio estimate, not a probability or individual risk.</p>
+        <div className="table-wrap"><table><thead><tr><th>Event</th><th>Model score</th><th>Threshold output</th><th>Paired PRR estimate</th></tr></thead><tbody>{effects.map(event => { const prr = prediction.prr.find(p => p.name === event.name); return <tr key={event.name}><td>{event.name.replaceAll('_', ' ')}</td><td>{formatProbabilityPercent(event.probability)}</td><td><span className={event.present ? 'pill yes' : 'pill'}>{event.present ? '1 · flagged' : '0 · not flagged'}</span></td><td>{prr ? prr.value.toFixed(3) : '—'}</td></tr>; })}</tbody></table></div><p className="footnote">Binary labels use the model’s fixed 0.5 threshold. PRR is a reporting-ratio estimate, not a probability or individual risk.</p>
       </article>
       <article className="card"><p className="eyebrow">50 REGRESSION OUTPUTS</p><h3>PRR estimates</h3><div className="table-wrap"><table><thead><tr><th>Event</th><th>Predicted PRR</th></tr></thead><tbody>{prediction.prr.map(item => <tr key={item.name}><td>{item.name.replaceAll('_', ' ')}</td><td>{item.value.toFixed(4)}</td></tr>)}</tbody></table></div></article>
       <div className="top-grid">

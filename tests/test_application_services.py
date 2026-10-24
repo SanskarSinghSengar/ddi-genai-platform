@@ -3,17 +3,51 @@ from __future__ import annotations
 import csv
 import hashlib
 import importlib.util
+import io
+import json
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest.mock import patch
 
 from ddi_platform.application.catalog import DRUG_TEXT_FIELDS, DrugCatalog, canonicalize_smiles
 from ddi_platform.application.name_resolver import PubChemNameResolver
+from ddi_platform.application.name_selection import choose_display_name, fallback_label
+from ddi_platform.application import explanation
 from ddi_platform.application.explanation import local_summary, validate_citations
 from ddi_platform.application.rag import EvidenceChunk, EvidenceIndex
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+class NameSelectionTests(unittest.TestCase):
+    def test_explicit_inn_synonym_precedes_pubchem_title(self) -> None:
+        choice = choose_display_name(
+            "Lidocaine",
+            ["Lignocaine [INN]", "Xylocaine"],
+        )
+        self.assertEqual((choice.name, choice.kind), ("Lignocaine", "common_generic"))
+
+    def test_readable_pubchem_title_is_the_second_choice(self) -> None:
+        choice = choose_display_name("Lidocaine", ["Xylocaine"])
+        self.assertEqual((choice.name, choice.kind), ("Lidocaine", "pubchem_title"))
+
+    def test_systematic_title_is_rejected_and_fallback_uses_molecule_id(self) -> None:
+        choice = choose_display_name("2-(Diethylamino)-N-(2,6-dimethylphenyl)acetamide")
+        self.assertIsNone(choice.name)
+        self.assertEqual(fallback_label("mol-ab12"), "Unresolved compound · mol-ab12")
+
+
+class BinaryProbabilityTests(unittest.TestCase):
+    def test_binary_head_logits_are_sigmoided_once_and_thresholded_as_probabilities(self) -> None:
+        import torch
+        from ddi_platform.application.predictor import DDIModelService
+
+        logits = torch.tensor([-4.0, 0.0, 4.0])
+        probabilities = DDIModelService._binary_probabilities(logits)
+        torch.testing.assert_close(probabilities, torch.sigmoid(logits))
+        self.assertEqual((probabilities >= 0.5).tolist(), [False, True, True])
 
 
 class CatalogTests(unittest.TestCase):
@@ -74,25 +108,41 @@ class CatalogTests(unittest.TestCase):
             catalog = DrugCatalog(self._write_small_catalog(Path(directory) / "train.csv"))
             profile = catalog.resolve("CCO")
             resolver = PubChemNameResolver(Path(directory) / "names.json")
-            resolver._fetch_candidates = lambda kind, value: [702]  # type: ignore[method-assign]
             calls = []
 
-            def properties(cid):
-                calls.append(cid)
-                return {"SMILES": "OCC", "IUPACName": "ethanol"}
+            def properties(smiles):
+                calls.append(smiles)
+                return [{"CID": 702, "SMILES": "OCC", "IUPACName": "ethanol"}]
 
-            resolver._candidate_properties = properties  # type: ignore[method-assign]
+            resolver._properties_for_smiles = properties  # type: ignore[method-assign]
             name, cid = resolver.resolve_profile(profile)
             self.assertEqual((name, cid), ("ethanol", 702))
-            catalog.attach_name(profile.smiles, name, cid)
-            self.assertEqual(catalog.search("ETHANOL")["items"][0]["display_name"], "ethanol")
+            catalog.attach_name(profile.smiles, name, cid, verified_smiles="OCC",
+                                selection_name="Ethanol", name_kind="pubchem_title")
+            self.assertEqual(catalog.search("ETHANOL")["items"][0]["display_name"], "Ethanol")
+            self.assertTrue(catalog.search("ETHANOL")["items"][0]["name_verified"])
+            self.assertEqual(catalog.get(profile.drug_id).smiles, "CCO")
             self.assertEqual(resolver.resolve_profile(profile), ("ethanol", 702))
-            self.assertEqual(calls, [702])
+            self.assertEqual(calls, ["CCO"])
+
+            resolver.cache[canonicalize_smiles("CCO")].update({
+                "selection_name": "Ethanol", "pubchem_title": "Ethanol",
+                "name_selection_status": "pubchem_title",
+            })
+            resolver._persist()
+            restored = DrugCatalog(self._write_small_catalog(Path(directory) / "train.csv"))
+            self.assertEqual(resolver.apply_cached_names(restored), 1)
+            self.assertEqual(restored.search("ethanol")["items"][0]["display_name"], "Ethanol")
 
             other = PubChemNameResolver(Path(directory) / "negative.json")
-            other._fetch_candidates = lambda kind, value: [702]  # type: ignore[method-assign]
-            other._candidate_properties = lambda cid: {"SMILES": "CCN", "IUPACName": "ethylamine"}  # type: ignore[method-assign]
+            other._properties_for_smiles = lambda smiles: [  # type: ignore[method-assign]
+                {"CID": 702, "SMILES": "CCN", "IUPACName": "ethylamine"}
+            ]
             self.assertEqual(other.resolve_profile(profile), (None, None))
+
+            # A name cannot be attached from a candidate with a different structure.
+            catalog.attach_name(profile.smiles, "wrong compound", 703, verified_smiles="CCN")
+            self.assertEqual(catalog.get(profile.drug_id).display_name, "Ethanol")
 
     @staticmethod
     def _write_small_catalog(path: Path) -> Path:
@@ -131,8 +181,102 @@ class EvidenceTests(unittest.TestCase):
             self.assertTrue(restored.search(["a"], "interaction warning"))
 
 
+class ExplanationProviderTests(unittest.TestCase):
+    evidence = [{"source": "test", "title": "Warning", "section": "Warning",
+                 "url_or_identifier": "source-1", "text": "Verified evidence excerpt."}]
+
+    @staticmethod
+    def _http_error(status: int, code: str, message: str) -> urllib.error.HTTPError:
+        body = json.dumps({"error": {"code": code, "message": message}}).encode()
+        return urllib.error.HTTPError("https://provider.invalid/chat/completions", status,
+                                      "provider error", {}, io.BytesIO(body))
+
+    @staticmethod
+    def _response(content: str) -> io.BytesIO:
+        envelope = {"choices": [{"message": {"content": content}}]}
+        return io.BytesIO(json.dumps(envelope).encode())
+
+    def _configured_env(self):
+        return patch.dict("os.environ", {
+            "DDI_LLM_PROVIDER": "openai", "DDI_LLM_MODEL": "test-model",
+            "DDI_LLM_API_KEY": "test-secret-key-never-log", "DDI_LLM_TIMEOUT_SECONDS": "3",
+        })
+
+    def test_http_failures_are_categorized_without_logging_secrets(self) -> None:
+        cases = [
+            (401, "invalid_api_key", "Incorrect API key provided: test-secret-key-never-log", "authentication_error"),
+            (429, "insufficient_quota", "You exceeded your current quota", "quota_exceeded"),
+            (429, "rate_limit_exceeded", "Too many requests", "rate_limited"),
+            (404, "model_not_found", "The model does not exist", "model_unavailable"),
+        ]
+        for http_status, code, message, expected_status in cases:
+            with self.subTest(status=expected_status), self._configured_env(), \
+                    patch.object(explanation.urllib.request, "urlopen", side_effect=self._http_error(http_status, code, message)), \
+                    self.assertLogs(explanation.logger, level="WARNING") as captured:
+                result = explanation.generate_explanation({}, list(self.evidence))
+            self.assertEqual(result["status"], expected_status)
+            self.assertIn(f"HTTP {http_status}", result["message"])
+            self.assertNotIn("test-secret-key-never-log", result["message"])
+            self.assertTrue(all("test-secret-key-never-log" not in line for line in captured.output))
+
+    def test_timeout_and_connectivity_have_distinct_statuses(self) -> None:
+        for exception, expected in ((TimeoutError(), "timeout"),
+                                    (urllib.error.URLError(TimeoutError("socket timeout")), "timeout"),
+                                    (urllib.error.URLError("connection refused"), "connectivity_error")):
+            with self.subTest(status=expected), self._configured_env(), \
+                    patch.object(explanation.urllib.request, "urlopen", side_effect=exception):
+                result = explanation.generate_explanation({}, list(self.evidence))
+            self.assertEqual(result["status"], expected)
+
+    def test_malformed_json_schema_and_unretrieved_citations_are_distinguished(self) -> None:
+        invalid_outputs = [
+            ("not json", "malformed_json"),
+            (json.dumps({"summary": "partial"}), "schema_validation_failed"),
+            (json.dumps({"summary": "Unsupported [S9]", "severity_explanation": "x",
+                         "top_side_effects": [], "evidence_quality": "x", "limitations": [],
+                         "safety_note": "x", "citations": ["S9"]}), "citation_validation_failed"),
+        ]
+        for content, expected in invalid_outputs:
+            with self.subTest(status=expected), self._configured_env(), \
+                    patch.object(explanation.urllib.request, "urlopen", side_effect=[self._response(content), self._response(content)]), \
+                    self.assertLogs(explanation.logger, level="WARNING"):
+                result = explanation.generate_explanation({}, list(self.evidence))
+            self.assertEqual(result["status"], expected)
+            self.assertNotEqual(result["status"], "available")
+
+
 @unittest.skipUnless(importlib.util.find_spec("fastapi"), "FastAPI optional app dependency is not installed")
 class ApiIntegrationTests(unittest.TestCase):
+    def test_predict_api_preserves_all_binary_probability_values(self) -> None:
+        from ddi_platform import api
+        from ddi_platform.application.catalog import DrugProfile
+
+        profiles = {key: DrugProfile(key, smiles, {field: None for field in DRUG_TEXT_FIELDS})
+                    for key, smiles in (("a", "CCO"), ("b", "CCN"))}
+        probabilities = [0.0003, 0.5] + [0.125] * 48
+
+        class Catalog:
+            def resolve(self, key): return profiles[key]
+
+        class Predictor:
+            def predict(self, a, b):
+                return {"side_effects": [
+                    {"name": f"event_{index}", "probability": probability,
+                     "present": probability >= 0.5}
+                    for index, probability in enumerate(probabilities)
+                ], "severity": {}, "prr": [], "explainability": {}}
+
+        api.app.state.catalog = Catalog()
+        api.app.state.predictor = Predictor()
+        api.app.state.analyses = {}
+        response = api.predict(api.PairRequest(drug_a="a", drug_b="b"))
+        self.assertEqual(len(response["side_effects"]), 50)
+        by_name = {item["name"]: item for item in response["side_effects"]}
+        self.assertEqual(by_name["event_0"]["probability"], 0.0003)
+        self.assertFalse(by_name["event_0"]["present"])
+        self.assertEqual(by_name["event_1"]["probability"], 0.5)
+        self.assertTrue(by_name["event_1"]["present"])
+
     def test_name_search_returns_resolved_catalog_structure(self) -> None:
         from ddi_platform import api
         with tempfile.TemporaryDirectory() as directory:
@@ -141,7 +285,8 @@ class ApiIntegrationTests(unittest.TestCase):
                 resolved_count = 1
                 def search_by_name(self, catalog, query):
                     profile = catalog.resolve("CCO")
-                    catalog.attach_name(profile.smiles, "ethanol", 702)
+                    catalog.attach_name(profile.smiles, "ethanol", 702, verified_smiles="OCC",
+                                        selection_name="Ethanol", name_kind="pubchem_title")
                     return [catalog.get(profile.drug_id)]
                 def resolve_page(self, catalog, profiles):
                     return None
@@ -149,7 +294,7 @@ class ApiIntegrationTests(unittest.TestCase):
             api.app.state.catalog, api.app.state.name_resolver = catalog, Resolver()
             result = api.search_drugs(q="ethanol", limit=12, offset=0)
             self.assertEqual(result["total"], 1)
-            self.assertEqual(result["items"][0]["display_name"], "ethanol")
+            self.assertEqual(result["items"][0]["display_name"], "Ethanol")
             self.assertEqual(result["items"][0]["pubchem_cid"], 702)
 
     def test_prediction_explanation_and_rag_are_separate_paths(self) -> None:
@@ -206,10 +351,15 @@ class FinalModelIntegrationTests(unittest.TestCase):
         profiles = list(catalog.by_smiles.values())
         result = service.predict(profiles[0], profiles[1])
         reversed_result = service.predict(profiles[1], profiles[0])
+        self.assertEqual(result["drug_a"]["smiles"], profiles[0].smiles)
+        self.assertEqual(result["drug_b"]["smiles"], profiles[1].smiles)
         self.assertIn(result["severity"]["label"], {"Major", "Moderate", "Minor"})
         self.assertEqual(len(result["side_effects"]), 50)
         self.assertEqual(len(result["prr"]), 50)
         self.assertTrue(all(torch.isfinite(torch.tensor(item["probability"])) for item in result["side_effects"]))
+        self.assertTrue(all(0.0 <= item["probability"] <= 1.0 for item in result["side_effects"]))
+        self.assertTrue(all(item["present"] == (item["probability"] >= 0.5)
+                            for item in result["side_effects"]))
         self.assertTrue(all(torch.isfinite(torch.tensor(item["value"])) for item in result["prr"]))
         self.assertEqual(service.model_info["validation_metrics"], None)
         np.testing.assert_allclose(

@@ -40,6 +40,8 @@ class DrugProfile:
     source_pair_id: str | None = None
     display_name: str | None = None
     pubchem_cid: int | None = None
+    systematic_name: str | None = None
+    display_name_kind: str | None = None
 
     @property
     def completeness(self) -> int:
@@ -104,15 +106,40 @@ class DrugCatalog:
     def total(self) -> int:
         return len(self.by_canonical)
 
-    def attach_name(self, smiles: str, name: str | None, cid: int | None = None) -> None:
+    def attach_name(
+        self,
+        smiles: str,
+        name: str | None,
+        cid: int | None = None,
+        *,
+        verified_smiles: str | None = None,
+        selection_name: str | None = None,
+        name_kind: str | None = None,
+    ) -> None:
+        """Attach a name only when its source structure matches the catalog entry.
+
+        ``verified_smiles`` must be the structure returned alongside the name by
+        the external source. Comparing canonical, stereochemistry-preserving
+        SMILES prevents names from being attached on CID/name similarity alone.
+        """
         try:
             key = canonicalize_smiles(smiles)
+            verified_key = canonicalize_smiles(verified_smiles) if verified_smiles else None
         except ValueError:
             return
         profile = self.by_canonical.get(key)
-        if profile is None or not name:
+        if profile is None or not name or verified_key != key:
             return
-        named = DrugProfile(profile.drug_id, profile.smiles, profile.fields, profile.source_pair_id, name, cid)
+        named = DrugProfile(
+            drug_id=profile.drug_id,
+            smiles=profile.smiles,
+            fields=profile.fields,
+            source_pair_id=profile.source_pair_id,
+            display_name=selection_name,
+            pubchem_cid=cid,
+            systematic_name=name,
+            display_name_kind=name_kind,
+        )
         self.by_canonical[key] = named
         for alias, alias_key in self.id_to_key.items():
             if alias_key == key:
@@ -122,10 +149,15 @@ class DrugCatalog:
 
     @staticmethod
     def serialize(profile: DrugProfile) -> dict[str, Any]:
-        name = profile.display_name or "Unknown compound"
+        from ddi_platform.application.name_selection import fallback_label
+
+        name = profile.display_name or fallback_label(profile.drug_id)
         return {
             "drug_id": profile.drug_id,
             "display_name": name,
+            "selection_name": profile.display_name,
+            "name_kind": profile.display_name_kind,
+            "name_verified": bool(profile.display_name and profile.pubchem_cid),
             "name_source": f"PubChem CID {profile.pubchem_cid}" if profile.pubchem_cid else None,
             "pubchem_cid": profile.pubchem_cid,
             "smiles": profile.smiles,

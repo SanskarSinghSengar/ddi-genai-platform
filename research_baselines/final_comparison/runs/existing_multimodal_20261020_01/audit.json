@@ -1,0 +1,30 @@
+{
+  "status": "verified_and_staged",
+  "source_run": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\artifacts\\runs\\multitask_5fold_longer_50ep_repro_20261020_01",
+  "source_git_commit": "ca0a95d63f53e5b8758744d019619f58f558b274",
+  "source_files_at_commit_sha256": {
+    "scripts/train_multitask_5fold_repro.py": "c0a1a83f1d1278c8e7f12a8ec12cb1fab4effcf337e2f79a6ab75a11c2d069f6",
+    "src/ddi_platform/training/multitask.py": "364f13af1dee009f21c75665803ad5a54d873c3d77ded7a526f86d425160aa00",
+    "src/ddi_platform/training/multitask_data.py": "078591658522d833399a3d585c88a119623d2e53e0ff064d21a468a42c411b52",
+    "src/ddi_platform/training/pharmacology_data.py": "5cfe90d0c8e0de52227bea60fce713dc256edadcdf520e1871c0cb5a888e0f4e"
+  },
+  "train_csv": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+  "train_csv_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "rows": 15284,
+  "pair_groups": 14784,
+  "fold_counts": [
+    3062,
+    2994,
+    3061,
+    3109,
+    3058
+  ],
+  "pair_ids_row_aligned": true,
+  "outer_folds_exact": true,
+  "severity_targets_exact": true,
+  "binary_targets_exact": true,
+  "prr_targets_exact_after_float32_conversion": true,
+  "prr_positive_mask_exact": true,
+  "prediction_arrays_finite": true,
+  "staged_dir": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\existing_multimodal_20261020_01"
+}

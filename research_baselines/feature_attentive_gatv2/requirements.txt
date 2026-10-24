@@ -1,0 +1,6 @@
+# Install only in an isolated environment. Match PyTorch to the local CUDA build.
+torch>=2.1
+rdkit>=2023.9
+numpy>=1.26
+scikit-learn>=1.4
+PyYAML>=6.0

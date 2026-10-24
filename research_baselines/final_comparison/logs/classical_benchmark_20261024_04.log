@@ -1,0 +1,2 @@
+C:\tools\miniconda3\envs\ddi_ai\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py:741: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(

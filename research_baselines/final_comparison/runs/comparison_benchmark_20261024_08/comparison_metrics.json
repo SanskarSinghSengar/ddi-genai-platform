@@ -1,0 +1,4246 @@
+{
+  "dataset": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+  "rows": 15284,
+  "folds": 5,
+  "outer_split": "ddi-pair-fold-v1, seed 42, exact unordered raw-SMILES pair; same rows for all models",
+  "severity_class_order": [
+    "Major",
+    "Minor",
+    "Moderate"
+  ],
+  "binary_threshold": 0.5,
+  "prr_mask": "finite and positive ground truth only; missing and zero targets excluded",
+  "models": {
+    "multimodal_gnn_text": {
+      "pooled_oof": {
+        "rows": 15284,
+        "severity": {
+          "accuracy": 0.821774404606124,
+          "macro_f1": 0.7097987537504675,
+          "labels": [
+            "Major",
+            "Minor",
+            "Moderate"
+          ],
+          "predicted_counts": {
+            "Major": 4149,
+            "Minor": 666,
+            "Moderate": 10469
+          },
+          "per_class": {
+            "Major": {
+              "precision": 0.7223427331887202,
+              "recall": 0.7334801762114538,
+              "f1": 0.7278688524590164,
+              "support": 4086
+            },
+            "Minor": {
+              "precision": 0.5105105105105106,
+              "recall": 0.5396825396825397,
+              "f1": 0.5246913580246914,
+              "support": 630
+            },
+            "Moderate": {
+              "precision": 0.8809819466997802,
+              "recall": 0.8727289931869796,
+              "f1": 0.876836050767695,
+              "support": 10568
+            }
+          },
+          "confusion_matrix_true_rows_predicted_columns": [
+            [
+              2997,
+              75,
+              1014
+            ],
+            [
+              58,
+              340,
+              232
+            ],
+            [
+              1094,
+              251,
+              9223
+            ]
+          ]
+        },
+        "binary": {
+          "threshold": 0.5,
+          "micro_f1": 0.7238756198227283,
+          "macro_f1": 0.7212857384952802,
+          "micro_precision": 0.77107085738604,
+          "micro_recall": 0.6821245536907046,
+          "true_positive_count": 164684,
+          "predicted_positive_count": 145687,
+          "valid_entries": 764200,
+          "per_label": {
+            "Target_Binary_Abdominal_pain": {
+              "precision": 0.7718281036834925,
+              "recall": 0.6886792452830188,
+              "f1": 0.7278867803152139,
+              "support": 3286,
+              "predicted_positive": 2932
+            },
+            "Target_Binary_Anaemia": {
+              "precision": 0.784121320249777,
+              "recall": 0.7154096581660336,
+              "f1": 0.7481912327989786,
+              "support": 3686,
+              "predicted_positive": 3363
+            },
+            "Target_Binary_Anxiety": {
+              "precision": 0.7839651123783965,
+              "recall": 0.6955357142857143,
+              "f1": 0.7371077117173948,
+              "support": 3360,
+              "predicted_positive": 2981
+            },
+            "Target_Binary_Arthralgia": {
+              "precision": 0.7835294117647059,
+              "recall": 0.6910761932997331,
+              "f1": 0.7344045368620038,
+              "support": 3373,
+              "predicted_positive": 2975
+            },
+            "Target_Binary_Asthenia": {
+              "precision": 0.7864336492890995,
+              "recall": 0.710082909868949,
+              "f1": 0.7463106113843991,
+              "support": 3739,
+              "predicted_positive": 3376
+            },
+            "Target_Binary_Atrial_fibrillation": {
+              "precision": 0.7490605427974948,
+              "recall": 0.6303583977512298,
+              "f1": 0.6846021751574127,
+              "support": 2846,
+              "predicted_positive": 2395
+            },
+            "Target_Binary_Back_pain": {
+              "precision": 0.7749218478638417,
+              "recall": 0.6892184121099784,
+              "f1": 0.7295618051013735,
+              "support": 3237,
+              "predicted_positive": 2879
+            },
+            "Target_Binary_Chest_pain": {
+              "precision": 0.7715503113733202,
+              "recall": 0.6927604473219541,
+              "f1": 0.7300356644440998,
+              "support": 3398,
+              "predicted_positive": 3051
+            },
+            "Target_Binary_Condition_aggravated": {
+              "precision": 0.7431827431827431,
+              "recall": 0.6505165657285358,
+              "f1": 0.6937689969604863,
+              "support": 2807,
+              "predicted_positive": 2457
+            },
+            "Target_Binary_Confusional_state": {
+              "precision": 0.7675553886594066,
+              "recall": 0.6591422121896162,
+              "f1": 0.7092297015961138,
+              "support": 3101,
+              "predicted_positive": 2663
+            },
+            "Target_Binary_Constipation": {
+              "precision": 0.7600607441154138,
+              "recall": 0.66934135740555,
+              "f1": 0.7118222222222222,
+              "support": 2991,
+              "predicted_positive": 2634
+            },
+            "Target_Binary_Cough": {
+              "precision": 0.7711390635918938,
+              "recall": 0.6927181418706843,
+              "f1": 0.7298280423280423,
+              "support": 3186,
+              "predicted_positive": 2862
+            },
+            "Target_Binary_Death": {
+              "precision": 0.7527285129604365,
+              "recall": 0.6673722407015422,
+              "f1": 0.7074851739060747,
+              "support": 3307,
+              "predicted_positive": 2932
+            },
+            "Target_Binary_Decreased_appetite": {
+              "precision": 0.7735708982925018,
+              "recall": 0.6660274848194311,
+              "f1": 0.7157822428301562,
+              "support": 3129,
+              "predicted_positive": 2694
+            },
+            "Target_Binary_Dehydration": {
+              "precision": 0.7739256049115204,
+              "recall": 0.6788089958821666,
+              "f1": 0.7232534593317583,
+              "support": 3157,
+              "predicted_positive": 2769
+            },
+            "Target_Binary_Depression": {
+              "precision": 0.7724757952973721,
+              "recall": 0.6903584672435105,
+              "f1": 0.72911227154047,
+              "support": 3236,
+              "predicted_positive": 2892
+            },
+            "Target_Binary_Diarrhoea": {
+              "precision": 0.795227524972253,
+              "recall": 0.7182957393483709,
+              "f1": 0.7548064261258889,
+              "support": 3990,
+              "predicted_positive": 3604
+            },
+            "Target_Binary_Dizziness": {
+              "precision": 0.7902290076335878,
+              "recall": 0.7017353579175705,
+              "f1": 0.7433577480970845,
+              "support": 3688,
+              "predicted_positive": 3275
+            },
+            "Target_Binary_Drug_ineffective": {
+              "precision": 0.7481141357822236,
+              "recall": 0.6685228604923799,
+              "f1": 0.7060826497446215,
+              "support": 3412,
+              "predicted_positive": 3049
+            },
+            "Target_Binary_Drug_interaction": {
+              "precision": 0.7301214257735997,
+              "recall": 0.6117492615687562,
+              "f1": 0.6657142857142857,
+              "support": 3047,
+              "predicted_positive": 2553
+            },
+            "Target_Binary_Dyspnoea": {
+              "precision": 0.799032778076303,
+              "recall": 0.7348653323449469,
+              "f1": 0.7656068992148282,
+              "support": 4047,
+              "predicted_positive": 3722
+            },
+            "Target_Binary_Fall": {
+              "precision": 0.7825248955991005,
+              "recall": 0.7006039689387403,
+              "f1": 0.7393019726858877,
+              "support": 3477,
+              "predicted_positive": 3113
+            },
+            "Target_Binary_Fatigue": {
+              "precision": 0.7958085528178986,
+              "recall": 0.714467327739639,
+              "f1": 0.7529474812433011,
+              "support": 3933,
+              "predicted_positive": 3531
+            },
+            "Target_Binary_Gait_disturbance": {
+              "precision": 0.7754937525191455,
+              "recall": 0.6639061421670117,
+              "f1": 0.7153746049451571,
+              "support": 2898,
+              "predicted_positive": 2481
+            },
+            "Target_Binary_General_physical_health_deterioration": {
+              "precision": 0.7300564061240935,
+              "recall": 0.6362359550561798,
+              "f1": 0.6799249530956848,
+              "support": 2848,
+              "predicted_positive": 2482
+            },
+            "Target_Binary_Haemoglobin_decreased": {
+              "precision": 0.7450816241105065,
+              "recall": 0.6400575332614168,
+              "f1": 0.688588007736944,
+              "support": 2781,
+              "predicted_positive": 2389
+            },
+            "Target_Binary_Headache": {
+              "precision": 0.7676014319809069,
+              "recall": 0.7058984910836763,
+              "f1": 0.7354580534514792,
+              "support": 3645,
+              "predicted_positive": 3352
+            },
+            "Target_Binary_Hypertension": {
+              "precision": 0.7707842477280377,
+              "recall": 0.6819535437760572,
+              "f1": 0.7236530257544636,
+              "support": 3358,
+              "predicted_positive": 2971
+            },
+            "Target_Binary_Hypoaesthesia": {
+              "precision": 0.7590981012658228,
+              "recall": 0.6605851979345956,
+              "f1": 0.7064237069758881,
+              "support": 2905,
+              "predicted_positive": 2528
+            },
+            "Target_Binary_Hypotension": {
+              "precision": 0.7625602202339986,
+              "recall": 0.6818461538461539,
+              "f1": 0.7199480181936322,
+              "support": 3250,
+              "predicted_positive": 2906
+            },
+            "Target_Binary_Insomnia": {
+              "precision": 0.7747880575009215,
+              "recall": 0.6763191763191764,
+              "f1": 0.7222126782339804,
+              "support": 3108,
+              "predicted_positive": 2713
+            },
+            "Target_Binary_Loss_of_consciousness": {
+              "precision": 0.7485331098072087,
+              "recall": 0.6346837242359631,
+              "f1": 0.686923076923077,
+              "support": 2814,
+              "predicted_positive": 2386
+            },
+            "Target_Binary_Malaise": {
+              "precision": 0.763408010862186,
+              "recall": 0.6745650869826035,
+              "f1": 0.7162420382165605,
+              "support": 3334,
+              "predicted_positive": 2946
+            },
+            "Target_Binary_Myocardial_infarction": {
+              "precision": 0.7511129097531364,
+              "recall": 0.6466898954703832,
+              "f1": 0.6950009361542783,
+              "support": 2870,
+              "predicted_positive": 2471
+            },
+            "Target_Binary_Nausea": {
+              "precision": 0.8024046001045478,
+              "recall": 0.7323473282442748,
+              "f1": 0.7657770017460713,
+              "support": 4192,
+              "predicted_positive": 3826
+            },
+            "Target_Binary_Oedema_peripheral": {
+              "precision": 0.7861573620633366,
+              "recall": 0.7016317016317016,
+              "f1": 0.7414934565050039,
+              "support": 3432,
+              "predicted_positive": 3063
+            },
+            "Target_Binary_Pain": {
+              "precision": 0.7936037903464613,
+              "recall": 0.7140953903543832,
+              "f1": 0.7517531556802244,
+              "support": 3753,
+              "predicted_positive": 3377
+            },
+            "Target_Binary_Pain_in_extremity": {
+              "precision": 0.7817418677859391,
+              "recall": 0.6772727272727272,
+              "f1": 0.725767169995129,
+              "support": 3300,
+              "predicted_positive": 2859
+            },
+            "Target_Binary_Pneumonia": {
+              "precision": 0.7785314066647007,
+              "recall": 0.7075850978290003,
+              "f1": 0.7413647851727043,
+              "support": 3731,
+              "predicted_positive": 3391
+            },
+            "Target_Binary_Pruritus": {
+              "precision": 0.7581357975090398,
+              "recall": 0.6554359152483501,
+              "f1": 0.7030551415797317,
+              "support": 2879,
+              "predicted_positive": 2489
+            },
+            "Target_Binary_Pyrexia": {
+              "precision": 0.7851916886157448,
+              "recall": 0.711482365420313,
+              "f1": 0.7465219810795771,
+              "support": 3771,
+              "predicted_positive": 3417
+            },
+            "Target_Binary_Rash": {
+              "precision": 0.7662292817679558,
+              "recall": 0.6619928400954654,
+              "f1": 0.7103072983354674,
+              "support": 3352,
+              "predicted_positive": 2896
+            },
+            "Target_Binary_Renal_failure": {
+              "precision": 0.7561322431567721,
+              "recall": 0.68064,
+              "f1": 0.7164028292354329,
+              "support": 3125,
+              "predicted_positive": 2813
+            },
+            "Target_Binary_Renal_failure_acute": {
+              "precision": 0.7590655509065551,
+              "recall": 0.6758770568146538,
+              "f1": 0.7150599441616029,
+              "support": 3221,
+              "predicted_positive": 2868
+            },
+            "Target_Binary_Somnolence": {
+              "precision": 0.7416563658838071,
+              "recall": 0.6456241032998565,
+              "f1": 0.6903163950143816,
+              "support": 2788,
+              "predicted_positive": 2427
+            },
+            "Target_Binary_Tremor": {
+              "precision": 0.7652801358234296,
+              "recall": 0.646236559139785,
+              "f1": 0.7007384376214536,
+              "support": 2790,
+              "predicted_positive": 2356
+            },
+            "Target_Binary_Urinary_tract_infection": {
+              "precision": 0.7653543307086614,
+              "recall": 0.6538849646821393,
+              "f1": 0.7052421549065845,
+              "support": 2973,
+              "predicted_positive": 2540
+            },
+            "Target_Binary_Vomiting": {
+              "precision": 0.7947001394700139,
+              "recall": 0.7219969589457679,
+              "f1": 0.756606028415881,
+              "support": 3946,
+              "predicted_positive": 3585
+            },
+            "Target_Binary_Weight_decreased": {
+              "precision": 0.765508281909711,
+              "recall": 0.6916079812206573,
+              "f1": 0.7266841375057808,
+              "support": 3408,
+              "predicted_positive": 3079
+            },
+            "Target_Binary_Weight_increased": {
+              "precision": 0.7502106149957877,
+              "recall": 0.6408780136739834,
+              "f1": 0.6912478168057442,
+              "support": 2779,
+              "predicted_positive": 2374
+            }
+          }
+        },
+        "prr": {
+          "definition": "RMSE over entries with finite positive ground-truth PRR only; zeros/missing values excluded",
+          "masked_rmse": 4.463516633282594,
+          "masked_mae": 2.1589156970265373,
+          "valid_positive_entries": 164684
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "severity_accuracy": 0.8082952318745917,
+          "severity_macro_f1": 0.6977631562770631,
+          "severity": {
+            "accuracy": 0.8082952318745917,
+            "macro_f1": 0.6977631562770631,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 835,
+              "Minor": 139,
+              "Moderate": 2088
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.6958083832335329,
+                "recall": 0.7163995067817509,
+                "f1": 0.7059538274605103,
+                "support": 811
+              },
+              "Minor": {
+                "precision": 0.5251798561151079,
+                "recall": 0.5140845070422535,
+                "f1": 0.5195729537366548,
+                "support": 142
+              },
+              "Moderate": {
+                "precision": 0.8721264367816092,
+                "recall": 0.8634423897581792,
+                "f1": 0.8677626876340243,
+                "support": 2109
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                581,
+                15,
+                215
+              ],
+              [
+                17,
+                73,
+                52
+              ],
+              [
+                237,
+                51,
+                1821
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.7188136086071533,
+          "binary_macro_f1": 0.7165507600653582,
+          "binary_predicted_positive_count": 31619,
+          "prr_masked_rmse": 4.647531324961726,
+          "prr_valid_positive_entries": 33722,
+          "rows": 3062
+        },
+        {
+          "fold": 1,
+          "severity_accuracy": 0.8086172344689379,
+          "severity_macro_f1": 0.6944796042889837,
+          "severity": {
+            "accuracy": 0.8086172344689379,
+            "macro_f1": 0.6944796042889837,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 816,
+              "Minor": 158,
+              "Moderate": 2020
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.7120098039215687,
+                "recall": 0.717283950617284,
+                "f1": 0.7146371463714637,
+                "support": 810
+              },
+              "Minor": {
+                "precision": 0.4430379746835443,
+                "recall": 0.5785123966942148,
+                "f1": 0.5017921146953405,
+                "support": 121
+              },
+              "Moderate": {
+                "precision": 0.8762376237623762,
+                "recall": 0.8579738245273874,
+                "f1": 0.8670095518001469,
+                "support": 2063
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                581,
+                18,
+                211
+              ],
+              [
+                12,
+                70,
+                39
+              ],
+              [
+                223,
+                70,
+                1770
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.7072803173338414,
+          "binary_macro_f1": 0.7046478805252679,
+          "binary_predicted_positive_count": 27081,
+          "prr_masked_rmse": 4.421325011248973,
+          "prr_valid_positive_entries": 30650,
+          "rows": 2994
+        },
+        {
+          "fold": 2,
+          "severity_accuracy": 0.8258738974191441,
+          "severity_macro_f1": 0.7167977948757199,
+          "severity": {
+            "accuracy": 0.8258738974191441,
+            "macro_f1": 0.7167977948757199,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 838,
+              "Minor": 137,
+              "Moderate": 2086
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.7219570405727923,
+                "recall": 0.7487623762376238,
+                "f1": 0.7351154313487241,
+                "support": 808
+              },
+              "Minor": {
+                "precision": 0.5255474452554745,
+                "recall": 0.5454545454545454,
+                "f1": 0.5353159851301115,
+                "support": 132
+              },
+              "Moderate": {
+                "precision": 0.8873441994247363,
+                "recall": 0.8727015558698727,
+                "f1": 0.8799619681483242,
+                "support": 2121
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                605,
+                17,
+                186
+              ],
+              [
+                11,
+                72,
+                49
+              ],
+              [
+                222,
+                48,
+                1851
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.7400133207354285,
+          "binary_macro_f1": 0.7373710736242834,
+          "binary_predicted_positive_count": 31112,
+          "prr_masked_rmse": 4.353166858245818,
+          "prr_valid_positive_entries": 33449,
+          "rows": 3061
+        },
+        {
+          "fold": 3,
+          "severity_accuracy": 0.8346735284657446,
+          "severity_macro_f1": 0.7131220434236196,
+          "severity": {
+            "accuracy": 0.8346735284657446,
+            "macro_f1": 0.7131220434236196,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 890,
+              "Minor": 101,
+              "Moderate": 2118
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.7292134831460674,
+                "recall": 0.7698695136417556,
+                "f1": 0.7489901904212348,
+                "support": 843
+              },
+              "Minor": {
+                "precision": 0.5247524752475248,
+                "recall": 0.48623853211009177,
+                "f1": 0.5047619047619047,
+                "support": 109
+              },
+              "Moderate": {
+                "precision": 0.8937677053824362,
+                "recall": 0.8776077885952712,
+                "f1": 0.8856140350877193,
+                "support": 2157
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                649,
+                12,
+                182
+              ],
+              [
+                13,
+                53,
+                43
+              ],
+              [
+                228,
+                36,
+                1893
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.7032818723460285,
+          "binary_macro_f1": 0.7001235803019012,
+          "binary_predicted_positive_count": 26898,
+          "prr_masked_rmse": 4.500470884608979,
+          "prr_valid_positive_entries": 33860,
+          "rows": 3109
+        },
+        {
+          "fold": 4,
+          "severity_accuracy": 0.8309352517985612,
+          "severity_macro_f1": 0.7257239988112403,
+          "severity": {
+            "accuracy": 0.8309352517985612,
+            "macro_f1": 0.7257239988112403,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 770,
+              "Minor": 131,
+              "Moderate": 2157
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.7545454545454545,
+                "recall": 0.7137592137592138,
+                "f1": 0.7335858585858586,
+                "support": 814
+              },
+              "Minor": {
+                "precision": 0.549618320610687,
+                "recall": 0.5714285714285714,
+                "f1": 0.5603112840466926,
+                "support": 126
+              },
+              "Moderate": {
+                "precision": 0.8752897542883634,
+                "recall": 0.8914069877242682,
+                "f1": 0.8832748538011695,
+                "support": 2118
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                581,
+                13,
+                220
+              ],
+              [
+                5,
+                72,
+                49
+              ],
+              [
+                184,
+                46,
+                1888
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.7480477573410778,
+          "binary_macro_f1": 0.7455491996925468,
+          "binary_predicted_positive_count": 28977,
+          "prr_masked_rmse": 4.3822637360353776,
+          "prr_valid_positive_entries": 33003,
+          "rows": 3058
+        }
+      ],
+      "fold_mean_sd": {
+        "severity_accuracy": {
+          "mean": 0.8216790288053959,
+          "sample_sd": 0.012468641664005995,
+          "min": 0.8082952318745917,
+          "max": 0.8346735284657446
+        },
+        "severity_macro_f1": {
+          "mean": 0.7095773195353253,
+          "sample_sd": 0.01316179169392642,
+          "min": 0.6944796042889837,
+          "max": 0.7257239988112403
+        },
+        "binary_micro_f1": {
+          "mean": 0.723487375272706,
+          "sample_sd": 0.01980589818197469,
+          "min": 0.7032818723460285,
+          "max": 0.7480477573410778
+        },
+        "binary_macro_f1": {
+          "mean": 0.7208484988418716,
+          "sample_sd": 0.01995979046029021,
+          "min": 0.7001235803019012,
+          "max": 0.7455491996925468
+        },
+        "prr_masked_rmse": {
+          "mean": 4.460951563020175,
+          "sample_sd": 0.11806075199782261,
+          "min": 4.353166858245818,
+          "max": 4.647531324961726
+        }
+      },
+      "source_manifest": {
+        "experiment": "multitask_grouped_5fold_nested_longer_50ep",
+        "created_utc": "2026-10-20T16:00:11.087681+00:00",
+        "dataset": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+        "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+        "training": {
+          "epochs": 50,
+          "batch_size": 8,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "seed": 42,
+          "device": "cuda",
+          "amp": true,
+          "gradient_clip_norm": 1.0,
+          "num_workers": 0,
+          "severity_loss_weight": 1.0,
+          "severity_class_weight_power": 1.0,
+          "binary_loss_weight": 1.0,
+          "prr_loss_weight": 1.0,
+          "checkpoint_selection_metric": "severity_macro_f1",
+          "early_stopping_patience": 5,
+          "early_stopping_min_delta": 0.001,
+          "scheduler_name": "reduce_on_plateau",
+          "scheduler_metric": "severity_macro_f1",
+          "scheduler_mode": "max",
+          "scheduler_factor": 0.5,
+          "scheduler_patience": 2,
+          "scheduler_threshold": 0.001,
+          "scheduler_min_lr": 1e-05,
+          "n_splits": 5
+        },
+        "selection_protocol": {
+          "inner_split": "target-blind canonical unordered raw-SMILES group hash, same seed 42",
+          "inner_validation_fold_for_outer_fold": "(outer_fold + 1) % 5",
+          "checkpoint_metric": "inner-validation severity macro-F1, maximize",
+          "early_stopping": "inner-validation severity macro-F1; max 50 epochs; patience 5 epochs; min_delta 0.001",
+          "scheduler": "ReduceLROnPlateau on inner-validation severity macro-F1; mode=max; factor=0.5; patience=2; threshold=0.001 absolute; min_lr=1e-5",
+          "outer_validation_use": "final OOF scoring only; never used for scheduler, stopping, or checkpoint selection",
+          "refit": "fresh model on all outer-training rows for selected epoch count, replaying inner-selected LR schedule"
+        },
+        "preprocessing": {
+          "indication_dim": 32,
+          "warning_dim": 64,
+          "cyp450_dim": 16,
+          "embedding_dim": 128,
+          "hidden_dim": 128,
+          "dropout": 0.1,
+          "max_text_features": 20000,
+          "min_df": 1,
+          "random_state": 42,
+          "projection_method": "truncated_svd"
+        },
+        "preprocessing_fit_scope": "inner selection adapter on inner-training rows; final adapter on complete outer-training rows; neither sees outer validation",
+        "validation": {
+          "type": "nested grouped 5-fold OOF",
+          "grouping": "canonical unordered raw-SMILES pair",
+          "seed": 42,
+          "n_splits": 5,
+          "rows": 15284,
+          "expected_outer_fold_rows": [
+            3062,
+            2994,
+            3061,
+            3109,
+            3058
+          ]
+        },
+        "runtime": {
+          "python": "3.11.16",
+          "pytorch": "2.11.0+cu130",
+          "numpy": "2.4.6",
+          "scikit_learn": "1.9.1",
+          "rdkit": "2026.03.6",
+          "cuda_available": true,
+          "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+        },
+        "git_commit": "ca0a95d63f53e5b8758744d019619f58f558b274",
+        "outputs": [
+          "fold_i/model.pt",
+          "fold_i/selection_model.pt",
+          "fold_i/configuration.json",
+          "fold_i/training_history.json",
+          "fold_i/validation_metrics.json",
+          "fold_i/pharmacology_adapter.pkl",
+          "fold_i/selection_pharmacology_adapter.pkl",
+          "oof_predictions.npz",
+          "oof_metrics.json"
+        ],
+        "target_order": {
+          "binary": [
+            "Target_Binary_Abdominal_pain",
+            "Target_Binary_Anaemia",
+            "Target_Binary_Anxiety",
+            "Target_Binary_Arthralgia",
+            "Target_Binary_Asthenia",
+            "Target_Binary_Atrial_fibrillation",
+            "Target_Binary_Back_pain",
+            "Target_Binary_Chest_pain",
+            "Target_Binary_Condition_aggravated",
+            "Target_Binary_Confusional_state",
+            "Target_Binary_Constipation",
+            "Target_Binary_Cough",
+            "Target_Binary_Death",
+            "Target_Binary_Decreased_appetite",
+            "Target_Binary_Dehydration",
+            "Target_Binary_Depression",
+            "Target_Binary_Diarrhoea",
+            "Target_Binary_Dizziness",
+            "Target_Binary_Drug_ineffective",
+            "Target_Binary_Drug_interaction",
+            "Target_Binary_Dyspnoea",
+            "Target_Binary_Fall",
+            "Target_Binary_Fatigue",
+            "Target_Binary_Gait_disturbance",
+            "Target_Binary_General_physical_health_deterioration",
+            "Target_Binary_Haemoglobin_decreased",
+            "Target_Binary_Headache",
+            "Target_Binary_Hypertension",
+            "Target_Binary_Hypoaesthesia",
+            "Target_Binary_Hypotension",
+            "Target_Binary_Insomnia",
+            "Target_Binary_Loss_of_consciousness",
+            "Target_Binary_Malaise",
+            "Target_Binary_Myocardial_infarction",
+            "Target_Binary_Nausea",
+            "Target_Binary_Oedema_peripheral",
+            "Target_Binary_Pain",
+            "Target_Binary_Pain_in_extremity",
+            "Target_Binary_Pneumonia",
+            "Target_Binary_Pruritus",
+            "Target_Binary_Pyrexia",
+            "Target_Binary_Rash",
+            "Target_Binary_Renal_failure",
+            "Target_Binary_Renal_failure_acute",
+            "Target_Binary_Somnolence",
+            "Target_Binary_Tremor",
+            "Target_Binary_Urinary_tract_infection",
+            "Target_Binary_Vomiting",
+            "Target_Binary_Weight_decreased",
+            "Target_Binary_Weight_increased"
+          ],
+          "prr": [
+            "Target_PRR_Abdominal_pain",
+            "Target_PRR_Anaemia",
+            "Target_PRR_Anxiety",
+            "Target_PRR_Arthralgia",
+            "Target_PRR_Asthenia",
+            "Target_PRR_Atrial_fibrillation",
+            "Target_PRR_Back_pain",
+            "Target_PRR_Chest_pain",
+            "Target_PRR_Condition_aggravated",
+            "Target_PRR_Confusional_state",
+            "Target_PRR_Constipation",
+            "Target_PRR_Cough",
+            "Target_PRR_Death",
+            "Target_PRR_Decreased_appetite",
+            "Target_PRR_Dehydration",
+            "Target_PRR_Depression",
+            "Target_PRR_Diarrhoea",
+            "Target_PRR_Dizziness",
+            "Target_PRR_Drug_ineffective",
+            "Target_PRR_Drug_interaction",
+            "Target_PRR_Dyspnoea",
+            "Target_PRR_Fall",
+            "Target_PRR_Fatigue",
+            "Target_PRR_Gait_disturbance",
+            "Target_PRR_General_physical_health_deterioration",
+            "Target_PRR_Haemoglobin_decreased",
+            "Target_PRR_Headache",
+            "Target_PRR_Hypertension",
+            "Target_PRR_Hypoaesthesia",
+            "Target_PRR_Hypotension",
+            "Target_PRR_Insomnia",
+            "Target_PRR_Loss_of_consciousness",
+            "Target_PRR_Malaise",
+            "Target_PRR_Myocardial_infarction",
+            "Target_PRR_Nausea",
+            "Target_PRR_Oedema_peripheral",
+            "Target_PRR_Pain",
+            "Target_PRR_Pain_in_extremity",
+            "Target_PRR_Pneumonia",
+            "Target_PRR_Pruritus",
+            "Target_PRR_Pyrexia",
+            "Target_PRR_Rash",
+            "Target_PRR_Renal_failure",
+            "Target_PRR_Renal_failure_acute",
+            "Target_PRR_Somnolence",
+            "Target_PRR_Tremor",
+            "Target_PRR_Urinary_tract_infection",
+            "Target_PRR_Vomiting",
+            "Target_PRR_Weight_decreased",
+            "Target_PRR_Weight_increased"
+          ]
+        },
+        "max_compute": {
+          "selection_epochs": 250,
+          "outer_refit_epochs": 250,
+          "maximum_fold_epoch_runs": 500,
+          "note": "Early stopping and selected-epoch refit reduce this maximum; selection uses about 60% and refit about 80% of rows per epoch."
+        }
+      }
+    },
+    "gatv2_corrected": {
+      "pooled_oof": {
+        "rows": 15284,
+        "severity": {
+          "accuracy": 0.5865611096571578,
+          "macro_f1": 0.451811404436423,
+          "labels": [
+            "Major",
+            "Minor",
+            "Moderate"
+          ],
+          "predicted_counts": {
+            "Major": 3254,
+            "Minor": 3028,
+            "Moderate": 9002
+          },
+          "per_class": {
+            "Major": {
+              "precision": 0.5175169022741242,
+              "recall": 0.412139011257954,
+              "f1": 0.4588555858310627,
+              "support": 4086
+            },
+            "Minor": {
+              "precision": 0.11327608982826949,
+              "recall": 0.5444444444444444,
+              "f1": 0.18753417167851286,
+              "support": 630
+            },
+            "Moderate": {
+              "precision": 0.7707176183070429,
+              "recall": 0.6565102195306586,
+              "f1": 0.7090444557996934,
+              "support": 10568
+            }
+          },
+          "confusion_matrix_true_rows_predicted_columns": [
+            [
+              1684,
+              576,
+              1826
+            ],
+            [
+              49,
+              343,
+              238
+            ],
+            [
+              1521,
+              2109,
+              6938
+            ]
+          ]
+        },
+        "binary": {
+          "threshold": 0.5,
+          "micro_f1": 0.33987014126524523,
+          "macro_f1": 0.3101431040484968,
+          "micro_precision": 0.266040742317889,
+          "micro_recall": 0.4704160695635277,
+          "true_positive_count": 164684,
+          "predicted_positive_count": 291196,
+          "valid_entries": 764200,
+          "per_label": {
+            "Target_Binary_Abdominal_pain": {
+              "precision": 0.23588342440801457,
+              "recall": 0.8670115642118077,
+              "f1": 0.37086696172871647,
+              "support": 3286,
+              "predicted_positive": 12078
+            },
+            "Target_Binary_Anaemia": {
+              "precision": 0.4428208386277001,
+              "recall": 0.18909386869234943,
+              "f1": 0.2650190114068441,
+              "support": 3686,
+              "predicted_positive": 1574
+            },
+            "Target_Binary_Anxiety": {
+              "precision": 0.4360385144429161,
+              "recall": 0.1886904761904762,
+              "f1": 0.26339842127129204,
+              "support": 3360,
+              "predicted_positive": 1454
+            },
+            "Target_Binary_Arthralgia": {
+              "precision": 0.27309921581997953,
+              "recall": 0.23747405870145272,
+              "f1": 0.25404376784015226,
+              "support": 3373,
+              "predicted_positive": 2933
+            },
+            "Target_Binary_Asthenia": {
+              "precision": 0.5350877192982456,
+              "recall": 0.14683070339663012,
+              "f1": 0.2304302203567681,
+              "support": 3739,
+              "predicted_positive": 1026
+            },
+            "Target_Binary_Atrial_fibrillation": {
+              "precision": 0.2115021150211502,
+              "recall": 0.825720309205903,
+              "f1": 0.3367485849394569,
+              "support": 2846,
+              "predicted_positive": 11111
+            },
+            "Target_Binary_Back_pain": {
+              "precision": 0.24493978990520113,
+              "recall": 0.8860055607043559,
+              "f1": 0.383781613809715,
+              "support": 3237,
+              "predicted_positive": 11709
+            },
+            "Target_Binary_Chest_pain": {
+              "precision": 0.24758552215903962,
+              "recall": 0.8072395526780459,
+              "f1": 0.3789459142087449,
+              "support": 3398,
+              "predicted_positive": 11079
+            },
+            "Target_Binary_Condition_aggravated": {
+              "precision": 0.38210862619808306,
+              "recall": 0.21303883149269684,
+              "f1": 0.2735590118938701,
+              "support": 2807,
+              "predicted_positive": 1565
+            },
+            "Target_Binary_Confusional_state": {
+              "precision": 0.26849190742701556,
+              "recall": 0.5723960012899065,
+              "f1": 0.36552718286655683,
+              "support": 3101,
+              "predicted_positive": 6611
+            },
+            "Target_Binary_Constipation": {
+              "precision": 0.21599054745962978,
+              "recall": 0.9167502507522568,
+              "f1": 0.3496111181945684,
+              "support": 2991,
+              "predicted_positive": 12695
+            },
+            "Target_Binary_Cough": {
+              "precision": 0.2294412331406551,
+              "recall": 0.9344005021971123,
+              "f1": 0.3684177959284698,
+              "support": 3186,
+              "predicted_positive": 12975
+            },
+            "Target_Binary_Death": {
+              "precision": 0.2915151515151515,
+              "recall": 0.7272452373752646,
+              "f1": 0.4161979752530934,
+              "support": 3307,
+              "predicted_positive": 8250
+            },
+            "Target_Binary_Decreased_appetite": {
+              "precision": 0.2612274669167448,
+              "recall": 0.8012144455097475,
+              "f1": 0.393996542511394,
+              "support": 3129,
+              "predicted_positive": 9597
+            },
+            "Target_Binary_Dehydration": {
+              "precision": 0.23210846621985978,
+              "recall": 0.9543870763382959,
+              "f1": 0.37340438716073865,
+              "support": 3157,
+              "predicted_positive": 12981
+            },
+            "Target_Binary_Depression": {
+              "precision": 0.5004500450045004,
+              "recall": 0.17181705809641531,
+              "f1": 0.2558086036346906,
+              "support": 3236,
+              "predicted_positive": 1111
+            },
+            "Target_Binary_Diarrhoea": {
+              "precision": 0.6168757126567845,
+              "recall": 0.1355889724310777,
+              "f1": 0.22231354016848162,
+              "support": 3990,
+              "predicted_positive": 877
+            },
+            "Target_Binary_Dizziness": {
+              "precision": 0.5130890052356021,
+              "recall": 0.18600867678958785,
+              "f1": 0.27303482587064676,
+              "support": 3688,
+              "predicted_positive": 1337
+            },
+            "Target_Binary_Drug_ineffective": {
+              "precision": 0.4761133603238866,
+              "recall": 0.17233294255568582,
+              "f1": 0.2530664945125888,
+              "support": 3412,
+              "predicted_positive": 1235
+            },
+            "Target_Binary_Drug_interaction": {
+              "precision": 0.26751515151515154,
+              "recall": 0.7243190022973417,
+              "f1": 0.3907232008497831,
+              "support": 3047,
+              "predicted_positive": 8250
+            },
+            "Target_Binary_Dyspnoea": {
+              "precision": 0.27083957272636516,
+              "recall": 0.6703731158883123,
+              "f1": 0.3858077360637088,
+              "support": 4047,
+              "predicted_positive": 10017
+            },
+            "Target_Binary_Fall": {
+              "precision": 0.31539568345323743,
+              "recall": 0.31521426517112455,
+              "f1": 0.31530494821634064,
+              "support": 3477,
+              "predicted_positive": 3475
+            },
+            "Target_Binary_Fatigue": {
+              "precision": 0.588124410933082,
+              "recall": 0.15865751334858885,
+              "f1": 0.24989987985582698,
+              "support": 3933,
+              "predicted_positive": 1061
+            },
+            "Target_Binary_Gait_disturbance": {
+              "precision": 0.21092912903719577,
+              "recall": 0.9510006901311249,
+              "f1": 0.34527687296416937,
+              "support": 2898,
+              "predicted_positive": 13066
+            },
+            "Target_Binary_General_physical_health_deterioration": {
+              "precision": 0.30852417302798985,
+              "recall": 0.17029494382022473,
+              "f1": 0.21945701357466063,
+              "support": 2848,
+              "predicted_positive": 1572
+            },
+            "Target_Binary_Haemoglobin_decreased": {
+              "precision": 0.4032882011605416,
+              "recall": 0.1499460625674218,
+              "f1": 0.21861074705111402,
+              "support": 2781,
+              "predicted_positive": 1034
+            },
+            "Target_Binary_Headache": {
+              "precision": 0.2597070448732853,
+              "recall": 0.9193415637860082,
+              "f1": 0.40500362581580857,
+              "support": 3645,
+              "predicted_positive": 12903
+            },
+            "Target_Binary_Hypertension": {
+              "precision": 0.32636469221835074,
+              "recall": 0.25104228707564025,
+              "f1": 0.28379060764181113,
+              "support": 3358,
+              "predicted_positive": 2583
+            },
+            "Target_Binary_Hypoaesthesia": {
+              "precision": 0.5060639470782801,
+              "recall": 0.15800344234079175,
+              "f1": 0.24081846799580273,
+              "support": 2905,
+              "predicted_positive": 907
+            },
+            "Target_Binary_Hypotension": {
+              "precision": 0.561141304347826,
+              "recall": 0.1270769230769231,
+              "f1": 0.20722528850978425,
+              "support": 3250,
+              "predicted_positive": 736
+            },
+            "Target_Binary_Insomnia": {
+              "precision": 0.24661100637400127,
+              "recall": 0.8838481338481339,
+              "f1": 0.3856250438688847,
+              "support": 3108,
+              "predicted_positive": 11139
+            },
+            "Target_Binary_Loss_of_consciousness": {
+              "precision": 0.47388059701492535,
+              "recall": 0.18052594171997158,
+              "f1": 0.26145136387030365,
+              "support": 2814,
+              "predicted_positive": 1072
+            },
+            "Target_Binary_Malaise": {
+              "precision": 0.3073863636363636,
+              "recall": 0.16226754649070185,
+              "f1": 0.21240675304279544,
+              "support": 3334,
+              "predicted_positive": 1760
+            },
+            "Target_Binary_Myocardial_infarction": {
+              "precision": 0.20485941816999836,
+              "recall": 0.878397212543554,
+              "f1": 0.3322351080653664,
+              "support": 2870,
+              "predicted_positive": 12306
+            },
+            "Target_Binary_Nausea": {
+              "precision": 0.29824010056568195,
+              "recall": 0.22638358778625955,
+              "f1": 0.2573908326552753,
+              "support": 4192,
+              "predicted_positive": 3182
+            },
+            "Target_Binary_Oedema_peripheral": {
+              "precision": 0.2683419988445985,
+              "recall": 0.2706876456876457,
+              "f1": 0.26950971859588047,
+              "support": 3432,
+              "predicted_positive": 3462
+            },
+            "Target_Binary_Pain": {
+              "precision": 0.4197838736492103,
+              "recall": 0.2691180389022116,
+              "f1": 0.32797532066893975,
+              "support": 3753,
+              "predicted_positive": 2406
+            },
+            "Target_Binary_Pain_in_extremity": {
+              "precision": 0.26421100500227374,
+              "recall": 0.8803030303030303,
+              "f1": 0.40643581671913254,
+              "support": 3300,
+              "predicted_positive": 10995
+            },
+            "Target_Binary_Pneumonia": {
+              "precision": 0.44969325153374234,
+              "recall": 0.196462074510855,
+              "f1": 0.2734564446931543,
+              "support": 3731,
+              "predicted_positive": 1630
+            },
+            "Target_Binary_Pruritus": {
+              "precision": 0.2341894223936656,
+              "recall": 0.8013199027440083,
+              "f1": 0.3624509033778476,
+              "support": 2879,
+              "predicted_positive": 9851
+            },
+            "Target_Binary_Pyrexia": {
+              "precision": 0.6086956521739131,
+              "recall": 0.13365155131264916,
+              "f1": 0.2191780821917808,
+              "support": 3771,
+              "predicted_positive": 828
+            },
+            "Target_Binary_Rash": {
+              "precision": 0.30179500083878547,
+              "recall": 0.5366945107398569,
+              "f1": 0.38634167293031246,
+              "support": 3352,
+              "predicted_positive": 5961
+            },
+            "Target_Binary_Renal_failure": {
+              "precision": 0.502895752895753,
+              "recall": 0.16672,
+              "f1": 0.2504205719778899,
+              "support": 3125,
+              "predicted_positive": 1036
+            },
+            "Target_Binary_Renal_failure_acute": {
+              "precision": 0.23562293554670957,
+              "recall": 0.8637069233157405,
+              "f1": 0.370242214532872,
+              "support": 3221,
+              "predicted_positive": 11807
+            },
+            "Target_Binary_Somnolence": {
+              "precision": 0.418732782369146,
+              "recall": 0.16355810616929697,
+              "f1": 0.23523342790817642,
+              "support": 2788,
+              "predicted_positive": 1089
+            },
+            "Target_Binary_Tremor": {
+              "precision": 0.18627534867801832,
+              "recall": 0.7802867383512545,
+              "f1": 0.30075291842232504,
+              "support": 2790,
+              "predicted_positive": 11687
+            },
+            "Target_Binary_Urinary_tract_infection": {
+              "precision": 0.5528455284552846,
+              "recall": 0.16010763538513287,
+              "f1": 0.24830464267083985,
+              "support": 2973,
+              "predicted_positive": 861
+            },
+            "Target_Binary_Vomiting": {
+              "precision": 0.2793035219628017,
+              "recall": 0.8943233654333502,
+              "f1": 0.42566793317652735,
+              "support": 3946,
+              "predicted_positive": 12635
+            },
+            "Target_Binary_Weight_decreased": {
+              "precision": 0.33327520055807464,
+              "recall": 0.5607394366197183,
+              "f1": 0.41807044410413474,
+              "support": 3408,
+              "predicted_positive": 5734
+            },
+            "Target_Binary_Weight_increased": {
+              "precision": 0.23324057677713128,
+              "recall": 0.3317740194314502,
+              "f1": 0.2739156268568033,
+              "support": 2779,
+              "predicted_positive": 3953
+            }
+          }
+        },
+        "prr": {
+          "definition": "RMSE over entries with finite positive ground-truth PRR only; zeros/missing values excluded",
+          "masked_rmse": 4.746511198871482,
+          "masked_mae": 2.301950831670376,
+          "valid_positive_entries": 164684
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "severity_accuracy": 0.751796211626388,
+          "severity_macro_f1": 0.6570687171259625,
+          "severity": {
+            "accuracy": 0.751796211626388,
+            "macro_f1": 0.6570687171259625,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 1083,
+              "Minor": 397,
+              "Moderate": 1582
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.6398891966759003,
+                "recall": 0.8545006165228114,
+                "f1": 0.7317845828933475,
+                "support": 811
+              },
+              "Minor": {
+                "precision": 0.29219143576826195,
+                "recall": 0.8169014084507042,
+                "f1": 0.43042671614100186,
+                "support": 142
+              },
+              "Moderate": {
+                "precision": 0.9437420986093552,
+                "recall": 0.70791844476055,
+                "f1": 0.8089948523435383,
+                "support": 2109
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                693,
+                40,
+                78
+              ],
+              [
+                15,
+                116,
+                11
+              ],
+              [
+                375,
+                241,
+                1493
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.6268192968111201,
+          "binary_macro_f1": 0.6227339562063432,
+          "binary_predicted_positive_count": 39658,
+          "prr_masked_rmse": 4.838255996406128,
+          "prr_valid_positive_entries": 33722,
+          "rows": 3062
+        },
+        {
+          "fold": 1,
+          "severity_accuracy": 0.5888443553774215,
+          "severity_macro_f1": 0.39239621581311446,
+          "severity": {
+            "accuracy": 0.5888443553774215,
+            "macro_f1": 0.39239621581311446,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 330,
+              "Minor": 481,
+              "Moderate": 2183
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.509090909090909,
+                "recall": 0.2074074074074074,
+                "f1": 0.29473684210526313,
+                "support": 810
+              },
+              "Minor": {
+                "precision": 0.09563409563409564,
+                "recall": 0.38016528925619836,
+                "f1": 0.15282392026578073,
+                "support": 121
+              },
+              "Moderate": {
+                "precision": 0.7095739807604214,
+                "recall": 0.7508482792050412,
+                "f1": 0.7296278850682996,
+                "support": 2063
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                168,
+                80,
+                562
+              ],
+              [
+                3,
+                46,
+                72
+              ],
+              [
+                159,
+                355,
+                1549
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.27442100307154227,
+          "binary_macro_f1": 0.1888860161369187,
+          "binary_predicted_positive_count": 58556,
+          "prr_masked_rmse": 4.71793762638146,
+          "prr_valid_positive_entries": 30650,
+          "rows": 2994
+        },
+        {
+          "fold": 2,
+          "severity_accuracy": 0.594250245017968,
+          "severity_macro_f1": 0.4660385436084334,
+          "severity": {
+            "accuracy": 0.594250245017968,
+            "macro_f1": 0.4660385436084334,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 847,
+              "Minor": 466,
+              "Moderate": 1748
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.45336481700118064,
+                "recall": 0.4752475247524752,
+                "f1": 0.46404833836858006,
+                "support": 808
+              },
+              "Minor": {
+                "precision": 0.1459227467811159,
+                "recall": 0.5151515151515151,
+                "f1": 0.22742474916387959,
+                "support": 132
+              },
+              "Moderate": {
+                "precision": 0.7820366132723112,
+                "recall": 0.6445073078736445,
+                "f1": 0.7066425432928405,
+                "support": 2121
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                384,
+                90,
+                334
+              ],
+              [
+                17,
+                68,
+                47
+              ],
+              [
+                446,
+                308,
+                1367
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.2873406913127352,
+          "binary_macro_f1": 0.21105241989317833,
+          "binary_predicted_positive_count": 61414,
+          "prr_masked_rmse": 4.63966056923403,
+          "prr_valid_positive_entries": 33449,
+          "rows": 3061
+        },
+        {
+          "fold": 3,
+          "severity_accuracy": 0.4339015760694757,
+          "severity_macro_f1": 0.2970800560293249,
+          "severity": {
+            "accuracy": 0.4339015760694757,
+            "macro_f1": 0.2970800560293249,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 199,
+              "Minor": 1188,
+              "Moderate": 1722
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.48743718592964824,
+                "recall": 0.11506524317912219,
+                "f1": 0.18618042226487524,
+                "support": 843
+              },
+              "Minor": {
+                "precision": 0.04882154882154882,
+                "recall": 0.5321100917431193,
+                "f1": 0.08943716268311488,
+                "support": 109
+              },
+              "Moderate": {
+                "precision": 0.6933797909407665,
+                "recall": 0.5535465924895688,
+                "f1": 0.6156225831399845,
+                "support": 2157
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                97,
+                269,
+                477
+              ],
+              [
+                0,
+                58,
+                51
+              ],
+              [
+                102,
+                861,
+                1194
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.2895489199491741,
+          "binary_macro_f1": 0.19292491526398878,
+          "binary_predicted_positive_count": 66876,
+          "prr_masked_rmse": 4.830457712044409,
+          "prr_valid_positive_entries": 33860,
+          "rows": 3109
+        },
+        {
+          "fold": 4,
+          "severity_accuracy": 0.566383257030739,
+          "severity_macro_f1": 0.4297387750212396,
+          "severity": {
+            "accuracy": 0.566383257030739,
+            "macro_f1": 0.4297387750212396,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 795,
+              "Minor": 496,
+              "Moderate": 1767
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.43018867924528303,
+                "recall": 0.4201474201474201,
+                "f1": 0.42510876320696084,
+                "support": 814
+              },
+              "Minor": {
+                "precision": 0.11088709677419355,
+                "recall": 0.4365079365079365,
+                "f1": 0.17684887459807075,
+                "support": 126
+              },
+              "Moderate": {
+                "precision": 0.7555178268251274,
+                "recall": 0.6303116147308782,
+                "f1": 0.6872586872586872,
+                "support": 2118
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                342,
+                97,
+                375
+              ],
+              [
+                14,
+                55,
+                57
+              ],
+              [
+                439,
+                344,
+                1335
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.2869952402886535,
+          "binary_macro_f1": 0.20657197579009576,
+          "binary_predicted_positive_count": 64692,
+          "prr_masked_rmse": 4.698260611513133,
+          "prr_valid_positive_entries": 33003,
+          "rows": 3058
+        }
+      ],
+      "fold_mean_sd": {
+        "severity_accuracy": {
+          "mean": 0.5870351290243985,
+          "sample_sd": 0.1130021353740908,
+          "min": 0.4339015760694757,
+          "max": 0.751796211626388
+        },
+        "severity_macro_f1": {
+          "mean": 0.44846446151961494,
+          "sample_sd": 0.1325104916180521,
+          "min": 0.2970800560293249,
+          "max": 0.6570687171259625
+        },
+        "binary_micro_f1": {
+          "mean": 0.35302503028664506,
+          "sample_sd": 0.15317104459827016,
+          "min": 0.27442100307154227,
+          "max": 0.6268192968111201
+        },
+        "binary_macro_f1": {
+          "mean": 0.28443385665810494,
+          "sample_sd": 0.1893393390791192,
+          "min": 0.1888860161369187,
+          "max": 0.6227339562063432
+        },
+        "prr_masked_rmse": {
+          "mean": 4.744914503115832,
+          "sample_sd": 0.08662130661833903,
+          "min": 4.63966056923403,
+          "max": 4.838255996406128
+        }
+      },
+      "source_manifest": {
+        "status": "completed_selected_folds",
+        "adaptation": true,
+        "created_utc": "2026-10-23T21:02:07.630750+00:00",
+        "seed": 42,
+        "folds": 5,
+        "selected_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "device": "cuda",
+        "git_commit": "ca0a95d63f53e5b8758744d019619f58f558b274",
+        "configuration": {
+          "data": {
+            "train_csv": "../../data/raw/train.csv",
+            "prepared_dir": "data/processed",
+            "output_dir": "runs/final_comparison"
+          },
+          "features": {
+            "morgan_bits": 2048,
+            "morgan_radius": 2,
+            "maccs_bits": 167
+          },
+          "model": {
+            "hidden_dim": 64,
+            "attention_heads": 2,
+            "gat_layers": 2,
+            "dropout": 0.25
+          },
+          "training": {
+            "seed": 42,
+            "folds": 5,
+            "epochs": 50,
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001,
+            "patience": 5,
+            "early_stopping_min_delta": 0.001,
+            "selection_metric": "severity_macro_f1",
+            "device": "auto",
+            "max_rows": null
+          }
+        },
+        "effective_training": {
+          "batching": "full fold graph and pair rows",
+          "mixed_precision": false,
+          "optimizer": "AdamW",
+          "gradient_clip_norm": 1.0,
+          "selection_metric": "severity_macro_f1",
+          "outer_train_refit": true,
+          "task_balancing": "fit-only inverse-frequency severity and binary-positive weights; fit-only positive log1p(PRR) standardization; equal summed task losses"
+        },
+        "run_identity": {
+          "seed": 42,
+          "folds": 5,
+          "selected_folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "configuration": {
+            "data": {
+              "train_csv": "../../data/raw/train.csv",
+              "prepared_dir": "data/processed",
+              "output_dir": "runs/final_comparison"
+            },
+            "features": {
+              "morgan_bits": 2048,
+              "morgan_radius": 2,
+              "maccs_bits": 167
+            },
+            "model": {
+              "hidden_dim": 64,
+              "attention_heads": 2,
+              "gat_layers": 2,
+              "dropout": 0.25
+            },
+            "training": {
+              "seed": 42,
+              "folds": 5,
+              "epochs": 50,
+              "learning_rate": 0.001,
+              "weight_decay": 0.0001,
+              "patience": 5,
+              "early_stopping_min_delta": 0.001,
+              "selection_metric": "severity_macro_f1",
+              "device": "auto",
+              "max_rows": null
+            }
+          },
+          "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+          "row_count": 15284,
+          "cli_overrides": {
+            "epochs": null,
+            "max_rows": null,
+            "device": "auto",
+            "fold": null,
+            "refit_on_outer_train": true
+          }
+        },
+        "runtime": {
+          "python": "3.11.16",
+          "pytorch": "2.11.0+cu130",
+          "cuda_available": true,
+          "device": "cuda",
+          "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+        },
+        "dataset": {
+          "source": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+          "source_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+          "rows": 15284,
+          "unique_drugs": 958,
+          "binary_columns": [
+            "Target_Binary_Abdominal_pain",
+            "Target_Binary_Anaemia",
+            "Target_Binary_Anxiety",
+            "Target_Binary_Arthralgia",
+            "Target_Binary_Asthenia",
+            "Target_Binary_Atrial_fibrillation",
+            "Target_Binary_Back_pain",
+            "Target_Binary_Chest_pain",
+            "Target_Binary_Condition_aggravated",
+            "Target_Binary_Confusional_state",
+            "Target_Binary_Constipation",
+            "Target_Binary_Cough",
+            "Target_Binary_Death",
+            "Target_Binary_Decreased_appetite",
+            "Target_Binary_Dehydration",
+            "Target_Binary_Depression",
+            "Target_Binary_Diarrhoea",
+            "Target_Binary_Dizziness",
+            "Target_Binary_Drug_ineffective",
+            "Target_Binary_Drug_interaction",
+            "Target_Binary_Dyspnoea",
+            "Target_Binary_Fall",
+            "Target_Binary_Fatigue",
+            "Target_Binary_Gait_disturbance",
+            "Target_Binary_General_physical_health_deterioration",
+            "Target_Binary_Haemoglobin_decreased",
+            "Target_Binary_Headache",
+            "Target_Binary_Hypertension",
+            "Target_Binary_Hypoaesthesia",
+            "Target_Binary_Hypotension",
+            "Target_Binary_Insomnia",
+            "Target_Binary_Loss_of_consciousness",
+            "Target_Binary_Malaise",
+            "Target_Binary_Myocardial_infarction",
+            "Target_Binary_Nausea",
+            "Target_Binary_Oedema_peripheral",
+            "Target_Binary_Pain",
+            "Target_Binary_Pain_in_extremity",
+            "Target_Binary_Pneumonia",
+            "Target_Binary_Pruritus",
+            "Target_Binary_Pyrexia",
+            "Target_Binary_Rash",
+            "Target_Binary_Renal_failure",
+            "Target_Binary_Renal_failure_acute",
+            "Target_Binary_Somnolence",
+            "Target_Binary_Tremor",
+            "Target_Binary_Urinary_tract_infection",
+            "Target_Binary_Vomiting",
+            "Target_Binary_Weight_decreased",
+            "Target_Binary_Weight_increased"
+          ],
+          "prr_columns": [
+            "Target_PRR_Abdominal_pain",
+            "Target_PRR_Anaemia",
+            "Target_PRR_Anxiety",
+            "Target_PRR_Arthralgia",
+            "Target_PRR_Asthenia",
+            "Target_PRR_Atrial_fibrillation",
+            "Target_PRR_Back_pain",
+            "Target_PRR_Chest_pain",
+            "Target_PRR_Condition_aggravated",
+            "Target_PRR_Confusional_state",
+            "Target_PRR_Constipation",
+            "Target_PRR_Cough",
+            "Target_PRR_Death",
+            "Target_PRR_Decreased_appetite",
+            "Target_PRR_Dehydration",
+            "Target_PRR_Depression",
+            "Target_PRR_Diarrhoea",
+            "Target_PRR_Dizziness",
+            "Target_PRR_Drug_ineffective",
+            "Target_PRR_Drug_interaction",
+            "Target_PRR_Dyspnoea",
+            "Target_PRR_Fall",
+            "Target_PRR_Fatigue",
+            "Target_PRR_Gait_disturbance",
+            "Target_PRR_General_physical_health_deterioration",
+            "Target_PRR_Haemoglobin_decreased",
+            "Target_PRR_Headache",
+            "Target_PRR_Hypertension",
+            "Target_PRR_Hypoaesthesia",
+            "Target_PRR_Hypotension",
+            "Target_PRR_Insomnia",
+            "Target_PRR_Loss_of_consciousness",
+            "Target_PRR_Malaise",
+            "Target_PRR_Myocardial_infarction",
+            "Target_PRR_Nausea",
+            "Target_PRR_Oedema_peripheral",
+            "Target_PRR_Pain",
+            "Target_PRR_Pain_in_extremity",
+            "Target_PRR_Pneumonia",
+            "Target_PRR_Pruritus",
+            "Target_PRR_Pyrexia",
+            "Target_PRR_Rash",
+            "Target_PRR_Renal_failure",
+            "Target_PRR_Renal_failure_acute",
+            "Target_PRR_Somnolence",
+            "Target_PRR_Tremor",
+            "Target_PRR_Urinary_tract_infection",
+            "Target_PRR_Vomiting",
+            "Target_PRR_Weight_decreased",
+            "Target_PRR_Weight_increased"
+          ],
+          "severity_labels": [
+            "Major",
+            "Minor",
+            "Moderate"
+          ],
+          "severity_counts": {
+            "Major": 4086,
+            "Minor": 630,
+            "Moderate": 10568
+          },
+          "rdkit_version": "2026.03.6",
+          "feature_dimensions": {
+            "morgan": 2048,
+            "maccs": 167,
+            "descriptors": 11
+          },
+          "label_semantics": "supplied targets only; severity is not an interaction-type proxy"
+        },
+        "fold_results": [
+          {
+            "fold": 0,
+            "fit_rows": 9228,
+            "early_stop_rows": 2994,
+            "outer_train_rows": 12222,
+            "validation_rows": 3062,
+            "selected_epoch": 50,
+            "selection_metric": "severity_macro_f1",
+            "best_selection_value": 0.676022311974125,
+            "training_seconds": 4.304938793182373,
+            "refit_seconds": 1.7809643745422363,
+            "best_inner_validation_loss": 2.2973461151123047,
+            "parameter_update_l2_from_initialization": 7.745300769805908,
+            "cuda_peak_allocated_bytes": 219525632
+          },
+          {
+            "fold": 1,
+            "fit_rows": 9229,
+            "early_stop_rows": 3061,
+            "outer_train_rows": 12290,
+            "validation_rows": 2994,
+            "selected_epoch": 8,
+            "selection_metric": "severity_macro_f1",
+            "best_selection_value": 0.46907271521960664,
+            "training_seconds": 0.8485002517700195,
+            "refit_seconds": 0.2837808132171631,
+            "best_inner_validation_loss": 3.1239678859710693,
+            "parameter_update_l2_from_initialization": 1.9383922815322876,
+            "cuda_peak_allocated_bytes": 221813760
+          },
+          {
+            "fold": 2,
+            "fit_rows": 9114,
+            "early_stop_rows": 3109,
+            "outer_train_rows": 12223,
+            "validation_rows": 3061,
+            "selected_epoch": 9,
+            "selection_metric": "severity_macro_f1",
+            "best_selection_value": 0.4063282827205674,
+            "training_seconds": 0.937755823135376,
+            "refit_seconds": 0.31730103492736816,
+            "best_inner_validation_loss": 3.2024049758911133,
+            "parameter_update_l2_from_initialization": 2.0933847427368164,
+            "cuda_peak_allocated_bytes": 221023744
+          },
+          {
+            "fold": 3,
+            "fit_rows": 9117,
+            "early_stop_rows": 3058,
+            "outer_train_rows": 12175,
+            "validation_rows": 3109,
+            "selected_epoch": 6,
+            "selection_metric": "severity_macro_f1",
+            "best_selection_value": 0.4231286589634467,
+            "training_seconds": 0.715928316116333,
+            "refit_seconds": 0.23131823539733887,
+            "best_inner_validation_loss": 3.176344871520996,
+            "parameter_update_l2_from_initialization": 1.6112415790557861,
+            "cuda_peak_allocated_bytes": 219628032
+          },
+          {
+            "fold": 4,
+            "fit_rows": 9164,
+            "early_stop_rows": 3062,
+            "outer_train_rows": 12226,
+            "validation_rows": 3058,
+            "selected_epoch": 7,
+            "selection_metric": "severity_macro_f1",
+            "best_selection_value": 0.4449866491784209,
+            "training_seconds": 0.7747673988342285,
+            "refit_seconds": 0.26412391662597656,
+            "best_inner_validation_loss": 3.184553623199463,
+            "parameter_update_l2_from_initialization": 1.7842317819595337,
+            "cuda_peak_allocated_bytes": 223700480
+          }
+        ],
+        "validation": "ddi-pair-fold-v1; unordered raw-SMILES pairs; target-blind",
+        "early_stopping": "target-blind pair-grouped inner split drawn from each outer training partition; outer fold used only for final predictions",
+        "reproducibility_note": "Fixed seeds and target-blind deterministic folds; GPU scatter reductions may prevent bitwise-identical CUDA runs."
+      }
+    },
+    "classical_extratrees": {
+      "pooled_oof": {
+        "rows": 15284,
+        "severity": {
+          "accuracy": 0.7577859199162523,
+          "macro_f1": 0.6858754208398503,
+          "labels": [
+            "Major",
+            "Minor",
+            "Moderate"
+          ],
+          "predicted_counts": {
+            "Major": 5553,
+            "Minor": 855,
+            "Moderate": 8876
+          },
+          "per_class": {
+            "Major": {
+              "precision": 0.5789663245092743,
+              "recall": 0.7868330885952032,
+              "f1": 0.6670816474738044,
+              "support": 4086
+            },
+            "Minor": {
+              "precision": 0.4982456140350877,
+              "recall": 0.6761904761904762,
+              "f1": 0.5737373737373738,
+              "support": 630
+            },
+            "Moderate": {
+              "precision": 0.8946597566471384,
+              "recall": 0.7514193792581377,
+              "f1": 0.8168072413083728,
+              "support": 10568
+            }
+          },
+          "confusion_matrix_true_rows_predicted_columns": [
+            [
+              3215,
+              78,
+              793
+            ],
+            [
+              62,
+              426,
+              142
+            ],
+            [
+              2276,
+              351,
+              7941
+            ]
+          ]
+        },
+        "binary": {
+          "threshold": 0.5,
+          "micro_f1": 0.5988245164747794,
+          "macro_f1": 0.5968199008086272,
+          "micro_precision": 0.46907968536016353,
+          "micro_recall": 0.8277853343372762,
+          "true_positive_count": 164684,
+          "predicted_positive_count": 290618,
+          "valid_entries": 764200,
+          "per_label": {
+            "Target_Binary_Abdominal_pain": {
+              "precision": 0.4542945283325215,
+              "recall": 0.8514911746804625,
+              "f1": 0.5924827951296983,
+              "support": 3286,
+              "predicted_positive": 6159
+            },
+            "Target_Binary_Anaemia": {
+              "precision": 0.4990250243743906,
+              "recall": 0.8331524688008681,
+              "f1": 0.6241869918699187,
+              "support": 3686,
+              "predicted_positive": 6154
+            },
+            "Target_Binary_Anxiety": {
+              "precision": 0.47449664429530203,
+              "recall": 0.8416666666666667,
+              "f1": 0.6068669527896996,
+              "support": 3360,
+              "predicted_positive": 5960
+            },
+            "Target_Binary_Arthralgia": {
+              "precision": 0.48438042346407495,
+              "recall": 0.8274533056626149,
+              "f1": 0.611056376573618,
+              "support": 3373,
+              "predicted_positive": 5762
+            },
+            "Target_Binary_Asthenia": {
+              "precision": 0.49199874490116097,
+              "recall": 0.8387269323348489,
+              "f1": 0.6201918322950658,
+              "support": 3739,
+              "predicted_positive": 6374
+            },
+            "Target_Binary_Atrial_fibrillation": {
+              "precision": 0.44067142581516494,
+              "recall": 0.8025298664792692,
+              "f1": 0.5689376011956657,
+              "support": 2846,
+              "predicted_positive": 5183
+            },
+            "Target_Binary_Back_pain": {
+              "precision": 0.46051952520213313,
+              "recall": 0.8270003089280198,
+              "f1": 0.5916022099447514,
+              "support": 3237,
+              "predicted_positive": 5813
+            },
+            "Target_Binary_Chest_pain": {
+              "precision": 0.4666021297192643,
+              "recall": 0.8510888758092996,
+              "f1": 0.6027511463109629,
+              "support": 3398,
+              "predicted_positive": 6198
+            },
+            "Target_Binary_Condition_aggravated": {
+              "precision": 0.41774658027357814,
+              "recall": 0.8268614178838618,
+              "f1": 0.5550639722587588,
+              "support": 2807,
+              "predicted_positive": 5556
+            },
+            "Target_Binary_Confusional_state": {
+              "precision": 0.4472049689440994,
+              "recall": 0.8126410835214447,
+              "f1": 0.5769230769230769,
+              "support": 3101,
+              "predicted_positive": 5635
+            },
+            "Target_Binary_Constipation": {
+              "precision": 0.4481870053377508,
+              "recall": 0.8141089936476095,
+              "f1": 0.5781101614434948,
+              "support": 2991,
+              "predicted_positive": 5433
+            },
+            "Target_Binary_Cough": {
+              "precision": 0.45697432338653715,
+              "recall": 0.8267419962335216,
+              "f1": 0.5886033519553072,
+              "support": 3186,
+              "predicted_positive": 5764
+            },
+            "Target_Binary_Death": {
+              "precision": 0.46118331053351574,
+              "recall": 0.8155427880254007,
+              "f1": 0.5891862370289459,
+              "support": 3307,
+              "predicted_positive": 5848
+            },
+            "Target_Binary_Decreased_appetite": {
+              "precision": 0.4541147569749079,
+              "recall": 0.8271013103227869,
+              "f1": 0.5863162664250113,
+              "support": 3129,
+              "predicted_positive": 5699
+            },
+            "Target_Binary_Dehydration": {
+              "precision": 0.4594594594594595,
+              "recall": 0.8131137155527399,
+              "f1": 0.5871454711802379,
+              "support": 3157,
+              "predicted_positive": 5587
+            },
+            "Target_Binary_Depression": {
+              "precision": 0.4732997042963994,
+              "recall": 0.8408529048207664,
+              "f1": 0.6056761268781302,
+              "support": 3236,
+              "predicted_positive": 5749
+            },
+            "Target_Binary_Diarrhoea": {
+              "precision": 0.5290118577075099,
+              "recall": 0.8385964912280702,
+              "f1": 0.6487639360155114,
+              "support": 3990,
+              "predicted_positive": 6325
+            },
+            "Target_Binary_Dizziness": {
+              "precision": 0.501312766655727,
+              "recall": 0.8283622559652929,
+              "f1": 0.6246166428133306,
+              "support": 3688,
+              "predicted_positive": 6094
+            },
+            "Target_Binary_Drug_ineffective": {
+              "precision": 0.46432709816255585,
+              "recall": 0.8220984759671747,
+              "f1": 0.5934623928911457,
+              "support": 3412,
+              "predicted_positive": 6041
+            },
+            "Target_Binary_Drug_interaction": {
+              "precision": 0.4486733760292772,
+              "recall": 0.804725959960617,
+              "f1": 0.5761278195488722,
+              "support": 3047,
+              "predicted_positive": 5465
+            },
+            "Target_Binary_Dyspnoea": {
+              "precision": 0.5279666254635352,
+              "recall": 0.8443291326908822,
+              "f1": 0.6496815286624203,
+              "support": 4047,
+              "predicted_positive": 6472
+            },
+            "Target_Binary_Fall": {
+              "precision": 0.4813284864507601,
+              "recall": 0.8377911993097498,
+              "f1": 0.6113967887501311,
+              "support": 3477,
+              "predicted_positive": 6052
+            },
+            "Target_Binary_Fatigue": {
+              "precision": 0.5187250996015936,
+              "recall": 0.8276125095347063,
+              "f1": 0.6377351097178683,
+              "support": 3933,
+              "predicted_positive": 6275
+            },
+            "Target_Binary_Gait_disturbance": {
+              "precision": 0.43972164754560844,
+              "recall": 0.8067632850241546,
+              "f1": 0.5692026780279975,
+              "support": 2898,
+              "predicted_positive": 5317
+            },
+            "Target_Binary_General_physical_health_deterioration": {
+              "precision": 0.43703703703703706,
+              "recall": 0.7872191011235955,
+              "f1": 0.5620456254700427,
+              "support": 2848,
+              "predicted_positive": 5130
+            },
+            "Target_Binary_Haemoglobin_decreased": {
+              "precision": 0.4303942106265473,
+              "recall": 0.8126573175116865,
+              "f1": 0.5627490039840638,
+              "support": 2781,
+              "predicted_positive": 5251
+            },
+            "Target_Binary_Headache": {
+              "precision": 0.48530805687203793,
+              "recall": 0.842798353909465,
+              "f1": 0.6159398496240601,
+              "support": 3645,
+              "predicted_positive": 6330
+            },
+            "Target_Binary_Hypertension": {
+              "precision": 0.46686596910812156,
+              "recall": 0.8371054198927933,
+              "f1": 0.5994242456551871,
+              "support": 3358,
+              "predicted_positive": 6021
+            },
+            "Target_Binary_Hypoaesthesia": {
+              "precision": 0.4371794871794872,
+              "recall": 0.8216867469879519,
+              "f1": 0.5707112970711297,
+              "support": 2905,
+              "predicted_positive": 5460
+            },
+            "Target_Binary_Hypotension": {
+              "precision": 0.4724423313963726,
+              "recall": 0.8255384615384616,
+              "f1": 0.6009631537686191,
+              "support": 3250,
+              "predicted_positive": 5679
+            },
+            "Target_Binary_Insomnia": {
+              "precision": 0.4523851746763611,
+              "recall": 0.8207850707850708,
+              "f1": 0.5832856979535841,
+              "support": 3108,
+              "predicted_positive": 5639
+            },
+            "Target_Binary_Loss_of_consciousness": {
+              "precision": 0.4297597042513863,
+              "recall": 0.826226012793177,
+              "f1": 0.5654182879377432,
+              "support": 2814,
+              "predicted_positive": 5410
+            },
+            "Target_Binary_Malaise": {
+              "precision": 0.4721599724185485,
+              "recall": 0.8215356928614277,
+              "f1": 0.599671592775041,
+              "support": 3334,
+              "predicted_positive": 5801
+            },
+            "Target_Binary_Myocardial_infarction": {
+              "precision": 0.43050475493782003,
+              "recall": 0.8202090592334494,
+              "f1": 0.5646437994722955,
+              "support": 2870,
+              "predicted_positive": 5468
+            },
+            "Target_Binary_Nausea": {
+              "precision": 0.5337756332931243,
+              "recall": 0.8444656488549618,
+              "f1": 0.6541019955654102,
+              "support": 4192,
+              "predicted_positive": 6632
+            },
+            "Target_Binary_Oedema_peripheral": {
+              "precision": 0.47866822820813115,
+              "recall": 0.8336247086247086,
+              "f1": 0.608141141460304,
+              "support": 3432,
+              "predicted_positive": 5977
+            },
+            "Target_Binary_Pain": {
+              "precision": 0.5028076367720199,
+              "recall": 0.8350652811084466,
+              "f1": 0.6276787502503505,
+              "support": 3753,
+              "predicted_positive": 6233
+            },
+            "Target_Binary_Pain_in_extremity": {
+              "precision": 0.45823035096391496,
+              "recall": 0.8427272727272728,
+              "f1": 0.5936599423631124,
+              "support": 3300,
+              "predicted_positive": 6069
+            },
+            "Target_Binary_Pneumonia": {
+              "precision": 0.4974691553305916,
+              "recall": 0.8429375502546235,
+              "f1": 0.6256838754600617,
+              "support": 3731,
+              "predicted_positive": 6322
+            },
+            "Target_Binary_Pruritus": {
+              "precision": 0.43041894353369764,
+              "recall": 0.8207711010767628,
+              "f1": 0.5647030708567332,
+              "support": 2879,
+              "predicted_positive": 5490
+            },
+            "Target_Binary_Pyrexia": {
+              "precision": 0.5109872089209577,
+              "recall": 0.8263060196234421,
+              "f1": 0.631472286959165,
+              "support": 3771,
+              "predicted_positive": 6098
+            },
+            "Target_Binary_Rash": {
+              "precision": 0.4675698560541914,
+              "recall": 0.8236873508353222,
+              "f1": 0.596521551258507,
+              "support": 3352,
+              "predicted_positive": 5905
+            },
+            "Target_Binary_Renal_failure": {
+              "precision": 0.4470588235294118,
+              "recall": 0.8512,
+              "f1": 0.5862258953168044,
+              "support": 3125,
+              "predicted_positive": 5950
+            },
+            "Target_Binary_Renal_failure_acute": {
+              "precision": 0.48734409391049155,
+              "recall": 0.8248990996584912,
+              "f1": 0.6127060993889081,
+              "support": 3221,
+              "predicted_positive": 5452
+            },
+            "Target_Binary_Somnolence": {
+              "precision": 0.4373421410530406,
+              "recall": 0.8073888091822095,
+              "f1": 0.5673597983616887,
+              "support": 2788,
+              "predicted_positive": 5147
+            },
+            "Target_Binary_Tremor": {
+              "precision": 0.4267337807606264,
+              "recall": 0.8204301075268817,
+              "f1": 0.5614422369389257,
+              "support": 2790,
+              "predicted_positive": 5364
+            },
+            "Target_Binary_Urinary_tract_infection": {
+              "precision": 0.44348781828173656,
+              "recall": 0.8143289606458123,
+              "f1": 0.5742409867172675,
+              "support": 2973,
+              "predicted_positive": 5459
+            },
+            "Target_Binary_Vomiting": {
+              "precision": 0.5207109982542454,
+              "recall": 0.8314749113025849,
+              "f1": 0.6403825509905338,
+              "support": 3946,
+              "predicted_positive": 6301
+            },
+            "Target_Binary_Weight_decreased": {
+              "precision": 0.4807167235494881,
+              "recall": 0.8265845070422535,
+              "f1": 0.6078981441519206,
+              "support": 3408,
+              "predicted_positive": 5860
+            },
+            "Target_Binary_Weight_increased": {
+              "precision": 0.4340627973358706,
+              "recall": 0.8207988485066571,
+              "f1": 0.5678366940502863,
+              "support": 2779,
+              "predicted_positive": 5255
+            }
+          }
+        },
+        "prr": {
+          "definition": "RMSE over entries with finite positive ground-truth PRR only; zeros/missing values excluded",
+          "masked_rmse": 4.541280119754711,
+          "masked_mae": 2.168190502903045,
+          "valid_positive_entries": 164684
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "severity_accuracy": 0.7501632919660353,
+          "severity_macro_f1": 0.6915614353754819,
+          "severity": {
+            "accuracy": 0.7501632919660353,
+            "macro_f1": 0.6915614353754819,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 1136,
+              "Minor": 195,
+              "Moderate": 1731
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.5669014084507042,
+                "recall": 0.7940813810110974,
+                "f1": 0.6615305598356446,
+                "support": 811
+              },
+              "Minor": {
+                "precision": 0.5230769230769231,
+                "recall": 0.7183098591549296,
+                "f1": 0.6053412462908012,
+                "support": 142
+              },
+              "Moderate": {
+                "precision": 0.8960138648180243,
+                "recall": 0.7354196301564723,
+                "f1": 0.8078125,
+                "support": 2109
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                644,
+                13,
+                154
+              ],
+              [
+                14,
+                102,
+                26
+              ],
+              [
+                478,
+                80,
+                1551
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.5963950007327234,
+          "binary_macro_f1": 0.5943424847624708,
+          "binary_predicted_positive_count": 61812,
+          "prr_masked_rmse": 4.714803166506856,
+          "prr_valid_positive_entries": 33722,
+          "rows": 3062
+        },
+        {
+          "fold": 1,
+          "severity_accuracy": 0.7695390781563126,
+          "severity_macro_f1": 0.6920135434657175,
+          "severity": {
+            "accuracy": 0.7695390781563126,
+            "macro_f1": 0.6920135434657175,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 1081,
+              "Minor": 170,
+              "Moderate": 1743
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.599444958371878,
+                "recall": 0.8,
+                "f1": 0.6853516657852988,
+                "support": 810
+              },
+              "Minor": {
+                "precision": 0.4823529411764706,
+                "recall": 0.6776859504132231,
+                "f1": 0.563573883161512,
+                "support": 121
+              },
+              "Moderate": {
+                "precision": 0.9030407343660356,
+                "recall": 0.7629665535627727,
+                "f1": 0.8271150814503415,
+                "support": 2063
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                648,
+                22,
+                140
+              ],
+              [
+                10,
+                82,
+                29
+              ],
+              [
+                423,
+                66,
+                1574
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.5911788067093399,
+          "binary_macro_f1": 0.5891897697043239,
+          "binary_predicted_positive_count": 54962,
+          "prr_masked_rmse": 4.522086091901689,
+          "prr_valid_positive_entries": 30650,
+          "rows": 2994
+        },
+        {
+          "fold": 2,
+          "severity_accuracy": 0.7628226069911793,
+          "severity_macro_f1": 0.6905030547829311,
+          "severity": {
+            "accuracy": 0.7628226069911793,
+            "macro_f1": 0.6905030547829311,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 1033,
+              "Minor": 189,
+              "Moderate": 1839
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.5895450145208132,
+                "recall": 0.7537128712871287,
+                "f1": 0.6615969581749049,
+                "support": 808
+              },
+              "Minor": {
+                "precision": 0.4973544973544973,
+                "recall": 0.7121212121212122,
+                "f1": 0.5856697819314641,
+                "support": 132
+              },
+              "Moderate": {
+                "precision": 0.8874388254486134,
+                "recall": 0.7694483734087695,
+                "f1": 0.8242424242424242,
+                "support": 2121
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                609,
+                21,
+                178
+              ],
+              [
+                9,
+                94,
+                29
+              ],
+              [
+                415,
+                74,
+                1632
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.604214793183106,
+          "binary_macro_f1": 0.6022292329421388,
+          "binary_predicted_positive_count": 58323,
+          "prr_masked_rmse": 4.419027222176727,
+          "prr_valid_positive_entries": 33449,
+          "rows": 3061
+        },
+        {
+          "fold": 3,
+          "severity_accuracy": 0.7407526535863622,
+          "severity_macro_f1": 0.6579306428599168,
+          "severity": {
+            "accuracy": 0.7407526535863622,
+            "macro_f1": 0.6579306428599168,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 1201,
+              "Minor": 144,
+              "Moderate": 1764
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.5528726061615321,
+                "recall": 0.7876631079478055,
+                "f1": 0.649706457925636,
+                "support": 843
+              },
+              "Minor": {
+                "precision": 0.4583333333333333,
+                "recall": 0.6055045871559633,
+                "f1": 0.5217391304347826,
+                "support": 109
+              },
+              "Moderate": {
+                "precision": 0.8917233560090703,
+                "recall": 0.7292535929531757,
+                "f1": 0.8023463402193318,
+                "support": 2157
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                664,
+                15,
+                164
+              ],
+              [
+                16,
+                66,
+                27
+              ],
+              [
+                521,
+                63,
+                1573
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.5923891891891891,
+          "binary_macro_f1": 0.5903762439521807,
+          "binary_predicted_positive_count": 58640,
+          "prr_masked_rmse": 4.601689997982199,
+          "prr_valid_positive_entries": 33860,
+          "rows": 3109
+        },
+        {
+          "fold": 4,
+          "severity_accuracy": 0.7661870503597122,
+          "severity_macro_f1": 0.6935234869631995,
+          "severity": {
+            "accuracy": 0.7661870503597122,
+            "macro_f1": 0.6935234869631995,
+            "labels": [
+              "Major",
+              "Minor",
+              "Moderate"
+            ],
+            "predicted_counts": {
+              "Major": 1102,
+              "Minor": 157,
+              "Moderate": 1799
+            },
+            "per_class": {
+              "Major": {
+                "precision": 0.5898366606170599,
+                "recall": 0.7985257985257985,
+                "f1": 0.6784968684759917,
+                "support": 814
+              },
+              "Minor": {
+                "precision": 0.5222929936305732,
+                "recall": 0.6507936507936508,
+                "f1": 0.5795053003533569,
+                "support": 126
+              },
+              "Moderate": {
+                "precision": 0.8954974986103391,
+                "recall": 0.7606232294617564,
+                "f1": 0.8225682920602502,
+                "support": 2118
+              }
+            },
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                650,
+                7,
+                157
+              ],
+              [
+                13,
+                82,
+                31
+              ],
+              [
+                439,
+                68,
+                1611
+              ]
+            ]
+          },
+          "binary_micro_f1": 0.6098081972319879,
+          "binary_macro_f1": 0.6080234718629954,
+          "binary_predicted_positive_count": 56881,
+          "prr_masked_rmse": 4.437026990216855,
+          "prr_valid_positive_entries": 33003,
+          "rows": 3058
+        }
+      ],
+      "fold_mean_sd": {
+        "severity_accuracy": {
+          "mean": 0.7578929362119204,
+          "sample_sd": 0.012065066248568308,
+          "min": 0.7407526535863622,
+          "max": 0.7695390781563126
+        },
+        "severity_macro_f1": {
+          "mean": 0.6851064326894494,
+          "sample_sd": 0.01523047212398852,
+          "min": 0.6579306428599168,
+          "max": 0.6935234869631995
+        },
+        "binary_micro_f1": {
+          "mean": 0.5987971974092693,
+          "sample_sd": 0.007991643387670581,
+          "min": 0.5911788067093399,
+          "max": 0.6098081972319879
+        },
+        "binary_macro_f1": {
+          "mean": 0.596832240644822,
+          "sample_sd": 0.008072442656367598,
+          "min": 0.5891897697043239,
+          "max": 0.6080234718629954
+        },
+        "prr_masked_rmse": {
+          "mean": 4.538926693756865,
+          "sample_sd": 0.12238750422514869,
+          "min": 4.419027222176727,
+          "max": 4.714803166506856
+        }
+      },
+      "source_manifest": {
+        "status": "completed",
+        "model": "classical ExtraTrees severity and independent per-label binary classifiers; positive-only masked ExtraTrees PRR regressors",
+        "seed": 42,
+        "created_utc": "2026-10-23T21:02:10.884475+00:00",
+        "dataset": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+        "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+        "rows": 15284,
+        "fold_protocol": "ddi-pair-fold-v1; seed 42; unordered raw-SMILES pair; outer folds 0..4",
+        "inner_protocol": "same seed-42 pair hashes; stop fold=(outer fold+1)%5; fixed estimators require no hyperparameter selection; final estimators fit all outer-training rows",
+        "feature_sets": {
+          "morgan": [
+            "morgan"
+          ],
+          "maccs": [
+            "maccs"
+          ],
+          "physchem": [
+            "descriptors"
+          ],
+          "fingerprints": [
+            "morgan",
+            "maccs"
+          ],
+          "all": [
+            "morgan",
+            "maccs",
+            "descriptors"
+          ]
+        },
+        "severity_configuration": {
+          "n_estimators": 200,
+          "max_depth": 14,
+          "max_leaf_nodes": 256,
+          "min_samples_leaf": 4,
+          "max_features": "sqrt",
+          "class_weight": "balanced"
+        },
+        "binary_configuration": {
+          "estimator": "one ExtraTreesClassifier per target",
+          "n_estimators": 25,
+          "max_depth": 14,
+          "max_leaf_nodes": 256,
+          "min_samples_leaf": 4,
+          "max_features": "sqrt",
+          "class_weight": "balanced per target using outer-training labels only",
+          "threshold": 0.5
+        },
+        "prr_configuration": {
+          "estimator": "one ExtraTreesRegressor per target",
+          "n_estimators": 10,
+          "max_depth": 12,
+          "max_leaf_nodes": 256,
+          "min_samples_leaf": 4,
+          "max_features": 0.5,
+          "target": "positive-only log1p(PRR); fit-scope train mean/std; inverse with expm1 and clip at zero"
+        },
+        "runtime": {
+          "python": "3.11.16",
+          "scikit_learn": "1.9.1",
+          "device": "cpu"
+        },
+        "fold_results": [
+          {
+            "fold": 0,
+            "fit_rows": 12222,
+            "inner_fit_rows": 9228,
+            "inner_stop_rows": 2994,
+            "validation_rows": 3062,
+            "duration_seconds": 384.58699530002195
+          },
+          {
+            "fold": 1,
+            "fit_rows": 12290,
+            "inner_fit_rows": 9229,
+            "inner_stop_rows": 3061,
+            "validation_rows": 2994,
+            "duration_seconds": 389.5938215000788
+          },
+          {
+            "fold": 2,
+            "fit_rows": 12223,
+            "inner_fit_rows": 9114,
+            "inner_stop_rows": 3109,
+            "validation_rows": 3061,
+            "duration_seconds": 456.0560406000586
+          },
+          {
+            "fold": 3,
+            "fit_rows": 12175,
+            "inner_fit_rows": 9117,
+            "inner_stop_rows": 3058,
+            "validation_rows": 3109,
+            "duration_seconds": 355.60651339998003
+          },
+          {
+            "fold": 4,
+            "fit_rows": 12226,
+            "inner_fit_rows": 9164,
+            "inner_stop_rows": 3062,
+            "validation_rows": 3058,
+            "duration_seconds": 366.28360169997904
+          }
+        ],
+        "feature_ablation_scope": "severity head only; fixed ExtraTrees estimator across feature subsets",
+        "total_training_seconds": 1952.1269725001184
+      }
+    }
+  },
+  "classical_severity_feature_ablations": {
+    "morgan": {
+      "feature_blocks": "morgan",
+      "pooled_severity": {
+        "accuracy": 0.7488877257262496,
+        "macro_f1": 0.6696344909211381,
+        "labels": [
+          "Major",
+          "Minor",
+          "Moderate"
+        ],
+        "predicted_counts": {
+          "Major": 5756,
+          "Minor": 947,
+          "Moderate": 8581
+        },
+        "per_class": {
+          "Major": {
+            "precision": 0.5710562890896456,
+            "recall": 0.8044542339696524,
+            "f1": 0.667953667953668,
+            "support": 4086
+          },
+          "Minor": {
+            "precision": 0.44350580781414994,
+            "recall": 0.6666666666666666,
+            "f1": 0.5326569435637286,
+            "support": 630
+          },
+          "Moderate": {
+            "precision": 0.9018762382006759,
+            "recall": 0.7323050719152158,
+            "f1": 0.8082928612460181,
+            "support": 10568
+          }
+        },
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            3287,
+            89,
+            710
+          ],
+          [
+            78,
+            420,
+            132
+          ],
+          [
+            2391,
+            438,
+            7739
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "accuracy": 0.7485303723056825,
+          "macro_f1": 0.6797811192220671,
+          "per_class": {
+            "Major": {
+              "precision": 0.5681034482758621,
+              "recall": 0.812577065351418,
+              "f1": 0.6686960933536276,
+              "support": 811
+            },
+            "Minor": {
+              "precision": 0.4694835680751174,
+              "recall": 0.704225352112676,
+              "f1": 0.5633802816901409,
+              "support": 142
+            },
+            "Moderate": {
+              "precision": 0.9076376554174067,
+              "recall": 0.7268847795163584,
+              "f1": 0.8072669826224329,
+              "support": 2109
+            }
+          },
+          "confusion_matrix": [
+            [
+              659,
+              17,
+              135
+            ],
+            [
+              21,
+              100,
+              21
+            ],
+            [
+              480,
+              96,
+              1533
+            ]
+          ]
+        },
+        {
+          "fold": 1,
+          "accuracy": 0.7548430193720775,
+          "macro_f1": 0.6702218776008119,
+          "per_class": {
+            "Major": {
+              "precision": 0.5831858407079646,
+              "recall": 0.8135802469135802,
+              "f1": 0.6793814432989691,
+              "support": 810
+            },
+            "Minor": {
+              "precision": 0.42934782608695654,
+              "recall": 0.6528925619834711,
+              "f1": 0.5180327868852459,
+              "support": 121
+            },
+            "Moderate": {
+              "precision": 0.905952380952381,
+              "recall": 0.7377605428986912,
+              "f1": 0.8132514026182207,
+              "support": 2063
+            }
+          },
+          "confusion_matrix": [
+            [
+              659,
+              22,
+              129
+            ],
+            [
+              13,
+              79,
+              29
+            ],
+            [
+              458,
+              83,
+              1522
+            ]
+          ]
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.7464880757922248,
+          "macro_f1": 0.6665881205353665,
+          "per_class": {
+            "Major": {
+              "precision": 0.5697356426618049,
+              "recall": 0.7735148514851485,
+              "f1": 0.6561679790026247,
+              "support": 808
+            },
+            "Minor": {
+              "precision": 0.4467005076142132,
+              "recall": 0.6666666666666666,
+              "f1": 0.5349544072948328,
+              "support": 132
+            },
+            "Moderate": {
+              "precision": 0.8896434634974533,
+              "recall": 0.7411598302687411,
+              "f1": 0.808641975308642,
+              "support": 2121
+            }
+          },
+          "confusion_matrix": [
+            [
+              625,
+              21,
+              162
+            ],
+            [
+              11,
+              88,
+              33
+            ],
+            [
+              461,
+              88,
+              1572
+            ]
+          ]
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.7362495979414603,
+          "macro_f1": 0.6458234597528444,
+          "per_class": {
+            "Major": {
+              "precision": 0.5512510088781275,
+              "recall": 0.8102016607354685,
+              "f1": 0.6560999039385207,
+              "support": 843
+            },
+            "Minor": {
+              "precision": 0.39880952380952384,
+              "recall": 0.6146788990825688,
+              "f1": 0.48375451263537905,
+              "support": 109
+            },
+            "Moderate": {
+              "precision": 0.9042303172737955,
+              "recall": 0.713490959666203,
+              "f1": 0.7976159626846333,
+              "support": 2157
+            }
+          },
+          "confusion_matrix": [
+            [
+              683,
+              18,
+              142
+            ],
+            [
+              21,
+              67,
+              21
+            ],
+            [
+              535,
+              83,
+              1539
+            ]
+          ]
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.7586657946370177,
+          "macro_f1": 0.6826368764858701,
+          "per_class": {
+            "Major": {
+              "precision": 0.5849557522123894,
+              "recall": 0.812039312039312,
+              "f1": 0.6800411522633745,
+              "support": 814
+            },
+            "Minor": {
+              "precision": 0.4648648648648649,
+              "recall": 0.6825396825396826,
+              "f1": 0.5530546623794212,
+              "support": 126
+            },
+            "Moderate": {
+              "precision": 0.9024670109007459,
+              "recall": 0.7426817752596789,
+              "f1": 0.8148148148148148,
+              "support": 2118
+            }
+          },
+          "confusion_matrix": [
+            [
+              661,
+              11,
+              142
+            ],
+            [
+              12,
+              86,
+              28
+            ],
+            [
+              457,
+              88,
+              1573
+            ]
+          ]
+        }
+      ]
+    },
+    "maccs": {
+      "feature_blocks": "maccs",
+      "pooled_severity": {
+        "accuracy": 0.7125752420832243,
+        "macro_f1": 0.6345588891062395,
+        "labels": [
+          "Major",
+          "Minor",
+          "Moderate"
+        ],
+        "predicted_counts": {
+          "Major": 5926,
+          "Minor": 777,
+          "Moderate": 8581
+        },
+        "per_class": {
+          "Major": {
+            "precision": 0.5170435369557881,
+            "recall": 0.7498776309348997,
+            "f1": 0.6120655213743508,
+            "support": 4086
+          },
+          "Minor": {
+            "precision": 0.46332046332046334,
+            "recall": 0.5714285714285714,
+            "f1": 0.511727078891258,
+            "support": 630
+          },
+          "Moderate": {
+            "precision": 0.8701783008973313,
+            "recall": 0.706566994700984,
+            "f1": 0.7798840670531099,
+            "support": 10568
+          }
+        },
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            3064,
+            65,
+            957
+          ],
+          [
+            113,
+            360,
+            157
+          ],
+          [
+            2749,
+            352,
+            7467
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "accuracy": 0.7103200522534291,
+          "macro_f1": 0.6421596998560011,
+          "per_class": {
+            "Major": {
+              "precision": 0.5128205128205128,
+              "recall": 0.7644882860665845,
+              "f1": 0.6138613861386139,
+              "support": 811
+            },
+            "Minor": {
+              "precision": 0.4857142857142857,
+              "recall": 0.5985915492957746,
+              "f1": 0.5362776025236593,
+              "support": 142
+            },
+            "Moderate": {
+              "precision": 0.8760429082240763,
+              "recall": 0.6970128022759602,
+              "f1": 0.7763401109057301,
+              "support": 2109
+            }
+          },
+          "confusion_matrix": [
+            [
+              620,
+              12,
+              179
+            ],
+            [
+              28,
+              85,
+              29
+            ],
+            [
+              561,
+              78,
+              1470
+            ]
+          ]
+        },
+        {
+          "fold": 1,
+          "accuracy": 0.7140948563794255,
+          "macro_f1": 0.6301731905451594,
+          "per_class": {
+            "Major": {
+              "precision": 0.5249343832020997,
+              "recall": 0.7407407407407407,
+              "f1": 0.6144393241167435,
+              "support": 810
+            },
+            "Minor": {
+              "precision": 0.44666666666666666,
+              "recall": 0.5537190082644629,
+              "f1": 0.4944649446494465,
+              "support": 121
+            },
+            "Moderate": {
+              "precision": 0.8647854203409759,
+              "recall": 0.7130392632089191,
+              "f1": 0.781615302869288,
+              "support": 2063
+            }
+          },
+          "confusion_matrix": [
+            [
+              600,
+              14,
+              196
+            ],
+            [
+              20,
+              67,
+              34
+            ],
+            [
+              523,
+              69,
+              1471
+            ]
+          ]
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.7245998039856256,
+          "macro_f1": 0.6465480125506552,
+          "per_class": {
+            "Major": {
+              "precision": 0.5347786811201445,
+              "recall": 0.7326732673267327,
+              "f1": 0.6182767624020887,
+              "support": 808
+            },
+            "Minor": {
+              "precision": 0.45604395604395603,
+              "recall": 0.6287878787878788,
+              "f1": 0.5286624203821656,
+              "support": 132
+            },
+            "Moderate": {
+              "precision": 0.8707674943566591,
+              "recall": 0.7274870344177274,
+              "f1": 0.7927048548677113,
+              "support": 2121
+            }
+          },
+          "confusion_matrix": [
+            [
+              592,
+              17,
+              199
+            ],
+            [
+              19,
+              83,
+              30
+            ],
+            [
+              496,
+              82,
+              1543
+            ]
+          ]
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.6989385654551302,
+          "macro_f1": 0.6070538566947098,
+          "per_class": {
+            "Major": {
+              "precision": 0.5007788161993769,
+              "recall": 0.7627520759193357,
+              "f1": 0.6046074283027738,
+              "support": 843
+            },
+            "Minor": {
+              "precision": 0.4122137404580153,
+              "recall": 0.4954128440366973,
+              "f1": 0.45,
+              "support": 109
+            },
+            "Moderate": {
+              "precision": 0.8713105076741441,
+              "recall": 0.6842837273991655,
+              "f1": 0.7665541417813555,
+              "support": 2157
+            }
+          },
+          "confusion_matrix": [
+            [
+              643,
+              13,
+              187
+            ],
+            [
+              24,
+              54,
+              31
+            ],
+            [
+              617,
+              64,
+              1476
+            ]
+          ]
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.7151733158927404,
+          "macro_f1": 0.6426028526230546,
+          "per_class": {
+            "Major": {
+              "precision": 0.514792899408284,
+              "recall": 0.7481572481572482,
+              "f1": 0.6099148723084626,
+              "support": 814
+            },
+            "Minor": {
+              "precision": 0.5107913669064749,
+              "recall": 0.5634920634920635,
+              "f1": 0.5358490566037736,
+              "support": 126
+            },
+            "Moderate": {
+              "precision": 0.8680875576036866,
+              "recall": 0.7115203021718602,
+              "f1": 0.7820446289569278,
+              "support": 2118
+            }
+          },
+          "confusion_matrix": [
+            [
+              609,
+              9,
+              196
+            ],
+            [
+              22,
+              71,
+              33
+            ],
+            [
+              552,
+              59,
+              1507
+            ]
+          ]
+        }
+      ]
+    },
+    "physchem": {
+      "feature_blocks": "physchem",
+      "pooled_severity": {
+        "accuracy": 0.6156110965715781,
+        "macro_f1": 0.4964452751677993,
+        "labels": [
+          "Major",
+          "Minor",
+          "Moderate"
+        ],
+        "predicted_counts": {
+          "Major": 5589,
+          "Minor": 1528,
+          "Moderate": 8167
+        },
+        "per_class": {
+          "Major": {
+            "precision": 0.44372875290749686,
+            "recall": 0.6069505628976994,
+            "f1": 0.5126614987080104,
+            "support": 4086
+          },
+          "Minor": {
+            "precision": 0.18913612565445026,
+            "recall": 0.4587301587301587,
+            "f1": 0.267840593141798,
+            "support": 630
+          },
+          "Moderate": {
+            "precision": 0.8130280396718501,
+            "recall": 0.6283118849356548,
+            "f1": 0.7088337336535896,
+            "support": 10568
+          }
+        },
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            2480,
+            293,
+            1313
+          ],
+          [
+            127,
+            289,
+            214
+          ],
+          [
+            2982,
+            946,
+            6640
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "accuracy": 0.6146309601567603,
+          "macro_f1": 0.5005038445340749,
+          "per_class": {
+            "Major": {
+              "precision": 0.4320524835988753,
+              "recall": 0.5684340320591862,
+              "f1": 0.4909478168264111,
+              "support": 811
+            },
+            "Minor": {
+              "precision": 0.21926910299003322,
+              "recall": 0.4647887323943662,
+              "f1": 0.2979683972911964,
+              "support": 142
+            },
+            "Moderate": {
+              "precision": 0.7998819362455726,
+              "recall": 0.6424845898530109,
+              "f1": 0.7125953194846174,
+              "support": 2109
+            }
+          },
+          "confusion_matrix": [
+            [
+              461,
+              59,
+              291
+            ],
+            [
+              28,
+              66,
+              48
+            ],
+            [
+              578,
+              176,
+              1355
+            ]
+          ]
+        },
+        {
+          "fold": 1,
+          "accuracy": 0.6232464929859719,
+          "macro_f1": 0.5052636901680763,
+          "per_class": {
+            "Major": {
+              "precision": 0.46112115732368897,
+              "recall": 0.6296296296296297,
+              "f1": 0.5323590814196242,
+              "support": 810
+            },
+            "Minor": {
+              "precision": 0.18892508143322476,
+              "recall": 0.4793388429752066,
+              "f1": 0.27102803738317754,
+              "support": 121
+            },
+            "Moderate": {
+              "precision": 0.8209993674889311,
+              "recall": 0.6291808046534173,
+              "f1": 0.712403951701427,
+              "support": 2063
+            }
+          },
+          "confusion_matrix": [
+            [
+              510,
+              58,
+              242
+            ],
+            [
+              22,
+              58,
+              41
+            ],
+            [
+              574,
+              191,
+              1298
+            ]
+          ]
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.6174452793204835,
+          "macro_f1": 0.5000650080339971,
+          "per_class": {
+            "Major": {
+              "precision": 0.43992932862190814,
+              "recall": 0.6163366336633663,
+              "f1": 0.51340206185567,
+              "support": 808
+            },
+            "Minor": {
+              "precision": 0.20068027210884354,
+              "recall": 0.44696969696969696,
+              "f1": 0.27699530516431925,
+              "support": 132
+            },
+            "Moderate": {
+              "precision": 0.8152905198776759,
+              "recall": 0.6284771334276285,
+              "f1": 0.7097976570820022,
+              "support": 2121
+            }
+          },
+          "confusion_matrix": [
+            [
+              498,
+              57,
+              253
+            ],
+            [
+              24,
+              59,
+              49
+            ],
+            [
+              610,
+              178,
+              1333
+            ]
+          ]
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.6211000321646831,
+          "macro_f1": 0.48627963368333776,
+          "per_class": {
+            "Major": {
+              "precision": 0.4525939177101968,
+              "recall": 0.6002372479240806,
+              "f1": 0.5160632330443651,
+              "support": 843
+            },
+            "Minor": {
+              "precision": 0.15210355987055016,
+              "recall": 0.43119266055045874,
+              "f1": 0.22488038277511962,
+              "support": 109
+            },
+            "Moderate": {
+              "precision": 0.8192627824019025,
+              "recall": 0.6388502549837738,
+              "f1": 0.7178952852305288,
+              "support": 2157
+            }
+          },
+          "confusion_matrix": [
+            [
+              506,
+              66,
+              271
+            ],
+            [
+              29,
+              47,
+              33
+            ],
+            [
+              583,
+              196,
+              1378
+            ]
+          ]
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.6017004578155657,
+          "macro_f1": 0.4891679319331781,
+          "per_class": {
+            "Major": {
+              "precision": 0.43310463121783876,
+              "recall": 0.6203931203931204,
+              "f1": 0.51010101010101,
+              "support": 814
+            },
+            "Minor": {
+              "precision": 0.1861198738170347,
+              "recall": 0.46825396825396826,
+              "f1": 0.26636568848758463,
+              "support": 126
+            },
+            "Moderate": {
+              "precision": 0.8101587301587302,
+              "recall": 0.6024551463644948,
+              "f1": 0.6910370972109396,
+              "support": 2118
+            }
+          },
+          "confusion_matrix": [
+            [
+              505,
+              53,
+              256
+            ],
+            [
+              24,
+              59,
+              43
+            ],
+            [
+              637,
+              205,
+              1276
+            ]
+          ]
+        }
+      ]
+    },
+    "fingerprints": {
+      "feature_blocks": "fingerprints",
+      "pooled_severity": {
+        "accuracy": 0.757327924627061,
+        "macro_f1": 0.6856339550794722,
+        "labels": [
+          "Major",
+          "Minor",
+          "Moderate"
+        ],
+        "predicted_counts": {
+          "Major": 5598,
+          "Minor": 853,
+          "Moderate": 8833
+        },
+        "per_class": {
+          "Major": {
+            "precision": 0.5773490532332977,
+            "recall": 0.7909936368086148,
+            "f1": 0.6674927715819909,
+            "support": 4086
+          },
+          "Minor": {
+            "precision": 0.49824150058616645,
+            "recall": 0.6746031746031746,
+            "f1": 0.5731625084288604,
+            "support": 630
+          },
+          "Moderate": {
+            "precision": 0.8964111853277482,
+            "recall": 0.7492429977289932,
+            "f1": 0.8162465852275655,
+            "support": 10568
+          }
+        },
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            3232,
+            81,
+            773
+          ],
+          [
+            63,
+            425,
+            142
+          ],
+          [
+            2303,
+            347,
+            7918
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "accuracy": 0.7413455258001306,
+          "macro_f1": 0.6809349374425282,
+          "per_class": {
+            "Major": {
+              "precision": 0.5574057843996494,
+              "recall": 0.7842170160295932,
+              "f1": 0.6516393442622951,
+              "support": 811
+            },
+            "Minor": {
+              "precision": 0.505,
+              "recall": 0.7112676056338029,
+              "f1": 0.5906432748538012,
+              "support": 142
+            },
+            "Moderate": {
+              "precision": 0.8907611853573504,
+              "recall": 0.7268847795163584,
+              "f1": 0.8005221932114882,
+              "support": 2109
+            }
+          },
+          "confusion_matrix": [
+            [
+              636,
+              13,
+              162
+            ],
+            [
+              15,
+              101,
+              26
+            ],
+            [
+              490,
+              86,
+              1533
+            ]
+          ]
+        },
+        {
+          "fold": 1,
+          "accuracy": 0.77187708750835,
+          "macro_f1": 0.6912600563811774,
+          "per_class": {
+            "Major": {
+              "precision": 0.6048689138576779,
+              "recall": 0.7975308641975308,
+              "f1": 0.6879659211927582,
+              "support": 810
+            },
+            "Minor": {
+              "precision": 0.47126436781609193,
+              "recall": 0.6776859504132231,
+              "f1": 0.5559322033898305,
+              "support": 121
+            },
+            "Moderate": {
+              "precision": 0.9035388127853882,
+              "recall": 0.767329132331556,
+              "f1": 0.8298820445609436,
+              "support": 2063
+            }
+          },
+          "confusion_matrix": [
+            [
+              646,
+              22,
+              142
+            ],
+            [
+              12,
+              82,
+              27
+            ],
+            [
+              410,
+              70,
+              1583
+            ]
+          ]
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.7611891538712839,
+          "macro_f1": 0.6894260831401554,
+          "per_class": {
+            "Major": {
+              "precision": 0.5857142857142857,
+              "recall": 0.7611386138613861,
+              "f1": 0.6620021528525296,
+              "support": 808
+            },
+            "Minor": {
+              "precision": 0.49473684210526314,
+              "recall": 0.7121212121212122,
+              "f1": 0.5838509316770186,
+              "support": 132
+            },
+            "Moderate": {
+              "precision": 0.8901702361339923,
+              "recall": 0.7642621404997643,
+              "f1": 0.8224251648909183,
+              "support": 2121
+            }
+          },
+          "confusion_matrix": [
+            [
+              615,
+              23,
+              170
+            ],
+            [
+              8,
+              94,
+              30
+            ],
+            [
+              427,
+              73,
+              1621
+            ]
+          ]
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.7494371180443873,
+          "macro_f1": 0.6688254529622747,
+          "per_class": {
+            "Major": {
+              "precision": 0.5593080724876441,
+              "recall": 0.8054567022538552,
+              "f1": 0.6601847350510452,
+              "support": 843
+            },
+            "Minor": {
+              "precision": 0.48175182481751827,
+              "recall": 0.6055045871559633,
+              "f1": 0.5365853658536586,
+              "support": 109
+            },
+            "Moderate": {
+              "precision": 0.9015927189988624,
+              "recall": 0.7348168752897543,
+              "f1": 0.80970625798212,
+              "support": 2157
+            }
+          },
+          "confusion_matrix": [
+            [
+              679,
+              16,
+              148
+            ],
+            [
+              18,
+              66,
+              25
+            ],
+            [
+              517,
+              55,
+              1585
+            ]
+          ]
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.76324395029431,
+          "macro_f1": 0.6950789845844633,
+          "per_class": {
+            "Major": {
+              "precision": 0.5831111111111111,
+              "recall": 0.8058968058968059,
+              "f1": 0.6766374419804023,
+              "support": 814
+            },
+            "Minor": {
+              "precision": 0.5394736842105263,
+              "recall": 0.6507936507936508,
+              "f1": 0.5899280575539568,
+              "support": 126
+            },
+            "Moderate": {
+              "precision": 0.8961257720381808,
+              "recall": 0.7535410764872521,
+              "f1": 0.8186714542190305,
+              "support": 2118
+            }
+          },
+          "confusion_matrix": [
+            [
+              656,
+              7,
+              151
+            ],
+            [
+              10,
+              82,
+              34
+            ],
+            [
+              459,
+              63,
+              1596
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "paired_fold_differences": {
+    "multimodal_gnn_text_minus_gatv2_corrected": {
+      "severity_accuracy": {
+        "fold_differences": [
+          0.056499020248203746,
+          0.21977287909151633,
+          0.2316236524011761,
+          0.4007719523962689,
+          0.2645519947678222
+        ],
+        "mean_difference": 0.23464389978099742,
+        "sample_sd": 0.12294194896964503,
+        "descriptive_95pct_t_interval": [
+          0.08199130787638456,
+          0.3872964916856103
+        ]
+      },
+      "severity_macro_f1": {
+        "fold_differences": [
+          0.0406944391511006,
+          0.30208338847586924,
+          0.25075925126728654,
+          0.4160419873942947,
+          0.2959852237900007
+        ],
+        "mean_difference": 0.2611128580157104,
+        "sample_sd": 0.13746743063209954,
+        "descriptive_95pct_t_interval": [
+          0.09042449847425876,
+          0.431801217557162
+        ]
+      },
+      "binary_micro_f1": {
+        "fold_differences": [
+          0.09199431179603312,
+          0.4328593142622992,
+          0.45267262942269326,
+          0.41373295239685437,
+          0.4610525170524243
+        ],
+        "mean_difference": 0.37046234498606084,
+        "sample_sd": 0.15674444399359627,
+        "descriptive_95pct_t_interval": [
+          0.17583841196074573,
+          0.5650862780113759
+        ]
+      },
+      "binary_macro_f1": {
+        "fold_differences": [
+          0.09381680385901503,
+          0.5157618643883493,
+          0.5263186537311051,
+          0.5071986650379124,
+          0.5389772239024511
+        ],
+        "mean_difference": 0.4364146421837665,
+        "sample_sd": 0.19188632888307736,
+        "descriptive_95pct_t_interval": [
+          0.1981562958621618,
+          0.6746729885053713
+        ]
+      },
+      "prr_masked_rmse": {
+        "fold_differences": [
+          -0.19072467144440175,
+          -0.2966126151324868,
+          -0.2864937109882115,
+          -0.3299868274354303,
+          -0.31599687547775535
+        ],
+        "mean_difference": -0.28396294009565715,
+        "sample_sd": 0.05478176029222737,
+        "descriptive_95pct_t_interval": [
+          -0.35198347960874454,
+          -0.21594240058256978
+        ]
+      }
+    },
+    "multimodal_gnn_text_minus_classical_extratrees": {
+      "severity_accuracy": {
+        "fold_differences": [
+          0.058131939908556474,
+          0.039078156312625234,
+          0.06305129042796476,
+          0.09392087487938239,
+          0.06474820143884896
+        ],
+        "mean_difference": 0.06378609259347556,
+        "sample_sd": 0.01969785679277524,
+        "descriptive_95pct_t_interval": [
+          0.03932797297211303,
+          0.0882442122148381
+        ]
+      },
+      "severity_macro_f1": {
+        "fold_differences": [
+          0.00620172090158122,
+          0.0024660608232661696,
+          0.02629474009278887,
+          0.055191400563702864,
+          0.032200511848040736
+        ],
+        "mean_difference": 0.02447088684587597,
+        "sample_sd": 0.021358828964933095,
+        "descriptive_95pct_t_interval": [
+          -0.0020496021236732706,
+          0.05099137581542521
+        ]
+      },
+      "binary_micro_f1": {
+        "fold_differences": [
+          0.12241860787442982,
+          0.11610151062450158,
+          0.13579852755232247,
+          0.11089268315683931,
+          0.1382395601090899
+        ],
+        "mean_difference": 0.12469017786343661,
+        "sample_sd": 0.01200288806271315,
+        "descriptive_95pct_t_interval": [
+          0.10978662388149595,
+          0.1395937318453773
+        ]
+      },
+      "binary_macro_f1": {
+        "fold_differences": [
+          0.12220827530288747,
+          0.11545811082094404,
+          0.13514184068214463,
+          0.10974733634972056,
+          0.13752572782955141
+        ],
+        "mean_difference": 0.12401625819704962,
+        "sample_sd": 0.012107819526302532,
+        "descriptive_95pct_t_interval": [
+          0.10898241459449118,
+          0.13905010179960806
+        ]
+      },
+      "prr_masked_rmse": {
+        "fold_differences": [
+          -0.06727184154513033,
+          -0.10076108065271594,
+          -0.06586036393090833,
+          -0.10121911337321965,
+          -0.054763254181477095
+        ],
+        "mean_difference": -0.07797513073669027,
+        "sample_sd": 0.02156154812318682,
+        "descriptive_95pct_t_interval": [
+          -0.10474732878678933,
+          -0.0512029326865912
+        ]
+      }
+    },
+    "gatv2_corrected_minus_classical_extratrees": {
+      "severity_accuracy": {
+        "fold_differences": [
+          0.0016329196603527274,
+          -0.1806947227788911,
+          -0.16857236197321135,
+          -0.3068510775168865,
+          -0.19980379332897324
+        ],
+        "mean_difference": -0.17085780718752192,
+        "sample_sd": 0.11089080068389823,
+        "descriptive_95pct_t_interval": [
+          -0.30854692212870793,
+          -0.033168692246335896
+        ]
+      },
+      "severity_macro_f1": {
+        "fold_differences": [
+          -0.03449271824951938,
+          -0.29961732765260307,
+          -0.22446451117449767,
+          -0.36085058683059185,
+          -0.26378471194195996
+        ],
+        "mean_difference": -0.23664197116983435,
+        "sample_sd": 0.12363556839891977,
+        "descriptive_95pct_t_interval": [
+          -0.39015580534823235,
+          -0.08312813699143637
+        ]
+      },
+      "binary_micro_f1": {
+        "fold_differences": [
+          0.030424296078396695,
+          -0.3167578036377976,
+          -0.3168741018703708,
+          -0.30284026924001506,
+          -0.3228129569433344
+        ],
+        "mean_difference": -0.24577216712262423,
+        "sample_sd": 0.1545727851018492,
+        "descriptive_95pct_t_interval": [
+          -0.4376996294856779,
+          -0.05384470475957054
+        ]
+      },
+      "binary_macro_f1": {
+        "fold_differences": [
+          0.02839147144387244,
+          -0.4003037535674052,
+          -0.39117681304896046,
+          -0.3974513286881919,
+          -0.40145149607289965
+        ],
+        "mean_difference": -0.31239838398671693,
+        "sample_sd": 0.19054893113427634,
+        "descriptive_95pct_t_interval": [
+          -0.5489961316723566,
+          -0.0758006363010772
+        ]
+      },
+      "prr_masked_rmse": {
+        "fold_differences": [
+          0.12345282989927142,
+          0.19585153447977088,
+          0.2206333470573032,
+          0.22876771406221064,
+          0.26123362129627825
+        ],
+        "mean_difference": 0.20598780935896688,
+        "sample_sd": 0.051721084849928475,
+        "descriptive_95pct_t_interval": [
+          0.14176760035276842,
+          0.27020801836516534
+        ]
+      }
+    }
+  },
+  "uncertainty_note": "Intervals are descriptive paired t intervals over only five fold-level differences; they are not strong evidence of statistical significance."
+}

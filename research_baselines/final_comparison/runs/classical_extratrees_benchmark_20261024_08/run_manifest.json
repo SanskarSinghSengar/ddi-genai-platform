@@ -1,0 +1,107 @@
+{
+  "status": "completed",
+  "model": "classical ExtraTrees severity and independent per-label binary classifiers; positive-only masked ExtraTrees PRR regressors",
+  "seed": 42,
+  "created_utc": "2026-10-23T21:02:10.884475+00:00",
+  "dataset": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "rows": 15284,
+  "fold_protocol": "ddi-pair-fold-v1; seed 42; unordered raw-SMILES pair; outer folds 0..4",
+  "inner_protocol": "same seed-42 pair hashes; stop fold=(outer fold+1)%5; fixed estimators require no hyperparameter selection; final estimators fit all outer-training rows",
+  "feature_sets": {
+    "morgan": [
+      "morgan"
+    ],
+    "maccs": [
+      "maccs"
+    ],
+    "physchem": [
+      "descriptors"
+    ],
+    "fingerprints": [
+      "morgan",
+      "maccs"
+    ],
+    "all": [
+      "morgan",
+      "maccs",
+      "descriptors"
+    ]
+  },
+  "severity_configuration": {
+    "n_estimators": 200,
+    "max_depth": 14,
+    "max_leaf_nodes": 256,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "class_weight": "balanced"
+  },
+  "binary_configuration": {
+    "estimator": "one ExtraTreesClassifier per target",
+    "n_estimators": 25,
+    "max_depth": 14,
+    "max_leaf_nodes": 256,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "class_weight": "balanced per target using outer-training labels only",
+    "threshold": 0.5
+  },
+  "prr_configuration": {
+    "estimator": "one ExtraTreesRegressor per target",
+    "n_estimators": 10,
+    "max_depth": 12,
+    "max_leaf_nodes": 256,
+    "min_samples_leaf": 4,
+    "max_features": 0.5,
+    "target": "positive-only log1p(PRR); fit-scope train mean/std; inverse with expm1 and clip at zero"
+  },
+  "runtime": {
+    "python": "3.11.16",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  },
+  "fold_results": [
+    {
+      "fold": 0,
+      "fit_rows": 12222,
+      "inner_fit_rows": 9228,
+      "inner_stop_rows": 2994,
+      "validation_rows": 3062,
+      "duration_seconds": 384.58699530002195
+    },
+    {
+      "fold": 1,
+      "fit_rows": 12290,
+      "inner_fit_rows": 9229,
+      "inner_stop_rows": 3061,
+      "validation_rows": 2994,
+      "duration_seconds": 389.5938215000788
+    },
+    {
+      "fold": 2,
+      "fit_rows": 12223,
+      "inner_fit_rows": 9114,
+      "inner_stop_rows": 3109,
+      "validation_rows": 3061,
+      "duration_seconds": 456.0560406000586
+    },
+    {
+      "fold": 3,
+      "fit_rows": 12175,
+      "inner_fit_rows": 9117,
+      "inner_stop_rows": 3058,
+      "validation_rows": 3109,
+      "duration_seconds": 355.60651339998003
+    },
+    {
+      "fold": 4,
+      "fit_rows": 12226,
+      "inner_fit_rows": 9164,
+      "inner_stop_rows": 3062,
+      "validation_rows": 3058,
+      "duration_seconds": 366.28360169997904
+    }
+  ],
+  "feature_ablation_scope": "severity head only; fixed ExtraTrees estimator across feature subsets",
+  "total_training_seconds": 1952.1269725001184
+}

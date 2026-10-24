@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "created_utc": "2026-10-23T21:34:52.048685+00:00",
+  "run_id": "benchmark_20261024_08",
+  "seed": 42,
+  "outer_folds": 5,
+  "device_request": "auto",
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "commands": {
+    "gatv2": [
+      "C:\\tools\\miniconda3\\envs\\ddi_ai\\python.exe",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\feature_attentive_gatv2\\scripts\\train.py",
+      "--config",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\configs\\gatv2.yaml",
+      "--output-dir",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\gatv2_corrected_grouped5_seed42_benchmark_20261024_08",
+      "--device",
+      "auto",
+      "--refit-on-outer-train"
+    ],
+    "classical": [
+      "C:\\tools\\miniconda3\\envs\\ddi_ai\\python.exe",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\scripts\\train_classical.py",
+      "--output-dir",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\classical_extratrees_benchmark_20261024_08",
+      "--seed",
+      "42"
+    ],
+    "evaluation": [
+      "C:\\tools\\miniconda3\\envs\\ddi_ai\\python.exe",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\scripts\\evaluate.py",
+      "--runs-dir",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs",
+      "--existing-run",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\existing_multimodal_20261020_01",
+      "--gat-run",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\gatv2_corrected_grouped5_seed42_benchmark_20261024_08",
+      "--classical-run",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\classical_extratrees_benchmark_20261024_08",
+      "--output",
+      "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\comparison_benchmark_20261024_08\\comparison_metrics.json"
+    ]
+  },
+  "artifacts": {
+    "existing_multimodal": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\existing_multimodal_20261020_01",
+    "gatv2": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\gatv2_corrected_grouped5_seed42_benchmark_20261024_08",
+    "classical": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\classical_extratrees_benchmark_20261024_08",
+    "metrics": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\comparison_benchmark_20261024_08\\comparison_metrics.json",
+    "report": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\comparison_benchmark_20261024_08\\model_comparison_report.md"
+  }
+}

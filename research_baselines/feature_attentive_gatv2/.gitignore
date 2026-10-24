@@ -1,0 +1,4 @@
+data/processed/**
+runs/**
+**/__pycache__/
+*.py[cod]

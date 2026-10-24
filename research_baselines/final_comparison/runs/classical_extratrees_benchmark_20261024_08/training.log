@@ -1,0 +1,66 @@
+{"fold": 0, "head": "binary", "labels_fit": 10}
+{"fold": 0, "head": "binary", "labels_fit": 20}
+{"fold": 0, "head": "binary", "labels_fit": 30}
+{"fold": 0, "head": "binary", "labels_fit": 40}
+{"fold": 0, "head": "binary", "labels_fit": 50}
+{"fold": 0, "head": "prr", "targets_fit": 10}
+{"fold": 0, "head": "prr", "targets_fit": 20}
+{"fold": 0, "head": "prr", "targets_fit": 30}
+{"fold": 0, "head": "prr", "targets_fit": 40}
+{"fold": 0, "head": "prr", "targets_fit": 50}
+{"fold": 0, "fit_rows": 12222, "inner_fit_rows": 9228, "inner_stop_rows": 2994, "validation_rows": 3062, "duration_seconds": 384.58699530002195}
+{"fold": 1, "head": "binary", "labels_fit": 10}
+{"fold": 1, "head": "binary", "labels_fit": 20}
+{"fold": 1, "head": "binary", "labels_fit": 30}
+{"fold": 1, "head": "binary", "labels_fit": 40}
+{"fold": 1, "head": "binary", "labels_fit": 50}
+{"fold": 1, "head": "prr", "targets_fit": 10}
+{"fold": 1, "head": "prr", "targets_fit": 20}
+{"fold": 1, "head": "prr", "targets_fit": 30}
+{"fold": 1, "head": "prr", "targets_fit": 40}
+{"fold": 1, "head": "prr", "targets_fit": 50}
+{"fold": 1, "fit_rows": 12290, "inner_fit_rows": 9229, "inner_stop_rows": 3061, "validation_rows": 2994, "duration_seconds": 389.5938215000788}
+{"fold": 2, "head": "binary", "labels_fit": 10}
+{"fold": 2, "head": "binary", "labels_fit": 20}
+{"fold": 2, "head": "binary", "labels_fit": 30}
+{"fold": 2, "head": "binary", "labels_fit": 40}
+{"fold": 2, "head": "binary", "labels_fit": 50}
+{"fold": 2, "head": "prr", "targets_fit": 10}
+{"fold": 2, "head": "prr", "targets_fit": 20}
+{"fold": 2, "head": "prr", "targets_fit": 30}
+{"fold": 2, "head": "prr", "targets_fit": 40}
+{"fold": 2, "head": "prr", "targets_fit": 50}
+{"fold": 2, "fit_rows": 12223, "inner_fit_rows": 9114, "inner_stop_rows": 3109, "validation_rows": 3061, "duration_seconds": 456.0560406000586}
+{"fold": 3, "head": "binary", "labels_fit": 10}
+{"fold": 3, "head": "binary", "labels_fit": 20}
+{"fold": 3, "head": "binary", "labels_fit": 30}
+{"fold": 3, "head": "binary", "labels_fit": 40}
+{"fold": 3, "head": "binary", "labels_fit": 50}
+{"fold": 3, "head": "prr", "targets_fit": 10}
+{"fold": 3, "head": "prr", "targets_fit": 20}
+{"fold": 3, "head": "prr", "targets_fit": 30}
+{"fold": 3, "head": "prr", "targets_fit": 40}
+{"fold": 3, "head": "prr", "targets_fit": 50}
+{"fold": 3, "fit_rows": 12175, "inner_fit_rows": 9117, "inner_stop_rows": 3058, "validation_rows": 3109, "duration_seconds": 355.60651339998003}
+{"fold": 4, "head": "binary", "labels_fit": 10}
+{"fold": 4, "head": "binary", "labels_fit": 20}
+{"fold": 4, "head": "binary", "labels_fit": 30}
+{"fold": 4, "head": "binary", "labels_fit": 40}
+{"fold": 4, "head": "binary", "labels_fit": 50}
+{"fold": 4, "head": "prr", "targets_fit": 10}
+{"fold": 4, "head": "prr", "targets_fit": 20}
+{"fold": 4, "head": "prr", "targets_fit": 30}
+{"fold": 4, "head": "prr", "targets_fit": 40}
+{"fold": 4, "head": "prr", "targets_fit": 50}
+{"fold": 4, "fit_rows": 12226, "inner_fit_rows": 9164, "inner_stop_rows": 3062, "validation_rows": 3058, "duration_seconds": 366.28360169997904}
+{
+  "status": "completed",
+  "output_dir": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\research_baselines\\final_comparison\\runs\\classical_extratrees_benchmark_20261024_08",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "multimodal_gnn_text": {
+    "severity_accuracy": 0.821774404606124,
+    "severity_macro_f1": 0.7097987537504675,
+    "binary_micro_f1": 0.7238756198227283,
+    "binary_macro_f1": 0.7212857384952802,
+    "prr_masked_rmse": 4.463516633282594
+  },
+  "gatv2_corrected": {
+    "severity_accuracy": 0.5865611096571578,
+    "severity_macro_f1": 0.451811404436423,
+    "binary_micro_f1": 0.33987014126524523,
+    "binary_macro_f1": 0.3101431040484968,
+    "prr_masked_rmse": 4.746511198871482
+  },
+  "classical_extratrees": {
+    "severity_accuracy": 0.7577859199162523,
+    "severity_macro_f1": 0.6858754208398503,
+    "binary_micro_f1": 0.5988245164747794,
+    "binary_macro_f1": 0.5968199008086272,
+    "prr_masked_rmse": 4.541280119754711
+  }
+}

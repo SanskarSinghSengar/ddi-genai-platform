@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "outer_fold_protocol": "ddi-pair-fold-v1; five folds; unordered raw SMILES pairs; seed 42",
+  "features": {
+    "Morgan": 2048,
+    "MACCS": 167,
+    "physicochemical_descriptors": 11,
+    "pair_encoding": "concat(a+b, abs(a-b), a*b)",
+    "total_pair_dimension": 6678,
+    "descriptor_scaling": "StandardScaler fit on unique drug rows appearing in the relevant training subset"
+  },
+  "severity": {
+    "classes": [
+      "Major",
+      "Minor",
+      "Moderate"
+    ],
+    "loss": "weighted cross entropy; weights inverse class frequency calculated on training subset"
+  },
+  "binary": {
+    "targets": 50,
+    "loss": "BCE with logits; per-label positive weight calculated on training subset and clipped to [1,30]",
+    "primary_threshold": 0.5
+  },
+  "prr": {
+    "targets": 50,
+    "mask": "finite positive ground truth only; zero/missing excluded",
+    "transformation": "log1p; mean/std per target fit on positive training cells",
+    "loss": "masked Smooth L1"
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0007,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "batch_size": 128,
+    "max_epochs": 40,
+    "early_stopping_patience": 6,
+    "early_stopping_min_delta": 1e-05,
+    "selection": "sum of unweighted inner-validation severity CE, binary BCE, and masked PRR Smooth L1",
+    "refit": "fresh model fit on all outer-training rows for selected epoch count"
+  },
+  "fingerprint_linear": {
+    "architecture": "single affine map per task head; multinomial severity logits, 50 independent binary logits, 50 PRR outputs"
+  },
+  "fingerprint_mlp": {
+    "hidden_dimensions": [
+      384,
+      192
+    ],
+    "activation": "GELU",
+    "dropout": [
+      0.25,
+      0.15
+    ],
+    "normalization": "LayerNorm after each hidden affine map"
+  },
+  "determinism": "NumPy/PyTorch/CUDA seeds set to 42 + fold*100 + model_offset (offset 1 linear, 2 MLP); cuDNN deterministic enabled; no outer-fold selection",
+  "environment": {
+    "Python": "3.11.16",
+    "PyTorch": "2.11.0+cu130",
+    "CUDA": "available",
+    "GPU": "NVIDIA GeForce RTX 3050 Laptop GPU, 6 GB",
+    "scikit_learn": "1.9.1"
+  }
+}

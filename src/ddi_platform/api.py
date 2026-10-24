@@ -108,6 +108,7 @@ async def lifespan(app: FastAPI):
     app.state.name_resolver = PubChemNameResolver(
         Path(os.getenv("DDI_PUBCHEM_CACHE", ROOT / "artifacts/cache/pubchem_names.json"))
     )
+    app.state.name_resolver.apply_cached_names(app.state.catalog)
     app.state.analyses = {}
     if all((RAG_INDEX_DIR / name).is_file() for name in ("chunks.jsonl", "tfidf_vectors.npz", "vectorizer.pkl")):
         app.state.evidence = EvidenceIndex.load(RAG_INDEX_DIR)
@@ -179,11 +180,13 @@ def search_drugs(
 @app.post("/drugs/resolve")
 def resolve_drug(request: ResolveRequest) -> dict[str, Any]:
     profile = _resolve(app.state.catalog, request.identifier)
-    if not profile.display_name:
-        name, cid = app.state.name_resolver.resolve_profile(profile)
-        if name:
-            app.state.catalog.attach_name(profile.smiles, name, cid)
-            profile = app.state.catalog.get(profile.drug_id)
+    # Name lookups are deliberately limited to the fixed train/test catalogue;
+    # arbitrary SMILES remain valid model inputs but never grow that catalogue
+    # or its name cache.
+    is_catalog_structure = profile.drug_id in app.state.catalog.by_id
+    if is_catalog_structure and not profile.display_name:
+        app.state.name_resolver.resolve_page(app.state.catalog, [profile])
+        profile = app.state.catalog.get(profile.drug_id)
     return {**app.state.catalog.serialize(profile),
             "source": "PubChem exact isomeric SMILES match" if profile.pubchem_cid else "supplied dataset structure; name unresolved"}
 

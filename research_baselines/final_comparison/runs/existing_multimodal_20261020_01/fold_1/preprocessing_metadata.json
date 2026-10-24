@@ -1,0 +1,19 @@
+{
+  "method": "TruncatedSVD",
+  "outer_adapter_fit_scope": "complete outer training partition only",
+  "selection_adapter_fit_scope": "inner training partition only",
+  "outer_adapter_file": "pharmacology_adapter.pkl",
+  "selection_adapter_file": "selection_pharmacology_adapter.pkl",
+  "config": {
+    "indication_dim": 32,
+    "warning_dim": 64,
+    "cyp450_dim": 16,
+    "embedding_dim": 128,
+    "hidden_dim": 128,
+    "dropout": 0.1,
+    "max_text_features": 20000,
+    "min_df": 1,
+    "random_state": 42,
+    "projection_method": "truncated_svd"
+  }
+}

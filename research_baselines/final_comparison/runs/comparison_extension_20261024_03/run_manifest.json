@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "run_id": "comparison_extension_20261024_03",
+  "evaluation": "pooled and fold OOF evaluation from five sources",
+  "seed": 42,
+  "binary_threshold": 0.5,
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "sources": {
+    "archived_multimodal": "runs/existing_multimodal_20261020_01 (audited/reused)",
+    "gatv2": "runs/gatv2_corrected_grouped5_seed42_benchmark_20261024_08 (reused)",
+    "extratrees": "runs/classical_extratrees_benchmark_20261024_08 (reused)",
+    "new_baselines": "runs/additional_baselines_20261024_05 (trained all five grouped folds)"
+  },
+  "commands": {
+    "train_additional": "python research_baselines/final_comparison/scripts/train_additional_baselines.py --output-dir research_baselines/final_comparison/runs/additional_baselines_20261024_05 --device auto",
+    "evaluate": "python research_baselines/final_comparison/scripts/evaluate.py --additional-run research_baselines/final_comparison/runs/additional_baselines_20261024_05 --existing-run research_baselines/final_comparison/runs/existing_multimodal_20261020_01 --gat-run research_baselines/final_comparison/runs/gatv2_corrected_grouped5_seed42_benchmark_20261024_08 --classical-run research_baselines/final_comparison/runs/classical_extratrees_benchmark_20261024_08 --output research_baselines/final_comparison/runs/comparison_extension_20261024_03/comparison_metrics.json",
+    "report": "python research_baselines/final_comparison/scripts/write_final_report.py --metrics research_baselines/final_comparison/runs/comparison_extension_20261024_03/comparison_metrics.json --additional-manifest research_baselines/final_comparison/runs/additional_baselines_20261024_05/run_manifest.json"
+  },
+  "metrics": "comparison_metrics.json",
+  "report": "model_comparison_report.md"
+}

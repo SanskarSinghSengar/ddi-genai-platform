@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "run_id": "comparison_extension_20261024_04",
+  "seed": 42,
+  "outer_folds": 5,
+  "binary_threshold": 0.5,
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "sources": {
+    "multimodal": "runs/existing_multimodal_20261020_01 (verified archived OOF predictions)",
+    "gatv2": "runs/gatv2_corrected_grouped5_seed42_benchmark_20261024_08 (completed OOF predictions)",
+    "extratrees": "runs/classical_extratrees_benchmark_20261024_08 (completed OOF predictions)",
+    "linear_and_mlp": "runs/additional_baselines_20261024_05 (all five grouped folds trained)"
+  },
+  "evaluation_log": "evaluation.log",
+  "metrics": "comparison_metrics.json",
+  "report": "model_comparison_report.md",
+  "command": "python research_baselines/final_comparison/scripts/evaluate.py --additional-run research_baselines/final_comparison/runs/additional_baselines_20261024_05 --existing-run research_baselines/final_comparison/runs/existing_multimodal_20261020_01 --gat-run research_baselines/final_comparison/runs/gatv2_corrected_grouped5_seed42_benchmark_20261024_08 --classical-run research_baselines/final_comparison/runs/classical_extratrees_benchmark_20261024_08 --output research_baselines/final_comparison/runs/comparison_extension_20261024_04/comparison_metrics.json"
+}

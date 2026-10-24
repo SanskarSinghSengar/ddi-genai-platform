@@ -99,6 +99,11 @@ class DDIModelService:
             row[f"{field}_{side}"] = profile.fields.get(field)
         return row
 
+    @staticmethod
+    def _binary_probabilities(logits: torch.Tensor) -> torch.Tensor:
+        """Convert the multi-label head's logits to probabilities once."""
+        return torch.sigmoid(logits.float())
+
     def predict(self, drug_a: Any, drug_b: Any) -> dict[str, Any]:
         row_a, row_b = self._model_row(drug_a, "A"), self._model_row(drug_b, "B")
         features_a = torch.from_numpy(self.adapter.transform([row_a], "A")).to(self.device)
@@ -108,7 +113,7 @@ class DDIModelService:
         with torch.inference_mode(), torch.autocast(device_type=self.device.type, enabled=self.amp):
             output = self.model(graph_a, features_a, graph_b, features_b)
             severity_probs = torch.softmax(output["severity_logits"].float(), dim=-1)[0].cpu().numpy()
-            binary_probs = torch.sigmoid(output["binary_logits"].float())[0].cpu().numpy()
+            binary_probs = self._binary_probabilities(output["binary_logits"])[0].cpu().numpy()
             prr_values = output["prr_values"].float()[0].clamp_min(0).cpu().numpy()
         severity_index = int(severity_probs.argmax())
         severity = {
@@ -117,6 +122,7 @@ class DDIModelService:
             "probabilities": {name: float(severity_probs[i]) for i, name in enumerate(CLASS_NAMES)},
             "confidence_note": "Maximum softmax score; not a calibrated clinical probability.",
         }
+        # Threshold the sigmoid probabilities, never the unbounded logits.
         side_effects = [{"name": name.removeprefix("Target_Binary_"), "probability": float(prob),
                          "present": bool(prob >= 0.5)} for name, prob in zip(self.binary_columns, binary_probs, strict=True)]
         side_effects.sort(key=lambda item: item["probability"], reverse=True)

@@ -1,0 +1,23 @@
+# Relative paths in this file resolve from the feature_attentive_gatv2 directory.
+data:
+  train_csv: ../../data/raw/train.csv
+  prepared_dir: data/processed
+  output_dir: runs/default
+features:
+  morgan_bits: 2048
+  morgan_radius: 2
+  maccs_bits: 167
+model:
+  hidden_dim: 64
+  attention_heads: 2
+  gat_layers: 2
+  dropout: 0.25
+training:
+  seed: 42
+  folds: 5
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  patience: 5
+  device: auto
+  max_rows: null

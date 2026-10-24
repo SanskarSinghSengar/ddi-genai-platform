@@ -1,0 +1,6 @@
+{"fold": 0, "head": "binary", "labels_fit": 10}
+{"fold": 0, "head": "binary", "labels_fit": 20}
+{"fold": 0, "head": "binary", "labels_fit": 30}
+{"fold": 0, "head": "binary", "labels_fit": 40}
+{"fold": 0, "head": "binary", "labels_fit": 50}
+{"fold": 0, "head": "prr", "targets_fit": 10}

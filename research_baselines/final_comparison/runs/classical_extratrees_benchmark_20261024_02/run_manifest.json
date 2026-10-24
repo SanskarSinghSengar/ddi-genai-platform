@@ -1,0 +1,63 @@
+{
+  "status": "running",
+  "model": "classical ExtraTrees; one severity model, 50 binary one-vs-rest models, 50 masked PRR regressors",
+  "seed": 42,
+  "created_utc": "2026-10-23T19:43:12.501877+00:00",
+  "dataset": "C:\\Users\\Sanskar Sengar\\ddi-genai-platform\\data\\raw\\train.csv",
+  "dataset_sha256": "b9190f70b824036586f2ba5976931ec6eebdd262d1e06c9c8d079ca8f436acf2",
+  "rows": 15284,
+  "fold_protocol": "ddi-pair-fold-v1; seed 42; unordered raw-SMILES pair; outer folds 0..4",
+  "inner_protocol": "same seed-42 pair hashes; stop fold=(outer fold+1)%5; fixed estimators require no hyperparameter selection; final estimators fit all outer-training rows",
+  "feature_sets": {
+    "morgan": [
+      "morgan"
+    ],
+    "maccs": [
+      "maccs"
+    ],
+    "physchem": [
+      "descriptors"
+    ],
+    "fingerprints": [
+      "morgan",
+      "maccs"
+    ],
+    "all": [
+      "morgan",
+      "maccs",
+      "descriptors"
+    ]
+  },
+  "severity_configuration": {
+    "n_estimators": 200,
+    "max_depth": 14,
+    "max_leaf_nodes": 256,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "class_weight": "balanced"
+  },
+  "binary_configuration": {
+    "n_estimators": 40,
+    "max_depth": 14,
+    "max_leaf_nodes": 256,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "class_weight": "balanced",
+    "threshold": 0.5
+  },
+  "prr_configuration": {
+    "n_estimators": 30,
+    "max_depth": 12,
+    "max_leaf_nodes": 256,
+    "min_samples_leaf": 4,
+    "max_features": 0.5,
+    "target": "positive-only log1p(PRR); fit-scope train only; inverse with expm1 and clip at zero"
+  },
+  "runtime": {
+    "python": "3.11.16",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  },
+  "fold_results": [],
+  "feature_ablation_scope": "severity head only; fixed ExtraTrees estimator across feature subsets"
+}
