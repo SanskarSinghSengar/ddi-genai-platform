@@ -1,0 +1,74 @@
+﻿{
+    "audit_date":  "2026-10-26",
+    "repository_commit":  "1088c88325b48d70ecb18bc86eb2b445453b9fc3",
+    "initial_git_state":  "clean at master...origin/master",
+    "preservation":  "No pre-existing files modified; only this new directory is untracked",
+    "files":  [
+                  {
+                      "path":  "data_audit_summary.json",
+                      "action":  "created",
+                      "purpose":  "Read-only dataset, conflicts, missingness, and selected artifact hash summary",
+                      "sha256":  "82b0a05f0b05d6f663a6a961b0e65505ea3ae23253ce4f5ad7b2c29d86744964",
+                      "bytes":  8243
+                  },
+                  {
+                      "path":  "fingerprint_mlp_reproduction.json",
+                      "action":  "created",
+                      "purpose":  "Independently recomputed saved MLP OOF metrics and alignment checks",
+                      "sha256":  "fb52f2a2b455d9a4d7df1a1585565d04111c0464f02d995fa7b20d9e8d412dcb",
+                      "bytes":  4663
+                  },
+                  {
+                      "path":  "pair_conflicts.csv",
+                      "action":  "created",
+                      "purpose":  "All 306 affected raw-pair groups, row IDs, target conflicts, SMILES order, varying text",
+                      "sha256":  "ba601ecaae9186650364d3fad6b609e23e2373cd328143f1bf3a143d1284e790",
+                      "bytes":  6387623
+                  },
+                  {
+                      "path":  "recovery_audit_report.md",
+                      "action":  "created",
+                      "purpose":  "Main audit findings, verification limits, and recovery plan",
+                      "sha256":  "3cbd39119112e745aec255ba9af41abcbe091f78d46a100135755ed37393fb5c",
+                      "bytes":  11907
+                  },
+                  {
+                      "path":  "target_conflict_counts.csv",
+                      "action":  "created",
+                      "purpose":  "Conflict group count for each binary and PRR target",
+                      "sha256":  "5e36343402eed728e3a13acef1b6099b5fcc5e4bbc42a8554729349b13adb4e2",
+                      "bytes":  3659
+                  },
+                  {
+                      "path":  "change_manifest.json",
+                      "action":  "created",
+                      "purpose":  "Change manifest for this audit",
+                      "sha256":  null,
+                      "bytes":  4381
+                  }
+              ],
+    "manifest_self_entry":  "This manifest is listed by path but omits its own hash to avoid recursive self-hashing.",
+    "inspected_paths":  [
+                            "AGENTS.md",
+                            "docs/CODEX_DDI_MASTER_SPEC.md",
+                            "data/raw/train.csv",
+                            "research_baselines/final_comparison/runs/additional_baselines_20261024_05/run_manifest.json",
+                            "research_baselines/final_comparison/runs/additional_baselines_20261024_05/config_snapshot.json",
+                            "research_baselines/final_comparison/runs/additional_baselines_20261024_05/fingerprint_mlp_oof.npz",
+                            "research_baselines/final_comparison/scripts/train_additional_baselines.py",
+                            "research_baselines/final_comparison/scripts/audit_existing.py",
+                            "research_baselines/final_comparison/docs/baseline_methodology.md",
+                            "research_baselines/final_comparison/docs/model_comparison_report.md",
+                            "research_baselines/final_comparison/docs/model_comparison_audit.md",
+                            "research_baselines/final_comparison/runs/comparison_extension_20261024_03/comparison_metrics.json",
+                            "src/ddi_platform/api.py",
+                            "src/ddi_platform/application/predictor.py",
+                            "src/ddi_platform/molecular/graph.py",
+                            "src/ddi_platform/training/pharmacology_data.py",
+                            "src/ddi_platform/pharmacology/text_encoder.py",
+                            "frontend/package.json",
+                            "artifacts/checkpoints/multitask_final_20261014/",
+                            "artifacts/runs/multitask_5fold_longer_50ep_repro_20261020_01/"
+                        ],
+    "search_scope":  "Repository inventories and rg text searches also used; those enumerate additional files but are not an assertion that every matching file was opened."
+}

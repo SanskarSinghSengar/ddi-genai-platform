@@ -1,102 +1,142 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { API_BASE_URL, apiRequest } from './api.js';
 
-const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
-const PAGE_SIZE = Math.max(1, Math.min(100, Number(import.meta.env.VITE_CATALOG_PAGE_SIZE || 12)));
+const PAGE_SIZE = 20;
+const searchCache = new Map();
 
-export function drugSelectionLabel(profile) {
-  if (profile?.name_verified && profile.selection_name) return profile.selection_name;
-  return `Unresolved compound · ${profile?.drug_id || 'unknown ID'}`;
+export async function searchIdentities(mode, query, offset, signal, retryKey = 0) {
+  const params = new URLSearchParams({ mode, q: query.trim(), limit: String(PAGE_SIZE), offset: String(offset) });
+  const key = `${mode}\u0000${query.trim().toLocaleLowerCase()}\u0000${offset}`;
+  if (retryKey === 0 && searchCache.has(key)) return searchCache.get(key);
+  const endpoint = mode === 'medicine' ? '/medicines/search' : '/identities/search';
+  if (mode === 'salt') params.set('mode', mode);
+  const data = await apiRequest(`${endpoint}?${params}`, { signal });
+  if (!Array.isArray(data.items) || typeof data.total !== 'number') {
+    console.error('[identity-search] invalid response schema', data);
+    throw new Error('DDI API search response is missing items or total.');
+  }
+  searchCache.set(key, data);
+  return data;
 }
 
-export function DrugOption({ item, onSelect = () => {} }) {
+export function drugSelectionLabel(item) {
+  return item?.display_name || item?.canonical_name || item?.generic_name || 'Unresolved dataset identity';
+}
+
+function statusText(item) {
+  if (item?.kind === 'product') return item?.combination_product ? 'Verified combination product' : 'Verified medicine/product';
+  if (item?.pubchem_resolved) return item.product_relationship ? 'Verified medicine/product' : 'Chemical identity verified — product mapping unavailable';
+  return 'Chemical identity unresolved';
+}
+
+export function DrugOption({ item, selected = false, disabled = false, onSelect = () => {} }) {
   const label = drugSelectionLabel(item);
-  return <button
-    type="button"
-    className="drug-option"
-    title={label}
-    aria-label={`${label}, molecule ID ${item.drug_id}`}
-    onClick={() => onSelect({ ...item, label })}
-  >
-    <b className="drug-option__name">{label}</b>
-    <span className="drug-option__id">{item.drug_id}</span>
+  const brandNames = item.brand_names?.length ? `Brands: ${item.brand_names.join(', ')}` : '';
+  const ingredientNames = (item.ingredients || []).join(', ');
+  const relationship = item.product_relationship ? `RxCUI ${item.product_relationship.rxcui}${ingredientNames ? ` · Ingredients: ${ingredientNames}` : ''}` : ingredientNames;
+  const info = [item.strength, item.dosage_form, brandNames, relationship].filter(Boolean).join(' · ');
+  return <button type="button" disabled={disabled} className={`drug-option${selected ? ' is-selected' : ''}${disabled ? ' is-disabled' : ''}`}
+    aria-label={`${label}. ${statusText(item)}. ${item.model_compatible ? 'Prediction compatible' : 'Prediction unsupported'}`}
+    aria-selected={selected} onClick={() => onSelect(item)}>
+    <span className="drug-option__copy"><b className="drug-option__name">{label}</b>
+      <small className="drug-option__detail">{info || (item.kind === 'product' ? (item.ingredients || []).join(', ') : item.structure_id)}</small>
+      <small className="drug-option__status">{statusText(item)} · {item.model_compatible ? 'Prediction compatible' : 'Prediction unsupported'}</small>
+    </span><span className="drug-option__badge">{item.model_compatible ? 'Supported' : 'Identity only'}</span>
   </button>;
 }
 
-export function DrugPicker({ title, value, onSelect }) {
+export function DrugPicker({ title, value, onSelect, otherValue }) {
+  const [mode, setMode] = useState('medicine');
   const [query, setQuery] = useState('');
   const [items, setItems] = useState([]);
+  const [offset, setOffset] = useState(0);
+  const [total, setTotal] = useState(0);
+  const [hasMore, setHasMore] = useState(false);
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [page, setPage] = useState({ total: 0, has_more: false });
   const [error, setError] = useState('');
+  const [retry, setRetry] = useState(0);
+  const activeRequest = useRef(null);
+
+  function switchMode(nextMode) {
+    if (nextMode === mode) return;
+    activeRequest.current?.abort();
+    activeRequest.current = null;
+    setItems([]); setOffset(0); setTotal(0); setHasMore(false); setLoading(false); setError('');
+    setMode(nextMode);
+  }
+
   useEffect(() => {
-    if (!open || value) return undefined;
+    if (!open) return undefined;
     const controller = new AbortController();
+    activeRequest.current?.abort();
+    activeRequest.current = controller;
+    let current = true;
     const timer = setTimeout(async () => {
-      setLoading(true); setError('');
+      setLoading(true); setError(''); setItems([]); setTotal(0); setOffset(0); setHasMore(false);
       try {
-        const response = await fetch(`${API}/drugs/search?q=${encodeURIComponent(query)}&limit=${PAGE_SIZE}&offset=0`, { signal: controller.signal });
-        const data = await response.json();
-        if (!response.ok) throw new Error(data.detail || 'Search failed');
-        setItems(data.items || []); setPage(data);
-      } catch (e) { if (e.name !== 'AbortError') setError(e.message || 'Could not reach the model service.'); }
-      finally { if (!controller.signal.aborted) setLoading(false); }
-    }, 300);
-    return () => { clearTimeout(timer); controller.abort(); };
-  }, [query, open, value]);
+        const data = await searchIdentities(mode, query, 0, controller.signal, retry);
+        if (!current) return;
+        setItems(data.items); setTotal(data.total); setOffset(data.items.length); setHasMore(Boolean(data.has_more));
+      } catch (reason) { if (reason.name !== 'AbortError' && current) setError(reason.message || 'Local identity search failed.'); }
+      finally { if (current && !controller.signal.aborted) setLoading(false); }
+    }, mode === 'medicine' ? 275 : 180);
+    return () => { current = false; clearTimeout(timer); controller.abort(); activeRequest.current?.abort(); activeRequest.current = null; };
+  }, [open, mode, query, retry]);
 
   async function loadMore() {
+    if (loading || !hasMore) return;
+    const requestMode = mode;
+    const requestQuery = query;
+    const controller = new AbortController();
+    activeRequest.current?.abort();
+    activeRequest.current = controller;
     setLoading(true); setError('');
     try {
-      const response = await fetch(`${API}/drugs/search?q=${encodeURIComponent(query)}&limit=${PAGE_SIZE}&offset=${items.length}`);
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.detail || 'Could not load more results');
-      setItems(previous => [...previous, ...(data.items || [])]); setPage(data);
-    } catch (e) { setError(e.message || 'Could not load more results.'); }
-    finally { setLoading(false); }
+      const data = await searchIdentities(mode, query, offset, controller.signal);
+      if (requestMode === 'medicine' && (controller.signal.aborted || activeRequest.current !== controller
+          || mode !== requestMode || query !== requestQuery || !open)) return;
+      setItems(current => [...current, ...(data.items || [])]); setOffset(offset + (data.items || []).length); setHasMore(Boolean(data.has_more));
+    } catch (reason) {
+      if (reason.name !== 'AbortError' && (requestMode === 'salt' || (activeRequest.current === controller && mode === requestMode && query === requestQuery))) {
+        setError(reason.message || 'Could not load more identities.');
+      }
+    }
+    finally {
+      if (!controller.signal.aborted && (requestMode === 'salt' || activeRequest.current === controller)) setLoading(false);
+      if (activeRequest.current === controller) activeRequest.current = null;
+    }
   }
 
-  async function useSmiles() {
-    setError(''); setLoading(true);
-    try {
-      const response = await fetch(`${API}/drugs/resolve`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ identifier: query }),
-      });
-      const profile = await response.json();
-      if (!response.ok) throw new Error(profile.detail || 'Invalid SMILES');
-      onSelect({ ...profile, label: drugSelectionLabel(profile) }); setOpen(false); setQuery('');
-    } catch (e) { setError(e.message); }
-    finally { setLoading(false); }
-  }
-
-  return <div className="picker">
-    <label>{title}</label>
-    <input
-      aria-label={title}
-      value={value ? drugSelectionLabel(value) : query}
-      placeholder="Search drug name, molecule ID, or SMILES"
-      onFocus={() => setOpen(true)}
-      onChange={event => { onSelect(null); setQuery(event.target.value); setOpen(true); }}
-    />
-    {error && <small className="error">{error}</small>}
-    {open && !value && <div className="options">
-      {loading && <p className="search-state">Searching the structure catalogue…</p>}
-      {!loading && !error && items.length === 0 && <p className="search-state">No matching catalog structures. You can enter a valid SMILES below.</p>}
-      {items.map(item => <DrugOption key={item.drug_id} item={item} onSelect={selected => { onSelect(selected); setQuery(''); setOpen(false); }} />)}
-      {page.has_more && <button type="button" className="resolve-option" onClick={loadMore} disabled={loading}>Load more ({items.length} of {page.total})</button>}
-      {query && <button type="button" className="resolve-option" onClick={useSmiles} disabled={loading}>
-        <b>Use typed value as SMILES</b><span>Uncatalogued structures have no local pharmacology text or evidence.</span>
-      </button>}
-    </div>}
-    {value && <div className="selected">
-      <b className="selected__name" title={drugSelectionLabel(value)}>{drugSelectionLabel(value)}</b>
-      <span className="selected__id">{value.drug_id}</span>
-      <details className="structure-details">
-        <summary>Structure details</summary>
-        <code>{value.smiles}</code>
-      </details>
-      <button type="button" onClick={() => { onSelect(null); setOpen(true); }}>Change</button>
+  const selectedLabel = value ? drugSelectionLabel(value) : 'Choose an identity';
+  return <div className="picker identity-picker">
+    <label className="picker-title">{title}</label>
+    <button type="button" className={`medicine-trigger${open ? ' is-open' : ''}${value ? ' has-value' : ''}`} aria-expanded={open} onClick={() => setOpen(!open)}>
+      <span className="medicine-trigger__text">{selectedLabel}</span><span className="medicine-trigger__chevron">⌄</span>
+    </button>
+    {value && <div className="identity-summary"><b>{selectedLabel}</b><span>{statusText(value)}</span><span>{value.model_compatible ? 'Prediction compatible — exact model profile resolved' : (value.compatibility_reason || 'Prediction unsupported for this identity')}</span>
+      <small>{value.structure_id || value.product_rxcui || value.identity_id}</small></div>}
+    {open && <div className="medicine-menu" data-api-base={API_BASE_URL}>
+      <div className="identity-tabs" role="tablist" aria-label={`${title} search mode`}>
+        <button type="button" role="tab" aria-selected={mode === 'medicine'} className={mode === 'medicine' ? 'active' : ''} onClick={() => switchMode('medicine')}>Medicine name</button>
+        <button type="button" role="tab" aria-selected={mode === 'salt'} className={mode === 'salt' ? 'active' : ''} onClick={() => switchMode('salt')}>Salt / chemical identity</button>
+      </div>
+      <div className="medicine-search"><input aria-label={`${title} search`} value={query} onChange={event => setQuery(event.target.value)} placeholder={mode === 'medicine' ? 'Search generic or verified brand name' : 'Search name, synonym, structure ID, or SMILES'} autoFocus /></div>
+      <div className="medicine-list" role="listbox" aria-label={`${title} ${mode} results`}>
+        {items.map(item => {
+          const itemStructures = item.structure_ids || (item.structure_id ? [item.structure_id] : []);
+          const otherStructures = otherValue?.structure_ids || (otherValue?.structure_id ? [otherValue.structure_id] : []);
+          const same = Boolean((otherValue?.model_profile_id && item.model_profile_id === otherValue.model_profile_id) || itemStructures.some(id => otherStructures.includes(id)));
+          return <DrugOption key={item.identity_id} item={item} selected={value?.identity_id === item.identity_id} disabled={same}
+            onSelect={selected => { onSelect(selected); setOpen(false); setQuery(''); }} />;
+        })}
+        {loading && <p className="medicine-state">{mode === 'medicine' ? 'Searching verified medicine names…' : 'Searching local records…'}</p>}
+        {!loading && !items.length && !error && <p className="medicine-state">{query ? (mode === 'medicine' ? 'No verified medicine name matched this search.' : 'No matching local identities.') : mode === 'salt' ? 'Search or browse the 983 dataset structures.' : 'No verified medicines are available in the local catalogue.'}</p>}
+        {error && <div className="medicine-state medicine-state--error" role="alert"><p>{error}</p><button type="button" onClick={() => setRetry(value => value + 1)}>Retry search</button></div>}
+      </div>
+      <div className="medicine-menu__footer"><span>{items.length} shown · {total} matches{mode === 'salt' && !query ? ' · 983 structures in dataset' : ''}</span>
+        {hasMore && <button type="button" onClick={loadMore} disabled={loading}>Load more</button>}
+      </div>
     </div>}
   </div>;
 }

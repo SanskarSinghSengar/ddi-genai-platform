@@ -13,6 +13,52 @@
 .options button>span{display:block;max-width:100%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}
 @media(max-width:720px){.selectors{grid-template-columns:minmax(0,1fr);gap:10px}.picker+.picker{margin-top:0}.selected{gap:4px 10px}}
 
+/* Searchable, local-first supported-medicine dropdowns. */
+.picker{z-index:2}
+.medicine-trigger{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:50px;padding:0 14px;border:1px solid #cbd8d5;border-radius:9px;background:#fff;color:#203b39;text-align:left;cursor:pointer;transition:border-color .16s,box-shadow .16s}
+.medicine-trigger:hover,.medicine-trigger.is-open{border-color:#478b80;box-shadow:0 0 0 3px #468b8012}
+.medicine-trigger.has-value{font-weight:600}
+.medicine-trigger__text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.medicine-trigger__chevron{flex:none;color:#588079;font-size:19px;line-height:1;transform:translateY(-2px);transition:transform .16s}
+.medicine-trigger.is-open .medicine-trigger__chevron{transform:rotate(180deg) translateY(-2px)}
+.medicine-menu{position:absolute;top:77px;left:0;z-index:20;width:100%;overflow:hidden;border:1px solid #d8e3e0;border-radius:11px;background:#fff;box-shadow:0 18px 44px #143a3924}
+.medicine-search{display:flex;align-items:center;gap:9px;margin:10px;padding:0 10px;height:42px;border:1px solid #dbe5e2;border-radius:8px;background:#fbfdfc}
+.medicine-search:focus-within{border-color:#488b80;box-shadow:0 0 0 3px #468b8015}
+.medicine-search svg{width:17px;height:17px;flex:none;fill:none;stroke:#68817d;stroke-width:1.7;stroke-linecap:round}
+.medicine-search input{width:100%;height:100%;padding:0;border:0;outline:0;background:transparent;color:#203b39;font-size:12px}
+.medicine-search input::placeholder{color:#899793}
+.medicine-clear{flex:none;border:0;background:transparent;color:#70817d;font-size:20px;cursor:pointer}
+.medicine-list{max-height:320px;overflow-y:auto;overscroll-behavior:contain;padding:0 7px 7px}
+.medicine-section-label{margin:5px 9px 7px;color:#7b8e89;font:500 9px 'DM Mono';letter-spacing:.11em}
+.medicine-list .drug-option{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:58px;padding:9px 10px;border:0;border-radius:7px;background:#fff;text-align:left;cursor:pointer}
+.medicine-list .drug-option:hover{background:#f2f8f6}
+.medicine-list .drug-option.is-selected{background:#eaf5f1;box-shadow:inset 3px 0 #418477}
+.drug-option__copy{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+.medicine-list .drug-option__name{overflow:hidden;color:#203d39;font:600 12px 'DM Sans';text-overflow:ellipsis;white-space:nowrap}
+.medicine-list .drug-option__detail{overflow:hidden;color:#71827e;font:10px 'DM Mono';text-overflow:ellipsis;white-space:nowrap}
+.drug-option__badge{flex:none;border:1px solid #d9ebe4;border-radius:20px;background:#f4faf7;padding:4px 7px;color:#347260;font:9px 'DM Mono';letter-spacing:.01em}
+.medicine-state{margin:0;padding:16px 12px;color:#6b7c78;font-size:11px;line-height:1.5}
+.medicine-state--hint{padding:8px 12px 10px;color:#60746e;font-size:10px}
+.medicine-state--error{color:#a53e38}
+.medicine-menu__footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 12px;border-top:1px solid #edf2f0;color:#71827e;font:9px 'DM Mono'}
+.medicine-menu__footer button{border:0;background:transparent;color:#287269;font:500 10px 'DM Sans';cursor:pointer}
+@media(max-width:720px){.medicine-menu{top:77px}.medicine-list{max-height:min(48vh,320px)}.medicine-menu__footer{align-items:flex-start;flex-direction:column;gap:6px}}
+
+/* Independent name and structure search within each drug selector. */
+.picker-title{display:block;margin:0 0 8px;color:#647773;font:500 10px 'DM Mono';letter-spacing:.12em}
+.identity-picker{position:relative}
+.identity-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:10px 10px 8px;padding:4px;border-radius:8px;background:#f0f5f3}
+.identity-tabs button{min-height:34px;border:0;border-radius:6px;background:transparent;color:#60736f;font:500 10px 'DM Sans';cursor:pointer}
+.identity-tabs button.active{background:white;color:#246b61;box-shadow:0 1px 4px #173e3918}
+.identity-picker .medicine-menu{top:100%;margin-top:7px}
+.identity-summary{display:flex;flex-direction:column;gap:4px;margin-top:9px;padding:10px 12px;border:1px solid #dce8e4;border-radius:8px;background:#f8fbfa;color:#536a65;font-size:10px;line-height:1.4}
+.identity-summary b{color:#214541;font-size:12px;overflow-wrap:anywhere}
+.identity-summary small{color:#82918d;font:9px 'DM Mono'}
+.drug-option__status{color:#668079;font:9px 'DM Sans'}
+.drug-option.is-disabled{opacity:.45;cursor:not-allowed}
+.drug-option.is-disabled:hover{background:#fff}
+@media(max-width:720px){.identity-picker .medicine-menu{top:100%}.identity-tabs button{font-size:9px}}
+
 /* Drug choice labels stay readable; exact structures are available on demand. */
 .options .drug-option{align-items:flex-start;gap:4px}
 .options .drug-option__name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-width:100%;line-height:1.35;font-size:13px;overflow-wrap:anywhere}

@@ -1,0 +1,3796 @@
+{
+  "1037240": {
+    "rxcui": "1037240",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1037240&pagesize=100",
+    "spls": []
+  },
+  "1037274": {
+    "rxcui": "1037274",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1037274&pagesize=100",
+    "spls": []
+  },
+  "1038779": {
+    "rxcui": "1038779",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1038779&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "bdade270-d813-4178-b594-4951632b6839",
+        "title": "BACTIMICINA CHILDRENS PAIN AND FEVER (ACETAMINOPHEN) LIQUID [DLC LABORATORIES, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bdade270-d813-4178-b594-4951632b6839"
+      }
+    ]
+  },
+  "1049216": {
+    "rxcui": "1049216",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049216&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "944d3e60-7eee-11de-a413-0002a5d5c51b",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [PAR HEALTH USA, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=944d3e60-7eee-11de-a413-0002a5d5c51b"
+      },
+      {
+        "spl_id": "7dc10b86-c6cd-4012-b7b9-b694ccf4f768",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [BRYANT RANCH PREPACK]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7dc10b86-c6cd-4012-b7b9-b694ccf4f768"
+      },
+      {
+        "spl_id": "f11f356e-967d-4099-9d87-5497790b397c",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [BRYANT RANCH PREPACK]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f11f356e-967d-4099-9d87-5497790b397c"
+      },
+      {
+        "spl_id": "fbed0f64-1143-4439-8f03-88f393d20390",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [STAT RX USA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbed0f64-1143-4439-8f03-88f393d20390"
+      }
+    ]
+  },
+  "1049223": {
+    "rxcui": "1049223",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049223&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "944d3e60-7eee-11de-a413-0002a5d5c51b",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [PAR HEALTH USA, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=944d3e60-7eee-11de-a413-0002a5d5c51b"
+      },
+      {
+        "spl_id": "3251c37b-8e31-a613-e063-6294a90ae982",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [REDPHARM DRUG]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3251c37b-8e31-a613-e063-6294a90ae982"
+      }
+    ]
+  },
+  "1049227": {
+    "rxcui": "1049227",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049227&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "944d3e60-7eee-11de-a413-0002a5d5c51b",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [PAR HEALTH USA, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=944d3e60-7eee-11de-a413-0002a5d5c51b"
+      },
+      {
+        "spl_id": "3b8ef94a-da42-46b5-9fa9-2fac9ed6e7c3",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [BRYANT RANCH PREPACK]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b8ef94a-da42-46b5-9fa9-2fac9ed6e7c3"
+      }
+    ]
+  },
+  "1049625": {
+    "rxcui": "1049625",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049625&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4dd36cf5-8f73-404a-8b1d-3bd53bd90c25",
+        "title": "PERCOCET (OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN) TABLET [SPECGX LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4dd36cf5-8f73-404a-8b1d-3bd53bd90c25"
+      }
+    ]
+  },
+  "1049637": {
+    "rxcui": "1049637",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049637&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4dd36cf5-8f73-404a-8b1d-3bd53bd90c25",
+        "title": "PERCOCET (OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN) TABLET [SPECGX LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4dd36cf5-8f73-404a-8b1d-3bd53bd90c25"
+      }
+    ]
+  },
+  "1049640": {
+    "rxcui": "1049640",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049640&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4dd36cf5-8f73-404a-8b1d-3bd53bd90c25",
+        "title": "PERCOCET (OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN) TABLET [SPECGX LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4dd36cf5-8f73-404a-8b1d-3bd53bd90c25"
+      }
+    ]
+  },
+  "1049642": {
+    "rxcui": "1049642",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1049642&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4dd36cf5-8f73-404a-8b1d-3bd53bd90c25",
+        "title": "PERCOCET (OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN) TABLET [SPECGX LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4dd36cf5-8f73-404a-8b1d-3bd53bd90c25"
+      }
+    ]
+  },
+  "1052416": {
+    "rxcui": "1052416",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1052416&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5bd4b935-f003-7df8-e053-2a91aa0a5d79",
+        "title": "PAMPRIN MAX MENSTRUAL PAIN RELIEF (ACETAMINOPHEN AND ASPIRIN AND CAFFEINE) TABLET, FILM COATED [FOCUS CONSUMER HEALTHCARE, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd4b935-f003-7df8-e053-2a91aa0a5d79"
+      }
+    ]
+  },
+  "1052445": {
+    "rxcui": "1052445",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1052445&pagesize=100",
+    "spls": []
+  },
+  "1052466": {
+    "rxcui": "1052466",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1052466&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "529974c2-0121-4892-8e47-c2c447581091",
+        "title": "PERCOGESIC ORIGINAL STRENGTH (ACETAMINOPHEN AND DIPHENHYDRAMINE HCL) TABLET, COATED [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=529974c2-0121-4892-8e47-c2c447581091"
+      }
+    ]
+  },
+  "1052469": {
+    "rxcui": "1052469",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1052469&pagesize=100",
+    "spls": []
+  },
+  "1052641": {
+    "rxcui": "1052641",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1052641&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5b6f6260-69ae-cfeb-e053-2a91aa0a6b49",
+        "title": "PREMSYN PMS PREMENSTRUAL PAIN RELIEF (ACETAMINOPHEN AND PAMABROM AND PYRILAMINE MALEATE) TABLET [FOCUS CONSUMER HEALTHCARE, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b6f6260-69ae-cfeb-e053-2a91aa0a6b49"
+      }
+    ]
+  },
+  "1052678": {
+    "rxcui": "1052678",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1052678&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5a38a643-55b0-4a6c-84e1-ee2374435114",
+        "title": "LOW DOSE MINIPRIN ENTERIC SAFETY COATED (ASPIRIN) TABLET, DELAYED RELEASE [TIME-CAP LABS, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a38a643-55b0-4a6c-84e1-ee2374435114"
+      }
+    ]
+  },
+  "1053327": {
+    "rxcui": "1053327",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1053327&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "caaa1313-09e4-45aa-8836-346f6a370196",
+        "title": "STANBACK (ASPIRIN AND CAFFEINE) POWDER [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=caaa1313-09e4-45aa-8836-346f6a370196"
+      }
+    ]
+  },
+  "1053852": {
+    "rxcui": "1053852",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1053852&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "60b3286d-5698-df50-e053-2991aa0afbe2",
+        "title": "PAMPRIN MULTI-SYMPTOM MAXIMUM STRENGTH (ACETAMINOPHEN, PAMABROM, PYRILAMINE MALEATE) TABLET [FOCUS CONSUMER HEALTHCARE, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60b3286d-5698-df50-e053-2991aa0afbe2"
+      }
+    ]
+  },
+  "1087609": {
+    "rxcui": "1087609",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1087609&pagesize=100",
+    "spls": []
+  },
+  "1088251": {
+    "rxcui": "1088251",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1088251&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5783976b-0862-44e5-9b19-0f41d236d5c3",
+        "title": "TARCEVA (ERLOTINIB HYDROCHLORIDE) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5783976b-0862-44e5-9b19-0f41d236d5c3"
+      }
+    ]
+  },
+  "1088253": {
+    "rxcui": "1088253",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1088253&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5783976b-0862-44e5-9b19-0f41d236d5c3",
+        "title": "TARCEVA (ERLOTINIB HYDROCHLORIDE) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5783976b-0862-44e5-9b19-0f41d236d5c3"
+      }
+    ]
+  },
+  "1088255": {
+    "rxcui": "1088255",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1088255&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5783976b-0862-44e5-9b19-0f41d236d5c3",
+        "title": "TARCEVA (ERLOTINIB HYDROCHLORIDE) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5783976b-0862-44e5-9b19-0f41d236d5c3"
+      }
+    ]
+  },
+  "1088761": {
+    "rxcui": "1088761",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1088761&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "738e7767-42de-4076-acf2-9152484c2007",
+        "title": "DOLOGESIC (ACETAMINOPHEN, PHENYLTOLOXAMINE CITRATE, ALCOHOL) LIQUID [ LLORENS PHARMACEUTICAL INTERNATIONAL DIVISION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=738e7767-42de-4076-acf2-9152484c2007"
+      }
+    ]
+  },
+  "1092375": {
+    "rxcui": "1092375",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1092375&pagesize=100",
+    "spls": []
+  },
+  "1092378": {
+    "rxcui": "1092378",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1092378&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "ce58105b-f010-47af-8f31-6dd4ce4e9cba",
+        "title": "TYLENOL PM EXTRA STRENGTH (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce58105b-f010-47af-8f31-6dd4ce4e9cba"
+      },
+      {
+        "spl_id": "8ed9a9f0-d37e-5c10-e053-2a95a90a559f",
+        "title": "TYLENOL PM (ACETAMINOPHEN, DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [SAVINGS DISTRIBUTORS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ed9a9f0-d37e-5c10-e053-2a95a90a559f"
+      },
+      {
+        "spl_id": "643371f2-e330-441e-8932-b3aec4b179d2",
+        "title": "LIL DRUG STORE TYLENOL PM EXTRA STRENGTH (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED TYLENOL PM EXTRA STRENGTH, CVP HEALTH (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [LIL' DRUG STORE PRODUCTS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=643371f2-e330-441e-8932-b3aec4b179d2"
+      },
+      {
+        "spl_id": "a40ea0e3-d666-4605-b5e0-beeaf8f586f2",
+        "title": "TYLENOL PM EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [R J GENERAL CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a40ea0e3-d666-4605-b5e0-beeaf8f586f2"
+      },
+      {
+        "spl_id": "435b1a31-353d-af20-e063-6294a90aa907",
+        "title": "TYLENOL PM EXTRA STRENGTH (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=435b1a31-353d-af20-e063-6294a90aa907"
+      },
+      {
+        "spl_id": "6cd07a01-7034-4994-bbd3-bedcdf7d5b83",
+        "title": "TYLENOL PM EXTRA STRENGTH (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [MORNING STAR OTC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6cd07a01-7034-4994-bbd3-bedcdf7d5b83"
+      },
+      {
+        "spl_id": "639f4e01-9723-a619-e053-2991aa0a549a",
+        "title": "TYLENOL PM EXTRA STRENGTH (ACETAMINOPHEN, DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [JONES HEALTHCARE GROUP - PACKAGING SERVICES, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=639f4e01-9723-a619-e053-2991aa0a549a"
+      },
+      {
+        "spl_id": "5b050993-334c-4118-865c-aae980b48aed",
+        "title": "TYLENOL PM (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [SELECT CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b050993-334c-4118-865c-aae980b48aed"
+      }
+    ]
+  },
+  "1093077": {
+    "rxcui": "1093077",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1093077&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "451daeeb-88a9-44b1-9a2d-1ff0b0ec41cb",
+        "title": "UNISOM PM PAIN NIGHTTIME SLEEP AID AND PAIN RELIEVER (ACETAMINOPHEN AND DIPHENHYDRAMINE HYDROCHLORIDE) TABLET, FILM COATED [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=451daeeb-88a9-44b1-9a2d-1ff0b0ec41cb"
+      }
+    ]
+  },
+  "1094718": {
+    "rxcui": "1094718",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1094718&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "01e7dddb-755c-4745-b701-edcdb6209064",
+        "title": "PANADOL PM (ACETAMINOPHEN AND DIPHENHYDRAMINE HCL) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01e7dddb-755c-4745-b701-edcdb6209064"
+      },
+      {
+        "spl_id": "fe7cd1f2-9b00-4ded-99c2-8a152c71093c",
+        "title": "PANADOL PM (ACETAMINOPHEN AND DIPHENHYDRAMINE HCL) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe7cd1f2-9b00-4ded-99c2-8a152c71093c"
+      }
+    ]
+  },
+  "1095636": {
+    "rxcui": "1095636",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1095636&pagesize=100",
+    "spls": []
+  },
+  "1099808": {
+    "rxcui": "1099808",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1099808&pagesize=100",
+    "spls": []
+  },
+  "1100005": {
+    "rxcui": "1100005",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1100005&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "7faf76b4-7f25-377d-e053-2a91aa0a19d4",
+        "title": "COUNTERACT PAIN (ACETAMINOPHEN) TABLET, FILM COATED [MELALEUCA, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7faf76b4-7f25-377d-e053-2a91aa0a19d4"
+      }
+    ]
+  },
+  "1100907": {
+    "rxcui": "1100907",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1100907&pagesize=100",
+    "spls": []
+  },
+  "1101345": {
+    "rxcui": "1101345",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1101345&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9201e74f-1bfa-4fba-af75-3bc6721f2f00",
+        "title": "NORTEMP (ACETAMINOPHEN) SOLUTION/ DROPS [BALLAY PHARMACEUTICALS, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9201e74f-1bfa-4fba-af75-3bc6721f2f00"
+      }
+    ]
+  },
+  "1101754": {
+    "rxcui": "1101754",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1101754&pagesize=100",
+    "spls": []
+  },
+  "1116528": {
+    "rxcui": "1116528",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1116528&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "95d420ea-6337-304f-54c3-0c75be1608e2",
+        "title": "WAL-FEX (FEXOFENADINE HYDROCHLORIDE) TABLET [WALGREENS COMPANY]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95d420ea-6337-304f-54c3-0c75be1608e2"
+      }
+    ]
+  },
+  "1116532": {
+    "rxcui": "1116532",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1116532&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "eebac3cd-6208-4a32-afcc-c5fd92265c3f",
+        "title": "ACETADRYL (ACETAMINOPHEN AND DIPHENHYRAMINE) TABLET, FILM COATED [AIDAREX PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eebac3cd-6208-4a32-afcc-c5fd92265c3f"
+      }
+    ]
+  },
+  "1117539": {
+    "rxcui": "1117539",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1117539&pagesize=100",
+    "spls": []
+  },
+  "1189781": {
+    "rxcui": "1189781",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1189781&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "222d187b-aae6-410b-baeb-b2bd42f5c676",
+        "title": "ECOTRIN (ASPIRIN) TABLET, COATED [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=222d187b-aae6-410b-baeb-b2bd42f5c676"
+      },
+      {
+        "spl_id": "f950d4eb-39b9-4ef7-b5f3-0cf45d4d6bc0",
+        "title": "ECOTRIN (ASPIRIN) TABLET, COATED [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f950d4eb-39b9-4ef7-b5f3-0cf45d4d6bc0"
+      }
+    ]
+  },
+  "1190201": {
+    "rxcui": "1190201",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1190201&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "45c3c2a1-6a89-471e-b6d4-5a4cd73b987a",
+        "title": "TREZIX (ACETAMINOPHEN, CAFFEINE, DIHYDROCODEINE BITARTRATE) CAPSULE [PROFICIENT RX LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45c3c2a1-6a89-471e-b6d4-5a4cd73b987a"
+      },
+      {
+        "spl_id": "a519a201-bcfd-4029-9bdf-fc3e03f975ac",
+        "title": "TREZIX (ACETAMINOPHEN, CAFFEINE, DIHYDROCODEINE BITARTRATE) CAPSULE [WRASER LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a519a201-bcfd-4029-9bdf-fc3e03f975ac"
+      }
+    ]
+  },
+  "1190225": {
+    "rxcui": "1190225",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1190225&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9832312e-0310-4ab6-8501-afa976fc7eb2",
+        "title": "COMBIVENT RESPIMAT (IPRATROPIUM BROMIDE AND ALBUTEROL) SPRAY, METERED [BOEHRINGER INGELHEIM PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9832312e-0310-4ab6-8501-afa976fc7eb2"
+      }
+    ]
+  },
+  "1190331": {
+    "rxcui": "1190331",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1190331&pagesize=100",
+    "spls": []
+  },
+  "1190334": {
+    "rxcui": "1190334",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1190334&pagesize=100",
+    "spls": []
+  },
+  "1192737": {
+    "rxcui": "1192737",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1192737&pagesize=100",
+    "spls": []
+  },
+  "1235462": {
+    "rxcui": "1235462",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1235462&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "ba5a0286-3e0f-4bef-96e5-29d92f51f432",
+        "title": "RINGL (ACETAMINOPHEN) TABLET [SATO PHARMACEUTICAL CO., LTD.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba5a0286-3e0f-4bef-96e5-29d92f51f432"
+      }
+    ]
+  },
+  "1243052": {
+    "rxcui": "1243052",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1243052&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+        "title": "KALYDECO (IVACAFTOR) TABLET, FILM COATED KALYDECO (IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25"
+      }
+    ]
+  },
+  "1243439": {
+    "rxcui": "1243439",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1243439&pagesize=100",
+    "spls": []
+  },
+  "1243440": {
+    "rxcui": "1243440",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1243440&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3af22fc8-e4e0-4863-8696-6bc1257047cb",
+        "title": "TYLENOL 8 HR ARTHRITIS PAIN (ACETAMINOPHEN) TABLET, EXTENDED RELEASE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3af22fc8-e4e0-4863-8696-6bc1257047cb"
+      },
+      {
+        "spl_id": "037ec598-cba6-dbb6-e063-6394a90ac42c",
+        "title": "TYLENOL 8 HR MUSCLE ACHES AND PAIN (ACETAMINOPHEN) TABLET, FILM COATED, EXTENDED RELEASE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=037ec598-cba6-dbb6-e063-6394a90ac42c"
+      },
+      {
+        "spl_id": "5d7d1300-bcb8-466a-880b-310b360ee132",
+        "title": "TYLENOL 8HR (ACETAMINOPHEN) TABLET, FILM COATED, EXTENDED RELEASE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d7d1300-bcb8-466a-880b-310b360ee132"
+      },
+      {
+        "spl_id": "0391963c-022d-1433-e063-6294a90aac90",
+        "title": "TYLENOL 8 HR ARTHRITIS PAIN (ACETAMINOPHEN) TABLET, FILM COATED, EXTENDED RELEASE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391963c-022d-1433-e063-6294a90aac90"
+      }
+    ]
+  },
+  "1243587": {
+    "rxcui": "1243587",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1243587&pagesize=100",
+    "spls": []
+  },
+  "1244638": {
+    "rxcui": "1244638",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1244638&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "eccd8340-ead3-4363-8902-0c19d33aa2ac",
+        "title": "BREVITAL SODIUM (METHOHEXITAL SODIUM) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [PAR HEALTH USA, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eccd8340-ead3-4363-8902-0c19d33aa2ac"
+      }
+    ]
+  },
+  "1247397": {
+    "rxcui": "1247397",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1247397&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3a85be2d-6548-4de5-8109-60e1ca2bfca3",
+        "title": "BC ARTHRITIS (ASPIRIN AND CAFFEINE) POWDER [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a85be2d-6548-4de5-8109-60e1ca2bfca3"
+      }
+    ]
+  },
+  "1247402": {
+    "rxcui": "1247402",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1247402&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c5fa6660-a549-49ff-ac2b-5799afa22ec5",
+        "title": "BC CHERRY (ASPIRIN AND CAFFEINE) POWDER [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5fa6660-a549-49ff-ac2b-5799afa22ec5"
+      },
+      {
+        "spl_id": "226173d4-b6d5-4fe6-b24e-1cc5d1b31c88",
+        "title": "BC (ASPIRIN AND CAFFEINE) POWDER [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=226173d4-b6d5-4fe6-b24e-1cc5d1b31c88"
+      },
+      {
+        "spl_id": "79ea721b-d656-44f7-9d13-390debee7be0",
+        "title": "BC CHERRY (ASPIRIN AND CAFFEINE) POWDER [LIL' DRUG STORE PRODUCTS, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79ea721b-d656-44f7-9d13-390debee7be0"
+      }
+    ]
+  },
+  "1251905": {
+    "rxcui": "1251905",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1251905&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "1efe378e-fee1-4ae9-8ea5-0fe2265fe2d8",
+        "title": "EDECRIN (ETHACRYNIC ACID) TABLET SODIUM EDECRIN (ETHACRYNATE SODIUM) POWDER, FOR SOLUTION [BAUSCH HEALTH US, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1efe378e-fee1-4ae9-8ea5-0fe2265fe2d8"
+      },
+      {
+        "spl_id": "cfc43a98-2dc4-4edc-ad49-d2e368ea1bc2",
+        "title": "EDECRIN (ETHACRYNIC ACID) TABLET [AVERA MCKENNAN HOSPITAL]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfc43a98-2dc4-4edc-ad49-d2e368ea1bc2"
+      }
+    ]
+  },
+  "1293268": {
+    "rxcui": "1293268",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1293268&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "28c39200-2f7c-954b-3ce7-7349b2738812",
+        "title": "DOMEBORO (ALUMINUM SULFATE TETRADECAHYDRATE, CALCIUM ACETATE MONOHYDRATE) POWDER, FOR SOLUTION [ADVANTICE HEALTH, LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28c39200-2f7c-954b-3ce7-7349b2738812"
+      }
+    ]
+  },
+  "1293942": {
+    "rxcui": "1293942",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1293942&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "04dbd98f-c74d-43b2-8bda-74f18be7cf6c",
+        "title": "PHARBETOL (ACETAMINOPHEN) TABLET [PHARBEST PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04dbd98f-c74d-43b2-8bda-74f18be7cf6c"
+      },
+      {
+        "spl_id": "27337be9-e279-460e-903e-ae4463099599",
+        "title": "PHARBETOL (ACETAMINOPHEN 500MG) TABLET, COATED [PHARBEST PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27337be9-e279-460e-903e-ae4463099599"
+      },
+      {
+        "spl_id": "c9d3cee1-531c-439f-ae19-07acd366aad6",
+        "title": "PHARBETOL (ACETAMINOPHEN 500MG) TABLET, COATED [ULAI HEALTH LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d3cee1-531c-439f-ae19-07acd366aad6"
+      },
+      {
+        "spl_id": "e64ce7b1-4501-4b51-b012-1882ed153b42",
+        "title": "PHARBETOL (ACETAMINOPHEN 500MG) TABLET [ULAI HEALTH LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e64ce7b1-4501-4b51-b012-1882ed153b42"
+      },
+      {
+        "spl_id": "51ba690e-d76b-41c6-a083-8bc803e1faa2",
+        "title": "PHARBETOL (ACETAMINOPHEN) TABLET [PROFICIENT RX LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51ba690e-d76b-41c6-a083-8bc803e1faa2"
+      },
+      {
+        "spl_id": "19f6c2a4-9969-471b-85ef-f01c56cf92ed",
+        "title": "PHARBETOL (ACETAMINOPHEN) TABLET [ATLANTIC BIOLOGICALS CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19f6c2a4-9969-471b-85ef-f01c56cf92ed"
+      },
+      {
+        "spl_id": "622b3838-9ecf-481d-bf4b-4ca0ffa77492",
+        "title": "PHARBETOL (ACETAMINOPHEN 500MG) TABLET, COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=622b3838-9ecf-481d-bf4b-4ca0ffa77492"
+      }
+    ]
+  },
+  "1298830": {
+    "rxcui": "1298830",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1298830&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e0a39957-d918-4125-88f9-0e550b976fa1",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [PHARBEST PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0a39957-d918-4125-88f9-0e550b976fa1"
+      },
+      {
+        "spl_id": "05a91d24-b498-4ba2-a275-68b871cf62d2",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [ATLANTIC BIOLOGICALS CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a91d24-b498-4ba2-a275-68b871cf62d2"
+      },
+      {
+        "spl_id": "55bb7e6c-e98c-48bd-b7bb-9848ff0273ca",
+        "title": "PHARBETOL (ACETAMINOPHEN 325 MG) TABLET [ULAI HEALTH LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55bb7e6c-e98c-48bd-b7bb-9848ff0273ca"
+      },
+      {
+        "spl_id": "bd26081c-e81e-42e8-b3da-2813863a51df",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [ATLANTIC BIOLOGICALS CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd26081c-e81e-42e8-b3da-2813863a51df"
+      },
+      {
+        "spl_id": "471180ea-1b58-436e-ab7a-ed0b88cc4606",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471180ea-1b58-436e-ab7a-ed0b88cc4606"
+      },
+      {
+        "spl_id": "71aa1a99-6e7c-4bfb-97f2-812ab1a68b94",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [UNIT DOSE SERVICES]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71aa1a99-6e7c-4bfb-97f2-812ab1a68b94"
+      },
+      {
+        "spl_id": "8cdbe98a-a6ce-4209-9c09-448f800f1d46",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8cdbe98a-a6ce-4209-9c09-448f800f1d46"
+      },
+      {
+        "spl_id": "57e5fc8c-8d69-a36d-e053-2a91aa0af949",
+        "title": "PHARBETOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [COUPLER ENTERPRISES]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57e5fc8c-8d69-a36d-e053-2a91aa0af949"
+      }
+    ]
+  },
+  "1301882": {
+    "rxcui": "1301882",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1301882&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9c17dde6-eafe-494b-b7ec-cd930274d8cc",
+        "title": "LITTLE FEVERS INFANT BERRY FEVER/PAIN RELIEVER (ACETAMINOPHEN) LIQUID [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c17dde6-eafe-494b-b7ec-cd930274d8cc"
+      }
+    ]
+  },
+  "1302833": {
+    "rxcui": "1302833",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1302833&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "40dd5602-53da-45ac-bb4b-15789aba40f9",
+        "title": "QSYMIA (PHENTERMINE AND TOPIRAMATE) CAPSULE, EXTENDED RELEASE [VIVUS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40dd5602-53da-45ac-bb4b-15789aba40f9"
+      }
+    ]
+  },
+  "1302845": {
+    "rxcui": "1302845",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1302845&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "40dd5602-53da-45ac-bb4b-15789aba40f9",
+        "title": "QSYMIA (PHENTERMINE AND TOPIRAMATE) CAPSULE, EXTENDED RELEASE [VIVUS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40dd5602-53da-45ac-bb4b-15789aba40f9"
+      }
+    ]
+  },
+  "1302856": {
+    "rxcui": "1302856",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1302856&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "40dd5602-53da-45ac-bb4b-15789aba40f9",
+        "title": "QSYMIA (PHENTERMINE AND TOPIRAMATE) CAPSULE, EXTENDED RELEASE [VIVUS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40dd5602-53da-45ac-bb4b-15789aba40f9"
+      }
+    ]
+  },
+  "1303159": {
+    "rxcui": "1303159",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1303159&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c280ca89-4fb5-4050-90ee-d706a550a1ef",
+        "title": "ARTHRITEN INFLAMMATORY PAIN FORMULA (ACETAMINOPHEN, ASPIRIN, CAFFEINE) TABLET, FILM COATED [KOBAYASHI HEALTHCARE INTERNATIONAL, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c280ca89-4fb5-4050-90ee-d706a550a1ef"
+      }
+    ]
+  },
+  "1313061": {
+    "rxcui": "1313061",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1313061&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "40dd5602-53da-45ac-bb4b-15789aba40f9",
+        "title": "QSYMIA (PHENTERMINE AND TOPIRAMATE) CAPSULE, EXTENDED RELEASE [VIVUS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40dd5602-53da-45ac-bb4b-15789aba40f9"
+      }
+    ]
+  },
+  "1356080": {
+    "rxcui": "1356080",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1356080&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "fb9a5647-b7c9-4820-b148-91060e34cb83",
+        "title": "BACKAID MAX (ACETAMINOPHEN, PAMABROM) TABLET, FILM COATED [KOBAYASHI HEALTHCARE INTERNATIONAL, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb9a5647-b7c9-4820-b148-91060e34cb83"
+      }
+    ]
+  },
+  "1358835": {
+    "rxcui": "1358835",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1358835&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "38db0b09-37f8-4fed-903e-81e89486b39b",
+        "title": "CETAFEN EXTRA (ACETAMINOPHEN) TABLET [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38db0b09-37f8-4fed-903e-81e89486b39b"
+      },
+      {
+        "spl_id": "207cf327-b35c-405c-979e-af25183e6ae5",
+        "title": "CETAFEN EXTRA (ACETAMINOPHEN) TABLET [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=207cf327-b35c-405c-979e-af25183e6ae5"
+      }
+    ]
+  },
+  "1358837": {
+    "rxcui": "1358837",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1358837&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c1162bab-377d-4e17-9417-ccd20d29148b",
+        "title": "CETAFEN (ACETAMINOPHEN) TABLET [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1162bab-377d-4e17-9417-ccd20d29148b"
+      },
+      {
+        "spl_id": "3a18f784-429a-40c9-ac38-685c7d1f4752",
+        "title": "CETAFEN (ACETAMINOPHEN) TABLET [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a18f784-429a-40c9-ac38-685c7d1f4752"
+      }
+    ]
+  },
+  "1358853": {
+    "rxcui": "1358853",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1358853&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9fe82229-cc3e-4d79-a448-014fe3d0055b",
+        "title": "EXAPRIN (ACETAMINOPHEN, ASPIRIN, CAFFEINE, SALICYLAMIDE) TABLET [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9fe82229-cc3e-4d79-a448-014fe3d0055b"
+      }
+    ]
+  },
+  "1361402": {
+    "rxcui": "1361402",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1361402&pagesize=100",
+    "spls": []
+  },
+  "1425110": {
+    "rxcui": "1425110",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1425110&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0002ad27-779d-42ab-83b5-bc65453412a1",
+        "title": "MEKINIST (TRAMETINIB) TABLET, FILM COATED MEKINIST (TRAMETINIB) POWDER, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1"
+      }
+    ]
+  },
+  "1425118": {
+    "rxcui": "1425118",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1425118&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0002ad27-779d-42ab-83b5-bc65453412a1",
+        "title": "MEKINIST (TRAMETINIB) TABLET, FILM COATED MEKINIST (TRAMETINIB) POWDER, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1"
+      }
+    ]
+  },
+  "1425228": {
+    "rxcui": "1425228",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1425228&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea",
+        "title": "TAFINLAR (DABRAFENIB) CAPSULE TAFINLAR (DABRAFENIB) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea"
+      }
+    ]
+  },
+  "1425230": {
+    "rxcui": "1425230",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1425230&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea",
+        "title": "TAFINLAR (DABRAFENIB) CAPSULE TAFINLAR (DABRAFENIB) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea"
+      }
+    ]
+  },
+  "1428622": {
+    "rxcui": "1428622",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1428622&pagesize=100",
+    "spls": []
+  },
+  "1432261": {
+    "rxcui": "1432261",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1432261&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c018be7d-f7b8-45e2-97b8-8e7a71740657",
+        "title": "FIORICET (BUTALBITAL, ACETAMINOPHEN, AND CAFFEINE) CAPSULE [ACTAVIS PHARMA, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c018be7d-f7b8-45e2-97b8-8e7a71740657"
+      }
+    ]
+  },
+  "1433802": {
+    "rxcui": "1433802",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1433802&pagesize=100",
+    "spls": []
+  },
+  "1483329": {
+    "rxcui": "1483329",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1483329&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4e4a9925-67aa-4be7-8bb7-c8b058ffe223",
+        "title": "TENCON (BUTALBITAL AND ACETAMINOPHEN) TABLET [EL DORADO DISTRIBUTORS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e4a9925-67aa-4be7-8bb7-c8b058ffe223"
+      }
+    ]
+  },
+  "1487251": {
+    "rxcui": "1487251",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1487251&pagesize=100",
+    "spls": []
+  },
+  "1487288": {
+    "rxcui": "1487288",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1487288&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "944d3e60-7eee-11de-a413-0002a5d5c51b",
+        "title": "ENDOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [PAR HEALTH USA, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=944d3e60-7eee-11de-a413-0002a5d5c51b"
+      }
+    ]
+  },
+  "151124": {
+    "rxcui": "151124",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=151124&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "acbfaaa9-503c-4691-9828-76a7146ed6de",
+        "title": "ARIMIDEX (ANASTROZOLE) TABLET [ANI PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de"
+      },
+      {
+        "spl_id": "4fee8d4c-bb21-4773-b622-87f9a4ff333a",
+        "title": "ARIMIDEX (ANASTROZOLE) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fee8d4c-bb21-4773-b622-87f9a4ff333a"
+      }
+    ]
+  },
+  "1536680": {
+    "rxcui": "1536680",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1536680&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3ca80d74-1e8b-49d9-e063-6394a90a4312",
+        "title": "ALKA-SELTZER ORIGINAL (ANHYDROUS CITRIC ACID, ASPIRIN, AND SODIUM BICARBONATE) TABLET, EFFERVESCENT [SELECT CONSUMER GROUP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ca80d74-1e8b-49d9-e063-6394a90a4312"
+      },
+      {
+        "spl_id": "5be36a7f-7d1f-468d-9c29-92c8cd3ef1bc",
+        "title": "ALKA-SELTZER ORIGINAL (ANHYDROUS CITRIC ACID, ASPIRIN, AND SODIUM BICARBONATE) TABLET, EFFERVESCENT [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5be36a7f-7d1f-468d-9c29-92c8cd3ef1bc"
+      },
+      {
+        "spl_id": "dbb0d067-71f0-45e4-bc98-548cf4a90b3a",
+        "title": "ALKA-SELTZER ORIGINAL (ANHYDROUS CITRIC ACID, ASPIRIN, AND SODIUM BICARBONATE) TABLET, EFFERVESCENT [R J GENERAL CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dbb0d067-71f0-45e4-bc98-548cf4a90b3a"
+      },
+      {
+        "spl_id": "8d334678-2fda-75c5-e053-2a95a90ae344",
+        "title": "ALKA SELTZER ORIGINAL (ANHYDROUS CITRIC ACID, ASPIRIN, SODIUM BICARBONATE) TABLET, EFFERVESCENT [SAVINGS DISTRIBUTORS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d334678-2fda-75c5-e053-2a95a90ae344"
+      },
+      {
+        "spl_id": "3b37ab81-2717-4afd-8f66-89a7bed1140e",
+        "title": "ALKA-SELTZER ORIGINAL (ANHYDROUS CITRIC ACID, ASPIRIN, AND SODIUM BICARBONATE) TABLET, EFFERVESCENT [YOUR SAFETY COMPANY]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b37ab81-2717-4afd-8f66-89a7bed1140e"
+      },
+      {
+        "spl_id": "73e85be6-1236-453b-b41c-37381a054773",
+        "title": "ALKA SELTZER (ASPIRIN, ANHYDROUS CITRIC ACID, SODIUM BICARBONATE) TABLET, EFFERVESCENT [SALIMEX, S.A.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73e85be6-1236-453b-b41c-37381a054773"
+      }
+    ]
+  },
+  "1536835": {
+    "rxcui": "1536835",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1536835&pagesize=100",
+    "spls": []
+  },
+  "1537012": {
+    "rxcui": "1537012",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1537012&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "8ff88ee1-e33e-4051-992f-24e2720c48ce",
+        "title": "BROMO SELTZER (ASPIRIN, SODIUM BICARBONATE, CITRIC ACID) TABLET, EFFERVESCENT [TOWER LABORATORIES LTD]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ff88ee1-e33e-4051-992f-24e2720c48ce"
+      }
+    ]
+  },
+  "1537116": {
+    "rxcui": "1537116",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1537116&pagesize=100",
+    "spls": []
+  },
+  "1537120": {
+    "rxcui": "1537120",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1537120&pagesize=100",
+    "spls": []
+  },
+  "1537122": {
+    "rxcui": "1537122",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1537122&pagesize=100",
+    "spls": []
+  },
+  "1542981": {
+    "rxcui": "1542981",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1542981&pagesize=100",
+    "spls": []
+  },
+  "1547450": {
+    "rxcui": "1547450",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1547450&pagesize=100",
+    "spls": []
+  },
+  "1551482": {
+    "rxcui": "1551482",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1551482&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "412cb3e9-53dc-4068-a1ab-00b771112f88",
+        "title": "KETOFEN (KETOPROFEN) INJECTION, SOLUTION [ZOETIS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=412cb3e9-53dc-4068-a1ab-00b771112f88"
+      }
+    ]
+  },
+  "1591934": {
+    "rxcui": "1591934",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1591934&pagesize=100",
+    "spls": []
+  },
+  "1593116": {
+    "rxcui": "1593116",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1593116&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "444fa225-c204-45d1-b3b3-aa5650ee5d07",
+        "title": "EXCEDRIN PM TRIPLE ACTION CAPLETS AND EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE, AND DIPHENHYDRAMINE CITRATE) KIT [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=444fa225-c204-45d1-b3b3-aa5650ee5d07"
+      },
+      {
+        "spl_id": "978a9d27-6d41-42cb-a193-11314923d2ac",
+        "title": "EXCEDRIN PM TRIPLE ACTION CAPLETS AND EXCEDRIN TENSION HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE, AND DIPHENHYDRAMINE CITRATE) KIT [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=978a9d27-6d41-42cb-a193-11314923d2ac"
+      },
+      {
+        "spl_id": "b3812d27-40af-40d7-864a-dfa4ae34cb9e",
+        "title": "EXCEDRIN PM TRIPLE ACTION CAPLETS (ACETAMINOPHEN, ASPIRIN (NSAID) AND DIPHENHYDRAMINE CITRATE) TABLET, COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3812d27-40af-40d7-864a-dfa4ae34cb9e"
+      }
+    ]
+  },
+  "1593771": {
+    "rxcui": "1593771",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1593771&pagesize=100",
+    "spls": []
+  },
+  "1600991": {
+    "rxcui": "1600991",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1600991&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9f919a48-ffd8-49fa-b6fd-ec71cc12e64b",
+        "title": "ASPI-COR (ASPIRIN) TABLET, DELAYED RELEASE [L.N.K. INTERNATIONAL, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f919a48-ffd8-49fa-b6fd-ec71cc12e64b"
+      }
+    ]
+  },
+  "1601386": {
+    "rxcui": "1601386",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1601386&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e0e6412f-50b4-4fd4-9364-62818d121a07",
+        "title": "IBRANCE (PALBOCICLIB) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0e6412f-50b4-4fd4-9364-62818d121a07"
+      }
+    ]
+  },
+  "1601390": {
+    "rxcui": "1601390",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1601390&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e0e6412f-50b4-4fd4-9364-62818d121a07",
+        "title": "IBRANCE (PALBOCICLIB) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0e6412f-50b4-4fd4-9364-62818d121a07"
+      }
+    ]
+  },
+  "1601394": {
+    "rxcui": "1601394",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1601394&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e0e6412f-50b4-4fd4-9364-62818d121a07",
+        "title": "IBRANCE (PALBOCICLIB) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0e6412f-50b4-4fd4-9364-62818d121a07"
+      }
+    ]
+  },
+  "1602570": {
+    "rxcui": "1602570",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1602570&pagesize=100",
+    "spls": []
+  },
+  "1606866": {
+    "rxcui": "1606866",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1606866&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+        "title": "KALYDECO (IVACAFTOR) TABLET, FILM COATED KALYDECO (IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25"
+      }
+    ]
+  },
+  "1606870": {
+    "rxcui": "1606870",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1606870&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+        "title": "KALYDECO (IVACAFTOR) TABLET, FILM COATED KALYDECO (IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25"
+      }
+    ]
+  },
+  "1648584": {
+    "rxcui": "1648584",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1648584&pagesize=100",
+    "spls": []
+  },
+  "1649961": {
+    "rxcui": "1649961",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1649961&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9324e2eb-26fd-4f14-9f10-e5aa467306f4",
+        "title": "PROAIR RESPICLICK (ALBUTEROL SULFATE) POWDER, METERED [TEVA RESPIRATORY, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4"
+      },
+      {
+        "spl_id": "28e6becd-a65a-4245-b282-5766127567a2",
+        "title": "PROAIR RESPICLICK (ALBUTEROL SULFATE) POWDER, METERED [RPK PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28e6becd-a65a-4245-b282-5766127567a2"
+      }
+    ]
+  },
+  "1655934": {
+    "rxcui": "1655934",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1655934&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3fc1c40e-cfac-47a1-9e1a-61ead3570600",
+        "title": "ORKAMBI (LUMACAFTOR AND IVACAFTOR) TABLET, FILM COATED ORKAMBI (LUMACAFTOR AND IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fc1c40e-cfac-47a1-9e1a-61ead3570600"
+      }
+    ]
+  },
+  "1665362": {
+    "rxcui": "1665362",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1665362&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4c2a1403-3862-1efd-0a91-444989222b37",
+        "title": "DURLAZA (ACETYLSALICYLIC ACID) CAPSULE, EXTENDED RELEASE [NEW HAVEN PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c2a1403-3862-1efd-0a91-444989222b37"
+      }
+    ]
+  },
+  "1670344": {
+    "rxcui": "1670344",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1670344&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9062c258-4c3e-412d-a31f-1e748a67513f",
+        "title": "DYE FREE WAL FEX CHILDRENS ALLERGY (FEXOFENADINE HCL) SUSPENSION [WALGREENS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9062c258-4c3e-412d-a31f-1e748a67513f"
+      }
+    ]
+  },
+  "1721583": {
+    "rxcui": "1721583",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1721583&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5e81b4a7-b971-45e1-9c31-29cea8c87ce7",
+        "title": "TAGRISSO (OSIMERTINIB) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e81b4a7-b971-45e1-9c31-29cea8c87ce7"
+      }
+    ]
+  },
+  "1731352": {
+    "rxcui": "1731352",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1731352&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "38eff751-96c5-c48a-e063-6294a90a0e48",
+        "title": "DESFERAL (DEFEROXAMINE MESYLATE) INJECTION, POWDER, FOR SOLUTION [MITEM PHARMA]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38eff751-96c5-c48a-e063-6294a90a0e48"
+      },
+      {
+        "spl_id": "a7174843-5965-49fc-b842-f7eff7b48bbc",
+        "title": "DESFERAL (DEFEROXAMINE MESYLATE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7174843-5965-49fc-b842-f7eff7b48bbc"
+      }
+    ]
+  },
+  "1721571": {
+    "rxcui": "1721571",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1721571&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5e81b4a7-b971-45e1-9c31-29cea8c87ce7",
+        "title": "TAGRISSO (OSIMERTINIB) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e81b4a7-b971-45e1-9c31-29cea8c87ce7"
+      }
+    ]
+  },
+  "1738139": {
+    "rxcui": "1738139",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1738139&pagesize=100",
+    "spls": []
+  },
+  "1810304": {
+    "rxcui": "1810304",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1810304&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0718f0f3-77f2-45d7-be12-1ed718c8b806",
+        "title": "LOMAIRA (PHENTERMINE HYDROCHLORIDE) TABLET [CALVIN SCOTT & CO., INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0718f0f3-77f2-45d7-be12-1ed718c8b806"
+      },
+      {
+        "spl_id": "cde9fb09-e5af-434d-8874-e4f9f974d893",
+        "title": "LOMAIRA (PHENTERMINE HYDROCHLORIDE) TABLET [KVK-TECH, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cde9fb09-e5af-434d-8874-e4f9f974d893"
+      }
+    ]
+  },
+  "1811916": {
+    "rxcui": "1811916",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1811916&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "bce0eb08-7eac-4437-ba88-fafac350a8f6",
+        "title": "YOSPRALA (ASPIRIN AND OMEPRAZOLE) TABLET, FILM COATED [PHARMACEUTIKA LTD]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bce0eb08-7eac-4437-ba88-fafac350a8f6"
+      },
+      {
+        "spl_id": "73f74f6d-e624-4551-8924-1c747ffb2140",
+        "title": "YOSPRALA (ASPIRIN AND OMEPRAZOLE) TABLET, FILM COATED [ARALEZ PHARMACEUTICALS US INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73f74f6d-e624-4551-8924-1c747ffb2140"
+      }
+    ]
+  },
+  "1811918": {
+    "rxcui": "1811918",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1811918&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "bce0eb08-7eac-4437-ba88-fafac350a8f6",
+        "title": "YOSPRALA (ASPIRIN AND OMEPRAZOLE) TABLET, FILM COATED [PHARMACEUTIKA LTD]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bce0eb08-7eac-4437-ba88-fafac350a8f6"
+      },
+      {
+        "spl_id": "73f74f6d-e624-4551-8924-1c747ffb2140",
+        "title": "YOSPRALA (ASPIRIN AND OMEPRAZOLE) TABLET, FILM COATED [ARALEZ PHARMACEUTICALS US INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73f74f6d-e624-4551-8924-1c747ffb2140"
+      }
+    ]
+  },
+  "1812470": {
+    "rxcui": "1812470",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1812470&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3fc1c40e-cfac-47a1-9e1a-61ead3570600",
+        "title": "ORKAMBI (LUMACAFTOR AND IVACAFTOR) TABLET, FILM COATED ORKAMBI (LUMACAFTOR AND IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fc1c40e-cfac-47a1-9e1a-61ead3570600"
+      }
+    ]
+  },
+  "1866143": {
+    "rxcui": "1866143",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1866143&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "4920a0e9-6f88-4df0-8657-77c95a3b9617",
+        "title": "SED-MAX (ACETAMINOPHEN 500 MG WITH CAFFEINE 65MG) TABLET, COATED [COMMAND BRANDS, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4920a0e9-6f88-4df0-8657-77c95a3b9617"
+      }
+    ]
+  },
+  "1872075": {
+    "rxcui": "1872075",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1872075&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e5c2d88a-d903-4ca0-b895-f27e791dfc4e",
+        "title": "PANADOL EXTRA (ACETAMINOPHEN AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5c2d88a-d903-4ca0-b895-f27e791dfc4e"
+      }
+    ]
+  },
+  "1872088": {
+    "rxcui": "1872088",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1872088&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "49b73bd5-6465-05eb-e054-00144ff88e88",
+        "title": "ALKA-SELTZER EXTRA STRENGTH (ANHYDROUS CITRIC ACID, SODIUM BICARBONATE, AND ASPIRIN) GRANULE, EFFERVESCENT [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49b73bd5-6465-05eb-e054-00144ff88e88"
+      }
+    ]
+  },
+  "1925790": {
+    "rxcui": "1925790",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1925790&pagesize=100",
+    "spls": []
+  },
+  "1940372": {
+    "rxcui": "1940372",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1940372&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "a5b4cdf0-3fa8-4c6c-80f6-8d8a00e3a5b6",
+        "title": "IDHIFA (ENASIDENIB MESYLATE) TABLET, FILM COATED [CELGENE CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5b4cdf0-3fa8-4c6c-80f6-8d8a00e3a5b6"
+      }
+    ]
+  },
+  "1940376": {
+    "rxcui": "1940376",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=1940376&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "a5b4cdf0-3fa8-4c6c-80f6-8d8a00e3a5b6",
+        "title": "IDHIFA (ENASIDENIB MESYLATE) TABLET, FILM COATED [CELGENE CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5b4cdf0-3fa8-4c6c-80f6-8d8a00e3a5b6"
+      }
+    ]
+  },
+  "2001364": {
+    "rxcui": "2001364",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2001364&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0590d4e5-7107-4015-a6a8-deac14265aa2",
+        "title": "APADAZ (BENZHYDROCODONE AND ACETAMINOPHEN) TABLET [ZEVRA THERAPEUTICS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0590d4e5-7107-4015-a6a8-deac14265aa2"
+      }
+    ]
+  },
+  "200977": {
+    "rxcui": "200977",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=200977&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9d384e88-5c11-4600-ac6c-a38371570138",
+        "title": "PANADOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d384e88-5c11-4600-ac6c-a38371570138"
+      },
+      {
+        "spl_id": "b2fe7f47-1a2e-40ee-8f8f-38f2028dce1b",
+        "title": "PANADOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2fe7f47-1a2e-40ee-8f8f-38f2028dce1b"
+      }
+    ]
+  },
+  "2045500": {
+    "rxcui": "2045500",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2045500&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "f5f7dfca-a5c7-4445-8a5e-9ec62f33f5be",
+        "title": "NALOCET (OXYCODONE AND ACETAMINOPHEN) TABLET [FORTE BIO-PHARMA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5f7dfca-a5c7-4445-8a5e-9ec62f33f5be"
+      }
+    ]
+  },
+  "2047868": {
+    "rxcui": "2047868",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2047868&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5e5e7554-d0f4-47f7-a434-cc5ca5a9826f",
+        "title": "VIGADRONE (VIGABATRIN) POWDER, FOR SOLUTION [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e5e7554-d0f4-47f7-a434-cc5ca5a9826f"
+      }
+    ]
+  },
+  "2053512": {
+    "rxcui": "2053512",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2053512&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3fc1c40e-cfac-47a1-9e1a-61ead3570600",
+        "title": "ORKAMBI (LUMACAFTOR AND IVACAFTOR) TABLET, FILM COATED ORKAMBI (LUMACAFTOR AND IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fc1c40e-cfac-47a1-9e1a-61ead3570600"
+      }
+    ]
+  },
+  "2053519": {
+    "rxcui": "2053519",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2053519&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3fc1c40e-cfac-47a1-9e1a-61ead3570600",
+        "title": "ORKAMBI (LUMACAFTOR AND IVACAFTOR) TABLET, FILM COATED ORKAMBI (LUMACAFTOR AND IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fc1c40e-cfac-47a1-9e1a-61ead3570600"
+      }
+    ]
+  },
+  "205626": {
+    "rxcui": "205626",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=205626&pagesize=100",
+    "spls": []
+  },
+  "206992": {
+    "rxcui": "206992",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=206992&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "47d0b808-7142-c7a9-e063-6394a90a6e0d",
+        "title": "ORUDIS (KETOPROFEN) CAPSULE [ALLEGIS PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d"
+      }
+    ]
+  },
+  "207476": {
+    "rxcui": "207476",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=207476&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "b0d1d50f-9023-4e2f-889f-a5febba70fa5",
+        "title": "TRENTAL (PENTOXIFYLLINE) TABLET, EXTENDED RELEASE [VALIDUS PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0d1d50f-9023-4e2f-889f-a5febba70fa5"
+      }
+    ]
+  },
+  "209010": {
+    "rxcui": "209010",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209010&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "86f2e3d2-dbe3-400b-91cf-a4bf41db1342",
+        "title": "CALPHRON (MINERAL SUPPLEMENT CONTAINING CALCIUM ACETATE) TABLET [NEPHRO-TECH, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86f2e3d2-dbe3-400b-91cf-a4bf41db1342"
+      }
+    ]
+  },
+  "209352": {
+    "rxcui": "209352",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209352&pagesize=100",
+    "spls": []
+  },
+  "209353": {
+    "rxcui": "209353",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209353&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "861e2987-5473-45b0-b2a6-f980a9b0e809",
+        "title": "FEVERALL CHILDRENS (ACETAMINOPHEN) SUPPOSITORY [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861e2987-5473-45b0-b2a6-f980a9b0e809"
+      }
+    ]
+  },
+  "209360": {
+    "rxcui": "209360",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209360&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "aa6314c7-e816-4bb5-811c-5975fce1f743",
+        "title": "ACEPHEN (ACETAMINOPHEN) SUPPOSITORY [CENTRAL TEXAS COMMUNITY HEALTH CENTERS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa6314c7-e816-4bb5-811c-5975fce1f743"
+      }
+    ]
+  },
+  "209361": {
+    "rxcui": "209361",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209361&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3561bbc3-53b0-4857-8b71-39e165ed95ce",
+        "title": "FEVERALL JR. STRENGTH (ACETAMINOPHEN) SUPPOSITORY [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3561bbc3-53b0-4857-8b71-39e165ed95ce"
+      }
+    ]
+  },
+  "209363": {
+    "rxcui": "209363",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209363&pagesize=100",
+    "spls": []
+  },
+  "209364": {
+    "rxcui": "209364",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209364&pagesize=100",
+    "spls": []
+  },
+  "209375": {
+    "rxcui": "209375",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209375&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5a7fe4a5-e1cd-49a9-9b91-6ff009e1dd26",
+        "title": "MAPAP (ACETAMINOPHEN) TABLET [UNIT DOSE SERVICES]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a7fe4a5-e1cd-49a9-9b91-6ff009e1dd26"
+      },
+      {
+        "spl_id": "90284489-a5ee-43eb-882e-a42f5f885401",
+        "title": "MAPAP (ACETAMINOPHEN) TABLET [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90284489-a5ee-43eb-882e-a42f5f885401"
+      },
+      {
+        "spl_id": "36d77c8e-a575-4cb3-9eb1-57c2ac384a5c",
+        "title": "MAPAP (ACETAMINOPHEN) TABLET [AIDAREX PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36d77c8e-a575-4cb3-9eb1-57c2ac384a5c"
+      }
+    ]
+  },
+  "209384": {
+    "rxcui": "209384",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209384&pagesize=100",
+    "spls": []
+  },
+  "209387": {
+    "rxcui": "209387",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209387&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "1622f694-4d63-4c56-8737-fae31f0ecfb7",
+        "title": "TYLENOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1622f694-4d63-4c56-8737-fae31f0ecfb7"
+      },
+      {
+        "spl_id": "01f41fae-4abb-4b96-ab09-a7d3dfc286cd",
+        "title": "TYLENOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01f41fae-4abb-4b96-ab09-a7d3dfc286cd"
+      },
+      {
+        "spl_id": "398d8996-b522-a3cd-e063-6394a90ac2c8",
+        "title": "TYLENOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=398d8996-b522-a3cd-e063-6394a90ac2c8"
+      },
+      {
+        "spl_id": "de5c6654-56c5-40d3-a286-f04ed47ac7c8",
+        "title": "TYLENOL REGULAR STRENGTH (ACETAMINOPHEN) TABLET [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de5c6654-56c5-40d3-a286-f04ed47ac7c8"
+      }
+    ]
+  },
+  "209397": {
+    "rxcui": "209397",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209397&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c8a22286-6ace-4c51-873a-4867d3934fd4",
+        "title": "CHILDRENS MAPAP ACETAMINOPHEN (ACETAMINOPHEN) LIQUID [ATLANTIC BIOLOGICALS CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8a22286-6ace-4c51-873a-4867d3934fd4"
+      },
+      {
+        "spl_id": "74731cb3-91c4-4c5b-b4fe-de5336b64730",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) LIQUID [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74731cb3-91c4-4c5b-b4fe-de5336b64730"
+      },
+      {
+        "spl_id": "5fb6ac05-fd0f-400f-9563-e0273c6b7ce5",
+        "title": "CHILDRENS MAPAP ACETAMINOPHEN (ACETAMINOPHEN) LIQUID [ATLANTIC BIOLOGICALS CORPS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fb6ac05-fd0f-400f-9563-e0273c6b7ce5"
+      },
+      {
+        "spl_id": "74991ef0-382e-4c65-b776-5c32fec92d78",
+        "title": "CHILDRENS MAPAP ACETAMINOPHEN (ACETAMINOPHEN) LIQUID [ATLANTIC BIOLOGICALS CORPS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74991ef0-382e-4c65-b776-5c32fec92d78"
+      },
+      {
+        "spl_id": "8259aefb-88bf-4adb-8ada-8a33e1ffa26d",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) LIQUID [CENTRAL TEXAS COMMUNITY HEALTH CENTERS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8259aefb-88bf-4adb-8ada-8a33e1ffa26d"
+      },
+      {
+        "spl_id": "324b938d-fa4f-446f-82ea-a2d358f53815",
+        "title": "CHILDRENS MAPAP ACETAMINOPHEN (ACETAMINOPHEN) LIQUID [ATLANTIC BIOLOGICALS CORPS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=324b938d-fa4f-446f-82ea-a2d358f53815"
+      }
+    ]
+  },
+  "209417": {
+    "rxcui": "209417",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209417&pagesize=100",
+    "spls": []
+  },
+  "209425": {
+    "rxcui": "209425",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209425&pagesize=100",
+    "spls": []
+  },
+  "209433": {
+    "rxcui": "209433",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209433&pagesize=100",
+    "spls": []
+  },
+  "209443": {
+    "rxcui": "209443",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209443&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "72053f9e-cca7-7e8a-e053-2995a90a99f0",
+        "title": "EXTRA STRENGTH MAPAP (ACETAMINOPHEN) TABLET [MEDSOURCE PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72053f9e-cca7-7e8a-e053-2995a90a99f0"
+      },
+      {
+        "spl_id": "c952efb5-2bac-4304-a422-a60c36bba496",
+        "title": "EXTRA STRENGTH MAPAP (ACETAMINOPHEN) TABLET [AIDAREX PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c952efb5-2bac-4304-a422-a60c36bba496"
+      },
+      {
+        "spl_id": "0eb4c569-08bd-4a37-a0bb-0aadb7294192",
+        "title": "EXTRA STRENGTH MAPAP (ACETAMINOPHEN) TABLET, FILM COATED [H.J. HARKINS COMPANY, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0eb4c569-08bd-4a37-a0bb-0aadb7294192"
+      }
+    ]
+  },
+  "209459": {
+    "rxcui": "209459",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209459&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "103d109d-f520-409c-8da2-eb6b0fbec891",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891"
+      },
+      {
+        "spl_id": "59773893-09a8-47a2-943a-e9ea9da4458a",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59773893-09a8-47a2-943a-e9ea9da4458a"
+      },
+      {
+        "spl_id": "529d3a51-a248-7c02-e063-6294a90a10ae",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [SELECT CONSUMER GROUP LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=529d3a51-a248-7c02-e063-6294a90a10ae"
+      },
+      {
+        "spl_id": "3f653262-b931-7d42-e063-6394a90adddd",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f653262-b931-7d42-e063-6394a90adddd"
+      },
+      {
+        "spl_id": "8ed90757-833e-f4d9-e053-2995a90a29db",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [SAVINGS DISTRIBUTORS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ed90757-833e-f4d9-e053-2995a90a29db"
+      },
+      {
+        "spl_id": "1b164780-ec84-4187-8afa-6f8a0da550fc",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b164780-ec84-4187-8afa-6f8a0da550fc"
+      },
+      {
+        "spl_id": "201b860d-dc3c-4380-affa-e757bf2103cf",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=201b860d-dc3c-4380-affa-e757bf2103cf"
+      },
+      {
+        "spl_id": "17cfa99d-abb2-4d77-9e0e-e77109fbb61a",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17cfa99d-abb2-4d77-9e0e-e77109fbb61a"
+      },
+      {
+        "spl_id": "4961695d-72f3-533a-e063-6294a90a5a29",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4961695d-72f3-533a-e063-6294a90a5a29"
+      },
+      {
+        "spl_id": "fa951d50-b79c-4161-8c81-fcf386b0964e",
+        "title": "TYLENOL EXTRA STRENGTH, TRAVEL BASIX (ACETAMINOPHEN) TABLET, COATED TYLENOL EXTRA STRENGTH, CVP HEALTH (ACETAMINOPHEN) TABLET, COATED TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, COATED [LIL' DRUG STORE PRODUCTS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa951d50-b79c-4161-8c81-fcf386b0964e"
+      },
+      {
+        "spl_id": "99e45e83-37a3-44df-9a2a-98ba7457a5bb",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET [R J GENERAL CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99e45e83-37a3-44df-9a2a-98ba7457a5bb"
+      },
+      {
+        "spl_id": "5cdb47c5-7951-4279-8a05-0a3199d3dd45",
+        "title": "JOHNSON AND JOHNSON ALL PURPOSE FIRST AID KIT (ACETAMINOPHEN, DIPHENHYDRAMINE HYDROCHLORIDE, ZINC ACETATE, NEOMYCIN SULFATE, POLYMYXIN B SULFATE, AND PRAMOXINE HYDROCHLORIDE) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cdb47c5-7951-4279-8a05-0a3199d3dd45"
+      },
+      {
+        "spl_id": "f388f105-48ba-4616-e053-2a95a90a0049",
+        "title": "JOHNSON AND JOHNSON FIRST AID TRAVEL READY 80 CT (ACETAMINOPHEN, NEOMYCIN SULFATE, POLYMYXIN B SULFATE, PRAMOXINE HYDROCHLORIDE) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f388f105-48ba-4616-e053-2a95a90a0049"
+      },
+      {
+        "spl_id": "f3933330-2550-4a88-e053-2a95a90a3997",
+        "title": "JOHNSON AND JOHNSON FIRST AID ALL PURPOSE 160 CT (ACETAMINOPHEN, DIPHENHYDRAMINE HYDROCHLORIDE, ZINC ACETATE, NEOMYCIN SULFATE, POLYMYXIN B SULFATE, AND PRAMOXINE HYDROCHLORIDE) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3933330-2550-4a88-e053-2a95a90a3997"
+      },
+      {
+        "spl_id": "fba711c1-4e69-49b0-8994-97c455aebcb2",
+        "title": "TYLENOL EXTRA STRENGTH CAPLET (ACETAMINOPHEN) TABLET [JONES HEALTHCARE GROUP - PACKAGING SERVICES, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fba711c1-4e69-49b0-8994-97c455aebcb2"
+      },
+      {
+        "spl_id": "8502ea21-937d-4b33-a3e0-ffab5dc38cd8",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [MORNING STAR OTC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8502ea21-937d-4b33-a3e0-ffab5dc38cd8"
+      },
+      {
+        "spl_id": "bb6533e5-e6a9-488c-b8ab-a6a06e87ede9",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6533e5-e6a9-488c-b8ab-a6a06e87ede9"
+      },
+      {
+        "spl_id": "c830320e-72ba-48ff-a4cd-250ac5650bf0",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c830320e-72ba-48ff-a4cd-250ac5650bf0"
+      },
+      {
+        "spl_id": "2611e984-0dd5-bda1-e063-6394a90a559a",
+        "title": "TYLENOL EXTRA STRENGTH / TYLENOL PRECISE COOLING PAIN RELIEF (ACETAMINOPHEN, LIDOCAINE, MENTHOL) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2611e984-0dd5-bda1-e063-6394a90a559a"
+      },
+      {
+        "spl_id": "015a6179-bacb-452d-b594-4de628ddc11d",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015a6179-bacb-452d-b594-4de628ddc11d"
+      },
+      {
+        "spl_id": "0c5fdda8-5049-46de-e063-6294a90a592b",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c5fdda8-5049-46de-e063-6294a90a592b"
+      },
+      {
+        "spl_id": "dd87e342-b0cb-4111-9f15-415dbcda4b77",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd87e342-b0cb-4111-9f15-415dbcda4b77"
+      },
+      {
+        "spl_id": "86b6ac01-3866-4cd8-a1be-9babb6ff311b",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86b6ac01-3866-4cd8-a1be-9babb6ff311b"
+      },
+      {
+        "spl_id": "85294a70-3233-4ba5-bc36-ee3f2964aebf",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=85294a70-3233-4ba5-bc36-ee3f2964aebf"
+      },
+      {
+        "spl_id": "bcb7eb24-16cb-439e-879f-48d2f5e8ba83",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcb7eb24-16cb-439e-879f-48d2f5e8ba83"
+      },
+      {
+        "spl_id": "1b4db77f-b254-4db5-8e98-d46850140a9b",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b4db77f-b254-4db5-8e98-d46850140a9b"
+      },
+      {
+        "spl_id": "65bf1556-f25a-9439-e053-2a91aa0a3194",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65bf1556-f25a-9439-e053-2a91aa0a3194"
+      },
+      {
+        "spl_id": "09bb638d-5d92-4bfe-9ec9-0916f3f1d2c3",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) TABLET, FILM COATED [SELECT CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09bb638d-5d92-4bfe-9ec9-0916f3f1d2c3"
+      }
+    ]
+  },
+  "209495": {
+    "rxcui": "209495",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209495&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "69c90cc8-846a-42cf-933a-108671689e8f",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) TABLET, CHEWABLE [BRYANT RANCH PREPACK]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69c90cc8-846a-42cf-933a-108671689e8f"
+      },
+      {
+        "spl_id": "efec6af2-8b26-47f6-88c8-b0a6d69a2d7d",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) TABLET, CHEWABLE [MAJOR PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efec6af2-8b26-47f6-88c8-b0a6d69a2d7d"
+      },
+      {
+        "spl_id": "e76451c0-79e4-4bf6-8bbd-8f55223f934e",
+        "title": "CHILDRENS CHEWABLE MAPAP (ACETAMINOPHEN) TABLET, CHEWABLE [CARILION MATERIALS MANAGEMENT]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e76451c0-79e4-4bf6-8bbd-8f55223f934e"
+      }
+    ]
+  },
+  "209501": {
+    "rxcui": "209501",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209501&pagesize=100",
+    "spls": []
+  },
+  "209468": {
+    "rxcui": "209468",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209468&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3caa0a47-de83-90d2-e063-6394a90a3436",
+        "title": "EXCEDRIN EXTRA STRENGTH HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE) TABLET, FILM COATED [SELECT CONSUMER GROUP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3caa0a47-de83-90d2-e063-6394a90a3436"
+      },
+      {
+        "spl_id": "3caa4adf-abe3-67c3-e063-6294a90a87a4",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [SELECT CONSUMER GROUP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3caa4adf-abe3-67c3-e063-6294a90a87a4"
+      },
+      {
+        "spl_id": "4efbd21b-92fe-96a7-e063-6294a90ac4ad",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4efbd21b-92fe-96a7-e063-6294a90ac4ad"
+      },
+      {
+        "spl_id": "f7e572e9-82a7-2127-e053-6394a90ab01a",
+        "title": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7e572e9-82a7-2127-e053-6394a90ab01a"
+      },
+      {
+        "spl_id": "2c8df1c7-7864-48df-939c-d9ae22e0f52c",
+        "title": "EXCEDRIN EXTRA STRENGTH AND EXCEDRIN TENSION HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) KIT [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c8df1c7-7864-48df-939c-d9ae22e0f52c"
+      },
+      {
+        "spl_id": "444fa225-c204-45d1-b3b3-aa5650ee5d07",
+        "title": "EXCEDRIN PM TRIPLE ACTION CAPLETS AND EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE, AND DIPHENHYDRAMINE CITRATE) KIT [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=444fa225-c204-45d1-b3b3-aa5650ee5d07"
+      },
+      {
+        "spl_id": "7f0f8b3c-c226-4a3a-af46-a708f345e4f5",
+        "title": "EXCEDRIN EXTRA STRENGTH (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED EXCEDRIN EXTRA STRENGTH, TRAVEL BASIX (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED EXCEDRIN EXTRA STRENGTH, CVP HEALTH (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [LIL DRUG STORE PRODUCTS, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f0f8b3c-c226-4a3a-af46-a708f345e4f5"
+      },
+      {
+        "spl_id": "907c89e7-2482-465f-9f85-2381ecab1b86",
+        "title": "EXCEDRIN EXTRA STRENGTH HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE) TABLET, FILM COATED [R J GENERAL CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=907c89e7-2482-465f-9f85-2381ecab1b86"
+      },
+      {
+        "spl_id": "7ed841fb-a61c-4868-b4e5-4f2311a5e79c",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN (NSAID) AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ed841fb-a61c-4868-b4e5-4f2311a5e79c"
+      },
+      {
+        "spl_id": "dd85f3a7-f4d2-4ea0-a7b6-18ebc0e993d8",
+        "title": "EXCEDRIN MIGRAINE RELIEF (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd85f3a7-f4d2-4ea0-a7b6-18ebc0e993d8"
+      },
+      {
+        "spl_id": "910d7254-d0f4-4c5c-a26e-7f8acecbe02d",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=910d7254-d0f4-4c5c-a26e-7f8acecbe02d"
+      },
+      {
+        "spl_id": "40aeb2c5-a37b-446d-9918-8378a75ff327",
+        "title": "EXCEDRIN MIGRAINE, TRAVEL BASIX (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED EXCEDRIN MIGRAINE, CVP HEALTH (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [LIL' DRUG STORE PRODUCTS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40aeb2c5-a37b-446d-9918-8378a75ff327"
+      },
+      {
+        "spl_id": "c4168e4d-3dfc-4e51-a32e-14704cb59c66",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN (NSAID) AND CAFFEINE) TABLET, FILM COATED [JONES HEALTHCARE GROUP - PACKAGING SERVICES, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c4168e4d-3dfc-4e51-a32e-14704cb59c66"
+      },
+      {
+        "spl_id": "d012ed1d-b256-48ec-b988-f226c2c5ae9e",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d012ed1d-b256-48ec-b988-f226c2c5ae9e"
+      },
+      {
+        "spl_id": "a71074a6-cc19-4bb3-8c84-4e82a8906801",
+        "title": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a71074a6-cc19-4bb3-8c84-4e82a8906801"
+      },
+      {
+        "spl_id": "0faa3592-4d56-4645-9a0e-066e0bdfebb6",
+        "title": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0faa3592-4d56-4645-9a0e-066e0bdfebb6"
+      },
+      {
+        "spl_id": "1b5ff867-5442-4cf8-bd1e-530093cc88f8",
+        "title": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b5ff867-5442-4cf8-bd1e-530093cc88f8"
+      },
+      {
+        "spl_id": "691b754c-bafc-47e2-a322-cf56245c01f6",
+        "title": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=691b754c-bafc-47e2-a322-cf56245c01f6"
+      },
+      {
+        "spl_id": "920c8898-e222-4b91-afc5-04d25317ade7",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN (NSAID) AND CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=920c8898-e222-4b91-afc5-04d25317ade7"
+      },
+      {
+        "spl_id": "11a8439b-0159-4351-b0f5-fe7fad6a33c0",
+        "title": "EXCEDRIN EXTRA STRENGTH GELTABS (ACETAMINOPHEN, ASPRIN, CAFFEINE) TABLET, COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11a8439b-0159-4351-b0f5-fe7fad6a33c0"
+      },
+      {
+        "spl_id": "61802b27-c9ec-4386-9d44-45e8b1e558b7",
+        "title": "EXCEDRIN EXTRA STRENGTH HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61802b27-c9ec-4386-9d44-45e8b1e558b7"
+      },
+      {
+        "spl_id": "cc2f4a6f-2a27-4a60-b5ef-ae0bb0988ff8",
+        "title": "EXCEDRIN MIGRAINE GELTABS (ACETAMINOPHEN, ASPRIN, CAFFEINE) TABLET, COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc2f4a6f-2a27-4a60-b5ef-ae0bb0988ff8"
+      },
+      {
+        "spl_id": "e935ef7d-a0c8-409e-a59a-51f2b733c556",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN, AND CAFFEINE) TABLET, FILM COATED [SELECT CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e935ef7d-a0c8-409e-a59a-51f2b733c556"
+      },
+      {
+        "spl_id": "60af6b21-9dc2-461e-a9bd-28d8e75cecb5",
+        "title": "EXCEDRIN EXTRA STRENGTH (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [SELECT CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60af6b21-9dc2-461e-a9bd-28d8e75cecb5"
+      },
+      {
+        "spl_id": "081ca362-bfd1-4eeb-b2a1-b47f05ee0e2f",
+        "title": "EXCEDRIN EXTRA STRENGTH (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) TABLET, FILM COATED [STATE OF FLORIDA DOH CENTRAL PHARMACY]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=081ca362-bfd1-4eeb-b2a1-b47f05ee0e2f"
+      },
+      {
+        "spl_id": "540c34a3-a4dc-4dd7-8ef9-53092b7a86bb",
+        "title": "EXCEDRIN MIGRAINE (ACETAMINOPHEN, ASPIRIN (NSAID) AND CAFFEINE) TABLET, FILM COATED [STATE OF FLORIDA DOH CENTRAL PHARMACY]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=540c34a3-a4dc-4dd7-8ef9-53092b7a86bb"
+      }
+    ]
+  },
+  "209531": {
+    "rxcui": "209531",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209531&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3ade895b-5dca-4d81-9415-8091923162ff",
+        "title": "FEVERALL INFANTS (ACETAMINOPHEN) SUPPOSITORY [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ade895b-5dca-4d81-9415-8091923162ff"
+      }
+    ]
+  },
+  "209826": {
+    "rxcui": "209826",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209826&pagesize=100",
+    "spls": []
+  },
+  "209870": {
+    "rxcui": "209870",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209870&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "a1b0ccf0-cf24-4b34-b42a-aa1cc1e57f60",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) TABLET, CHEWABLE [MAJOR PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1b0ccf0-cf24-4b34-b42a-aa1cc1e57f60"
+      },
+      {
+        "spl_id": "88c4183a-3032-46de-bf18-f700055f617b",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) TABLET, CHEWABLE [PROFICIENT RX LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88c4183a-3032-46de-bf18-f700055f617b"
+      },
+      {
+        "spl_id": "06a20e8c-bce2-4935-8828-1436671f6fd4",
+        "title": "CHILDRENS MAPAP (ACETAMINOPHEN) TABLET, CHEWABLE [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06a20e8c-bce2-4935-8828-1436671f6fd4"
+      }
+    ]
+  },
+  "209873": {
+    "rxcui": "209873",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209873&pagesize=100",
+    "spls": []
+  },
+  "209890": {
+    "rxcui": "209890",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=209890&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "34a95450-3f04-4de4-9113-73e7bd5724a0",
+        "title": "MAPAP EXTRA STRENGTH (ACETAMINOPHEN) CAPSULE [MAJOR PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34a95450-3f04-4de4-9113-73e7bd5724a0"
+      },
+      {
+        "spl_id": "02f8cd87-ba7c-4314-9475-8a5b72c60545",
+        "title": "MAPAP EXTRA STRENGTH (ACETAMINOPHEN) CAPSULE [STATE OF FLORIDA DOH CENTRAL PHARMACY]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02f8cd87-ba7c-4314-9475-8a5b72c60545"
+      }
+    ]
+  },
+  "210864": {
+    "rxcui": "210864",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=210864&pagesize=100",
+    "spls": []
+  },
+  "211161": {
+    "rxcui": "211161",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211161&pagesize=100",
+    "spls": []
+  },
+  "211189": {
+    "rxcui": "211189",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211189&pagesize=100",
+    "spls": []
+  },
+  "211194": {
+    "rxcui": "211194",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211194&pagesize=100",
+    "spls": []
+  },
+  "211292": {
+    "rxcui": "211292",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211292&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "51ab0ee3-3c94-424d-a30a-2d6c14e3d8ff",
+        "title": "ANACIN (ASPRIN AND CAFFEINE) TABLET [INSIGHT PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51ab0ee3-3c94-424d-a30a-2d6c14e3d8ff"
+      }
+    ]
+  },
+  "211832": {
+    "rxcui": "211832",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211832&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "248cd302-e380-4837-bdae-9df620b67e8a",
+        "title": "ST. JOSEPH CHEWABLE LOW DOSE ASPIRIN (ASPIRIN) TABLET, CHEWABLE [FOUNDATION CONSUMER HEALTHCARE LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=248cd302-e380-4837-bdae-9df620b67e8a"
+      }
+    ]
+  },
+  "2118730": {
+    "rxcui": "2118730",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2118730&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0590d4e5-7107-4015-a6a8-deac14265aa2",
+        "title": "APADAZ (BENZHYDROCODONE AND ACETAMINOPHEN) TABLET [ZEVRA THERAPEUTICS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0590d4e5-7107-4015-a6a8-deac14265aa2"
+      }
+    ]
+  },
+  "2118734": {
+    "rxcui": "2118734",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2118734&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0590d4e5-7107-4015-a6a8-deac14265aa2",
+        "title": "APADAZ (BENZHYDROCODONE AND ACETAMINOPHEN) TABLET [ZEVRA THERAPEUTICS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0590d4e5-7107-4015-a6a8-deac14265aa2"
+      }
+    ]
+  },
+  "211874": {
+    "rxcui": "211874",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211874&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3ca776c2-47ed-5107-e063-6394a90ac5df",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [SELECT CONSUMER GROUP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ca776c2-47ed-5107-e063-6394a90ac5df"
+      },
+      {
+        "spl_id": "f6f2ce71-5728-aefb-e053-6394a90a20e4",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6f2ce71-5728-aefb-e053-6394a90a20e4"
+      },
+      {
+        "spl_id": "44a08904-68b9-4d06-a28d-21aae3d6140c",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a08904-68b9-4d06-a28d-21aae3d6140c"
+      },
+      {
+        "spl_id": "23daa359-d40f-4f64-81be-6d154f41df9f",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [R J GENERAL CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23daa359-d40f-4f64-81be-6d154f41df9f"
+      },
+      {
+        "spl_id": "58d78805-3e8c-4859-b2e0-e3089f925280",
+        "title": "BASIC DENTAL EMERGENCY KIT (EPINEPHRINE, ALBUTEROL SULFATE, NITROGLYCERIN, DIPHENHYDRAMINE HYDROCHLORIDE, ASPIRIN) KIT [BEST DENTAL KIT LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58d78805-3e8c-4859-b2e0-e3089f925280"
+      },
+      {
+        "spl_id": "bae7a52f-504b-416e-afdd-e6853e2d5944",
+        "title": "DELUXE DENTAL EMERGENCY KIT (EPINEPHRINE, ALBUTEROL SULFATE, NITROGLYCERIN, DIPHENHYDRAMINE HYDROCHLORIDE, ASPIRIN) KIT [BEST DENTAL KIT LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bae7a52f-504b-416e-afdd-e6853e2d5944"
+      },
+      {
+        "spl_id": "356e4ff4-a7f1-4a50-9b86-2555e232b300",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET, COATED [UNIFIRST FIRST AID CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=356e4ff4-a7f1-4a50-9b86-2555e232b300"
+      },
+      {
+        "spl_id": "7f5d9ebe-8119-49a2-9380-eca18a5e5e85",
+        "title": "BAYER (ASPIRIN) TABLET BAYER ASPIRIN ORIGINAL, CVP HEALTH (ASPIRIN) TABLET BAYER ASPIRIN ORIGINAL, TRAVEL BASIX (ASPIRIN) TABLET [LIL' DRUG STORE PRODUCTS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f5d9ebe-8119-49a2-9380-eca18a5e5e85"
+      },
+      {
+        "spl_id": "f7f9dc46-a945-7ae3-e053-6394a90a1192",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [ACME UNITED CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f9dc46-a945-7ae3-e053-6394a90a1192"
+      },
+      {
+        "spl_id": "aac55b1e-be2b-4416-ac2e-e945cd848826",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [SELECT CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aac55b1e-be2b-4416-ac2e-e945cd848826"
+      },
+      {
+        "spl_id": "8d59713e-78ea-1d00-e053-2995a90a4d67",
+        "title": "BAYER ASPIRIN (ASPIRIN) TABLET [SAVINGS DISTRIBUTORS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d59713e-78ea-1d00-e053-2995a90a4d67"
+      },
+      {
+        "spl_id": "d8477528-4958-47c9-b59a-996ca08746c5",
+        "title": "BAYER GENUINE ASPIRIN (ASPIRIN) TABLET [YOUR SAFETY COMPANY]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8477528-4958-47c9-b59a-996ca08746c5"
+      }
+    ]
+  },
+  "211881": {
+    "rxcui": "211881",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211881&pagesize=100",
+    "spls": []
+  },
+  "211887": {
+    "rxcui": "211887",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211887&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ae64cdb-4ea0-23af-e054-00144ff88e88",
+        "title": "BAYER ASPIRIN EXTRA STRENGTH CAPLETS (BAYER ASPIRIN EXTRA STRENGTH) TABLET [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ae64cdb-4ea0-23af-e054-00144ff88e88"
+      }
+    ]
+  },
+  "211891": {
+    "rxcui": "211891",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=211891&pagesize=100",
+    "spls": []
+  },
+  "212086": {
+    "rxcui": "212086",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=212086&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "36cb530b-25b2-4f62-a25d-aa04360815a8",
+        "title": "ECOTRIN REGULAR STRENGTH (ASPIRIN) TABLET, COATED [MEDTECH PRODUCTS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36cb530b-25b2-4f62-a25d-aa04360815a8"
+      }
+    ]
+  },
+  "2166401": {
+    "rxcui": "2166401",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2166401&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+        "title": "KALYDECO (IVACAFTOR) TABLET, FILM COATED KALYDECO (IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25"
+      }
+    ]
+  },
+  "2166797": {
+    "rxcui": "2166797",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2166797&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "667ce3ec-5217-4b10-b712-f3e54fbbf087",
+        "title": "PROAIR DIGIHALER (ALBUTEROL SULFATE) POWDER, METERED PROAIR DIGIHALER (ALBUTEROL SULFATE) INHALANT [TEVA RESPIRATORY, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=667ce3ec-5217-4b10-b712-f3e54fbbf087"
+      }
+    ]
+  },
+  "2178758": {
+    "rxcui": "2178758",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2178758&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "79669930-f744-4bb1-8325-b75951489b64",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) POWDER [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79669930-f744-4bb1-8325-b75951489b64"
+      }
+    ]
+  },
+  "2261403": {
+    "rxcui": "2261403",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2261403&pagesize=100",
+    "spls": []
+  },
+  "2279007": {
+    "rxcui": "2279007",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2279007&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "326c83fc-afed-45ad-9c87-f47968fa1d2a",
+        "title": "BUTALBITAL AND ACETAMINOPHEN TABLET BUTALBITAL AND ACETAMINOPHEN TABLET ALLZITAL (BUTALBITAL AND ACETAMINOPHEN) TABLET [LARKEN LABORATORIES, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=326c83fc-afed-45ad-9c87-f47968fa1d2a"
+      }
+    ]
+  },
+  "2279510": {
+    "rxcui": "2279510",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2279510&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9cbbfa94-37b9-9652-e053-2995a90a736b",
+        "title": "PROLATE (OXYCODONE AND ACETAMINOPHEN) TABLET [FORTE BIO-PHARMA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cbbfa94-37b9-9652-e053-2995a90a736b"
+      }
+    ]
+  },
+  "2279512": {
+    "rxcui": "2279512",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2279512&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9cbbfa94-37b9-9652-e053-2995a90a736b",
+        "title": "PROLATE (OXYCODONE AND ACETAMINOPHEN) TABLET [FORTE BIO-PHARMA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cbbfa94-37b9-9652-e053-2995a90a736b"
+      }
+    ]
+  },
+  "2279514": {
+    "rxcui": "2279514",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2279514&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9cbbfa94-37b9-9652-e053-2995a90a736b",
+        "title": "PROLATE (OXYCODONE AND ACETAMINOPHEN) TABLET [FORTE BIO-PHARMA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cbbfa94-37b9-9652-e053-2995a90a736b"
+      }
+    ]
+  },
+  "2281851": {
+    "rxcui": "2281851",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2281851&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9d75ad3b-bc9b-0c22-e053-2a95a90ac71e",
+        "title": "PROLATE (OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN) SOLUTION [FORTE BIO-PHARMA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d75ad3b-bc9b-0c22-e053-2a95a90ac71e"
+      }
+    ]
+  },
+  "2284104": {
+    "rxcui": "2284104",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2284104&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "89a142d5-7e61-48bf-9e77-e2cd124c4792",
+        "title": "IBRANCE (PALBOCICLIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792"
+      },
+      {
+        "spl_id": "fecbdd7d-b729-41b5-9872-231b8fe104ce",
+        "title": "IBRANCE (PALBOCICLIB) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fecbdd7d-b729-41b5-9872-231b8fe104ce"
+      }
+    ]
+  },
+  "2284106": {
+    "rxcui": "2284106",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2284106&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "89a142d5-7e61-48bf-9e77-e2cd124c4792",
+        "title": "IBRANCE (PALBOCICLIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792"
+      },
+      {
+        "spl_id": "fecbdd7d-b729-41b5-9872-231b8fe104ce",
+        "title": "IBRANCE (PALBOCICLIB) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fecbdd7d-b729-41b5-9872-231b8fe104ce"
+      }
+    ]
+  },
+  "2284108": {
+    "rxcui": "2284108",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2284108&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "89a142d5-7e61-48bf-9e77-e2cd124c4792",
+        "title": "IBRANCE (PALBOCICLIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792"
+      },
+      {
+        "spl_id": "fecbdd7d-b729-41b5-9872-231b8fe104ce",
+        "title": "IBRANCE (PALBOCICLIB) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fecbdd7d-b729-41b5-9872-231b8fe104ce"
+      }
+    ]
+  },
+  "2374361": {
+    "rxcui": "2374361",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2374361&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "ab02080a-c903-4e4a-a9f3-2b8197ed2f2b",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) POWDER [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab02080a-c903-4e4a-a9f3-2b8197ed2f2b"
+      }
+    ]
+  },
+  "2391568": {
+    "rxcui": "2391568",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2391568&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "acc13bbf-7d3b-4e70-a342-757130137852",
+        "title": "DOLOGESIC DF (ACETAMINOPHEN, PHENYLTOLOXAMINE CITRATE) TABLET [LLORENS PHARMACEUTICALS INTERNATIONAL DIVISION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acc13bbf-7d3b-4e70-a342-757130137852"
+      }
+    ]
+  },
+  "2391610": {
+    "rxcui": "2391610",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2391610&pagesize=100",
+    "spls": []
+  },
+  "2563428": {
+    "rxcui": "2563428",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2563428&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c623d479-f7c9-da5d-e053-2a95a90a898a",
+        "title": "VAZALORE (ASPIRIN) CAPSULE [PLX PHARMA INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c623d479-f7c9-da5d-e053-2a95a90a898a"
+      }
+    ]
+  },
+  "2563431": {
+    "rxcui": "2563431",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2563431&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c6d08008-2ac1-ab6e-e053-2a95a90a8aa2",
+        "title": "VAZALORE (ASPIRIN) CAPSULE [PLX PHARMA INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6d08008-2ac1-ab6e-e053-2a95a90a8aa2"
+      }
+    ]
+  },
+  "2566878": {
+    "rxcui": "2566878",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2566878&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "044385d5-c9eb-4a44-9ffd-2b68092262fe",
+        "title": "DRAXXIN KP (TULATHROMYCIN AND KETOPROFEN INJECTION) INJECTION, SOLUTION [ZOETIS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=044385d5-c9eb-4a44-9ffd-2b68092262fe"
+      }
+    ]
+  },
+  "2588954": {
+    "rxcui": "2588954",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2588954&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "c1b363d1-1926-4356-8e03-7ec2cb967e5b",
+        "title": "KETOMED (KETOPROFEN) INJECTION, SOLUTION [BIMEDA, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1b363d1-1926-4356-8e03-7ec2cb967e5b"
+      }
+    ]
+  },
+  "260847": {
+    "rxcui": "260847",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=260847&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3543b2bf-1062-468a-a5dc-eabb2408af8c",
+        "title": "BUFFERIN REGULAR STRENGTH PAIN RELIEF (ASPIRIN) TABLET, COATED [GENOMMA LAB USA]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3543b2bf-1062-468a-a5dc-eabb2408af8c"
+      },
+      {
+        "spl_id": "bf2d3001-a772-ddb1-e17c-3a47b4cbace2",
+        "title": "BUFFERIN ARTHRITIS (ASPIRIN) TABLET [DR. REDDY'S LABORATORIES INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf2d3001-a772-ddb1-e17c-3a47b4cbace2"
+      }
+    ]
+  },
+  "2611460": {
+    "rxcui": "2611460",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2611460&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3fc1c40e-cfac-47a1-9e1a-61ead3570600",
+        "title": "ORKAMBI (LUMACAFTOR AND IVACAFTOR) TABLET, FILM COATED ORKAMBI (LUMACAFTOR AND IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fc1c40e-cfac-47a1-9e1a-61ead3570600"
+      }
+    ]
+  },
+  "261349": {
+    "rxcui": "261349",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=261349&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "1d056725-0576-4338-8089-6336e768ccdc",
+        "title": "TARGRETIN (BEXAROTENE) CAPSULE, LIQUID FILLED [BAUSCH HEALTH US, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc"
+      }
+    ]
+  },
+  "2632556": {
+    "rxcui": "2632556",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2632556&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea",
+        "title": "TAFINLAR (DABRAFENIB) CAPSULE TAFINLAR (DABRAFENIB) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea"
+      }
+    ]
+  },
+  "2632564": {
+    "rxcui": "2632564",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2632564&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0002ad27-779d-42ab-83b5-bc65453412a1",
+        "title": "MEKINIST (TRAMETINIB) TABLET, FILM COATED MEKINIST (TRAMETINIB) POWDER, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1"
+      }
+    ]
+  },
+  "2636789": {
+    "rxcui": "2636789",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2636789&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+        "title": "KALYDECO (IVACAFTOR) TABLET, FILM COATED KALYDECO (IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25"
+      }
+    ]
+  },
+  "2636793": {
+    "rxcui": "2636793",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2636793&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+        "title": "KALYDECO (IVACAFTOR) TABLET, FILM COATED KALYDECO (IVACAFTOR) GRANULE [VERTEX PHARMACEUTICALS INCORPORATED]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25"
+      }
+    ]
+  },
+  "2639351": {
+    "rxcui": "2639351",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2639351&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "8970b91b-5f3c-4764-9e23-25dcb398d0a7",
+        "title": "FEVERALL (ACETAMINOPHEN) SUSPENSION [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8970b91b-5f3c-4764-9e23-25dcb398d0a7"
+      },
+      {
+        "spl_id": "cbe3ab53-c868-423d-a5c3-65c0a9c8015d",
+        "title": "FEVERALL (ACETAMINOPHEN) SUSPENSION [TARO PHARMACEUTICALS U.S.A., INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbe3ab53-c868-423d-a5c3-65c0a9c8015d"
+      }
+    ]
+  },
+  "2642353": {
+    "rxcui": "2642353",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2642353&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "01f7f049-78c2-47c2-a66e-ec662ba48a98",
+        "title": "VIGADRONE (VIGABATRIN) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01f7f049-78c2-47c2-a66e-ec662ba48a98"
+      }
+    ]
+  },
+  "2665912": {
+    "rxcui": "2665912",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2665912&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e60aa9f9-5139-44df-b886-ebddc3c7eb13",
+        "title": "AIRSUPRA (ALBUTEROL SULFATE AND BUDESONIDE) AEROSOL, METERED [ASTRAZENECA PHARMACEUTICALS LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e60aa9f9-5139-44df-b886-ebddc3c7eb13"
+      }
+    ]
+  },
+  "2668482": {
+    "rxcui": "2668482",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2668482&pagesize=100",
+    "spls": []
+  },
+  "2673864": {
+    "rxcui": "2673864",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2673864&pagesize=100",
+    "spls": []
+  },
+  "2673880": {
+    "rxcui": "2673880",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2673880&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "be408a5a-48e4-43c0-9cb1-bbf830b54f5b",
+        "title": "COMBOGESIC IV (ACETAMINOPHEN AND IBUPROFEN INJECTION) INJECTION [HIKMA PHARMACEUTICALS USA INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be408a5a-48e4-43c0-9cb1-bbf830b54f5b"
+      }
+    ]
+  },
+  "2675765": {
+    "rxcui": "2675765",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2675765&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "f863558f-2a44-41f8-a6b7-271851d4c2ff",
+        "title": "COMBOGESIC (ACETAMINOPHEN AND IBUPROFEN) TABLET, FILM COATED [AFT PHARMACEUTICALS US, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f863558f-2a44-41f8-a6b7-271851d4c2ff"
+      },
+      {
+        "spl_id": "cd03b658-dba1-4a12-8f6f-ab00da499c05",
+        "title": "COMBOGESIC (ACETAMINOPHEN AND IBUPROFEN) TABLET, FILM COATED [PREFERRED PHARMACEUTICALS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd03b658-dba1-4a12-8f6f-ab00da499c05"
+      },
+      {
+        "spl_id": "b32651c4-7fa0-415b-91eb-854aa1c28f2a",
+        "title": "COMBOGESIC (ACETAMINOPHEN AND IBUPROFEN) TABLET, FILM COATED [HIKMA PHARMACEUTICALS USA INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b32651c4-7fa0-415b-91eb-854aa1c28f2a"
+      }
+    ]
+  },
+  "2678392": {
+    "rxcui": "2678392",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2678392&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e60aa9f9-5139-44df-b886-ebddc3c7eb13",
+        "title": "AIRSUPRA (ALBUTEROL SULFATE AND BUDESONIDE) AEROSOL, METERED [ASTRAZENECA PHARMACEUTICALS LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e60aa9f9-5139-44df-b886-ebddc3c7eb13"
+      }
+    ]
+  },
+  "2685223": {
+    "rxcui": "2685223",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2685223&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "8d3d6316-33ab-41e8-9485-4495c218be56",
+        "title": "VIGAFYDE (VIGABATRIN) SOLUTION [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d3d6316-33ab-41e8-9485-4495c218be56"
+      }
+    ]
+  },
+  "2699827": {
+    "rxcui": "2699827",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2699827&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "2ed1a69a-2375-4cc8-ac2f-1201d7e0b9d0",
+        "title": "FENOPRON TM (FENOPROFEN CALCIUM) CAPSULE [GALT PHARMACEUTICALS, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ed1a69a-2375-4cc8-ac2f-1201d7e0b9d0"
+      }
+    ]
+  },
+  "2712492": {
+    "rxcui": "2712492",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2712492&pagesize=100",
+    "spls": []
+  },
+  "2720355": {
+    "rxcui": "2720355",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2720355&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "7ebf7427-eaae-4035-a6b2-0ea6381e8763",
+        "title": "LURBIRO (FLURBIPROFEN) TABLET [IPG PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763"
+      }
+    ]
+  },
+  "2723568": {
+    "rxcui": "2723568",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=2723568&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "8a9ca680-e6cf-4ee4-8a5f-bd6d7470b848",
+        "title": "EXAPRIN PLUS (ASPIRIN, ACETAMINOPHEN, CAFFEINE) TABLET, FILM COATED [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a9ca680-e6cf-4ee4-8a5f-bd6d7470b848"
+      }
+    ]
+  },
+  "351398": {
+    "rxcui": "351398",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=351398&pagesize=100",
+    "spls": []
+  },
+  "387090": {
+    "rxcui": "387090",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=387090&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "0c6ae05f-7634-34d1-e054-00144ff88e88",
+        "title": "BAYER ASPIRIN REGIMEN ENTERIC COATED (ASPIRIN) TABLET, COATED [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c6ae05f-7634-34d1-e054-00144ff88e88"
+      }
+    ]
+  },
+  "404172": {
+    "rxcui": "404172",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=404172&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "2c8df1c7-7864-48df-939c-d9ae22e0f52c",
+        "title": "EXCEDRIN EXTRA STRENGTH AND EXCEDRIN TENSION HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE) KIT [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c8df1c7-7864-48df-939c-d9ae22e0f52c"
+      },
+      {
+        "spl_id": "978a9d27-6d41-42cb-a193-11314923d2ac",
+        "title": "EXCEDRIN PM TRIPLE ACTION CAPLETS AND EXCEDRIN TENSION HEADACHE (ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE, AND DIPHENHYDRAMINE CITRATE) KIT [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=978a9d27-6d41-42cb-a193-11314923d2ac"
+      },
+      {
+        "spl_id": "12c074d1-81ac-47d2-8747-b018cda0058a",
+        "title": "EXCEDRIN TENSION HEADACHE (ACETAMINOPHEN, CAFFEINE) TABLET, FILM COATED [HALEON US HOLDINGS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12c074d1-81ac-47d2-8747-b018cda0058a"
+      }
+    ]
+  },
+  "540434": {
+    "rxcui": "540434",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=540434&pagesize=100",
+    "spls": []
+  },
+  "351580": {
+    "rxcui": "351580",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=351580&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "3bb7dc60-97b2-1291-e063-6294a90a26d9",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) CAPSULE, LIQUID FILLED [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bb7dc60-97b2-1291-e063-6294a90a26d9"
+      }
+    ]
+  },
+  "608696": {
+    "rxcui": "608696",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=608696&pagesize=100",
+    "spls": []
+  },
+  "645216": {
+    "rxcui": "645216",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=645216&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "6b0e60bb-0e9a-45a7-8f92-a43d939f8deb",
+        "title": "PHOSLO (CALCIUM ACETATE) CAPSULE [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b0e60bb-0e9a-45a7-8f92-a43d939f8deb"
+      }
+    ]
+  },
+  "702615": {
+    "rxcui": "702615",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=702615&pagesize=100",
+    "spls": []
+  },
+  "707322": {
+    "rxcui": "707322",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=707322&pagesize=100",
+    "spls": []
+  },
+  "723533": {
+    "rxcui": "723533",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=723533&pagesize=100",
+    "spls": []
+  },
+  "724444": {
+    "rxcui": "724444",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=724444&pagesize=100",
+    "spls": []
+  },
+  "745752": {
+    "rxcui": "745752",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=745752&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "7bdda27b-e123-4f33-87e2-63f33b2b061e",
+        "title": "PROAIR HFA (ALBUTEROL SULFATE) AEROSOL, METERED [PREFERRED PHARMACEUTICALS, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bdda27b-e123-4f33-87e2-63f33b2b061e"
+      },
+      {
+        "spl_id": "647ea03c-bc5d-4e2c-810a-10fe65330f56",
+        "title": "PROAIR HFA (ALBUTEROL SULFATE) AEROSOL, METERED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=647ea03c-bc5d-4e2c-810a-10fe65330f56"
+      },
+      {
+        "spl_id": "9ef8edbd-047a-40fe-a603-d71fce8ada68",
+        "title": "MODEL 2004FAA MODEL 3-EEMK MODEL 3-EEMK-1 MODEL AA-8565 MODEL AA-8565-LATAM MODEL AWFAREMK MODEL CHAUTAUQUAEMK MODEL EMK1000-10 MODEL FAREMK MODEL PMONTFAREMK MODEL SWEEMK MODEL SWEEMK-1 MODEL QXEMK MODEL G4FAREMK MODEL AA-8565 (EXCLUDING MIAMI AIR) () KIT [AEROSPACE ACCESSORY SERVICE, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ef8edbd-047a-40fe-a603-d71fce8ada68"
+      },
+      {
+        "spl_id": "28b8b2b1-e014-4d53-943e-2d7b8d10f876",
+        "title": "PROAIR HFA (ALBUTEROL SULFATE) AEROSOL, METERED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28b8b2b1-e014-4d53-943e-2d7b8d10f876"
+      },
+      {
+        "spl_id": "374cbcbb-a37c-4057-b9a9-f70b3fdb803c",
+        "title": "PROAIR HFA (ALBUTEROL SULFATE) AEROSOL, METERED [TYA PHARMACEUTICALS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=374cbcbb-a37c-4057-b9a9-f70b3fdb803c"
+      },
+      {
+        "spl_id": "22367ff1-5edf-429a-955a-728e42695f60",
+        "title": "PROAIRHFA HFA (ALBUTEROL SULFATE) AEROSOL, METERED [H.J. HARKINS COMPANY, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22367ff1-5edf-429a-955a-728e42695f60"
+      },
+      {
+        "spl_id": "133fb50a-68d3-4d1b-a47a-67d07cc48da5",
+        "title": "PROAIR HFA (ALBUTEROL SULFATE) AEROSOL, METERED [REBEL DISTRIBUTORS CORP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=133fb50a-68d3-4d1b-a47a-67d07cc48da5"
+      }
+    ]
+  },
+  "746763": {
+    "rxcui": "746763",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=746763&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "f454947c-6055-474b-bf35-29a379e01aa3",
+        "title": "PROVENTIL HFA (ALBUTEROL SULFATE) AEROSOL, METERED [MERCK SHARP & DOHME CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f454947c-6055-474b-bf35-29a379e01aa3"
+      },
+      {
+        "spl_id": "1c16cecd-8e1d-43b2-87e9-6d79a81c26a1",
+        "title": "PROVENTIL HFA (ALBUTEROL SULFATE) AEROSOL, METERED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c16cecd-8e1d-43b2-87e9-6d79a81c26a1"
+      },
+      {
+        "spl_id": "12d06309-0483-48c6-a9f2-b25dcc31db72",
+        "title": "PROVENTIL HFA (ALBUTEROL SULFATE) AEROSOL, METERED [REBEL DISTRIBUTORS CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12d06309-0483-48c6-a9f2-b25dcc31db72"
+      },
+      {
+        "spl_id": "cb4f1002-9372-4fac-aea3-99142f93dd37",
+        "title": "PROVENTIL HFA (ALBUTEROL SULFATE) AEROSOL, METERED [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb4f1002-9372-4fac-aea3-99142f93dd37"
+      }
+    ]
+  },
+  "749795": {
+    "rxcui": "749795",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=749795&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "dbf40c7b-ce30-46f0-9dea-2ca8ff1c9f6f",
+        "title": "ST. JOSEPH LOW DOSE ASPIRIN (ASPIRIN) TABLET, FILM COATED [FOUNDATION CONSUMER HEALTHCARE]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dbf40c7b-ce30-46f0-9dea-2ca8ff1c9f6f"
+      }
+    ]
+  },
+  "794229": {
+    "rxcui": "794229",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=794229&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "075b103e-0bb4-4b7a-ac0e-5645bcbd0a07",
+        "title": "BAYER LOW DOSE (ASPIRIN) TABLET [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=075b103e-0bb4-4b7a-ac0e-5645bcbd0a07"
+      }
+    ]
+  },
+  "798926": {
+    "rxcui": "798926",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=798926&pagesize=100",
+    "spls": []
+  },
+  "801095": {
+    "rxcui": "801095",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=801095&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "2ed73618-be3a-4331-9509-6401258f791f",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [REMEDYREPACK INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ed73618-be3a-4331-9509-6401258f791f"
+      },
+      {
+        "spl_id": "d92c5d6b-ff10-4087-36a2-1cfc464cb967",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [GLAXOSMITHKLINE LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967"
+      },
+      {
+        "spl_id": "aa6d5c00-46a5-4f93-95e4-09319abfe71e",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa6d5c00-46a5-4f93-95e4-09319abfe71e"
+      },
+      {
+        "spl_id": "7043bc12-8a58-8ff8-e053-2a91aa0ab627",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [NUCARE PHARMACEUTICALS,INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7043bc12-8a58-8ff8-e053-2a91aa0ab627"
+      },
+      {
+        "spl_id": "1c50cca5-7c48-89de-e063-6394a90aeeb6",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [REDPHARM DRUG]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c50cca5-7c48-89de-e063-6394a90aeeb6"
+      },
+      {
+        "spl_id": "6dc143e7-6bab-42c8-b3e9-9d604d202e73",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [PROFICIENT RX LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dc143e7-6bab-42c8-b3e9-9d604d202e73"
+      },
+      {
+        "spl_id": "9ef8edbd-047a-40fe-a603-d71fce8ada68",
+        "title": "MODEL 2004FAA MODEL 3-EEMK MODEL 3-EEMK-1 MODEL AA-8565 MODEL AA-8565-LATAM MODEL AWFAREMK MODEL CHAUTAUQUAEMK MODEL EMK1000-10 MODEL FAREMK MODEL PMONTFAREMK MODEL SWEEMK MODEL SWEEMK-1 MODEL QXEMK MODEL G4FAREMK MODEL AA-8565 (EXCLUDING MIAMI AIR) () KIT [AEROSPACE ACCESSORY SERVICE, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ef8edbd-047a-40fe-a603-d71fce8ada68"
+      },
+      {
+        "spl_id": "01ac31ac-a9e2-4528-b4a4-89b17c59a2c9",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [RPK PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01ac31ac-a9e2-4528-b4a4-89b17c59a2c9"
+      },
+      {
+        "spl_id": "a8497acf-b1cd-0a3b-e053-2995a90a870b",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [DIRECT RX]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8497acf-b1cd-0a3b-e053-2995a90a870b"
+      },
+      {
+        "spl_id": "829f381a-7888-4579-a2c5-4359764813c3",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=829f381a-7888-4579-a2c5-4359764813c3"
+      },
+      {
+        "spl_id": "77f24a8c-0a9a-4708-a401-3f56b5d4f2c1",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [H.J. HARKINS COMPANY, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77f24a8c-0a9a-4708-a401-3f56b5d4f2c1"
+      },
+      {
+        "spl_id": "911f605d-5451-49e2-a484-00f619f2012b",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [STAT RX USA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=911f605d-5451-49e2-a484-00f619f2012b"
+      },
+      {
+        "spl_id": "b1a801d6-9573-4997-9b4a-aec6db6459ed",
+        "title": "VENTOLINHFA (ALBUTEROL SULFATE) AEROSOL, METERED [REBEL DISTRIBUTORS CORP.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1a801d6-9573-4997-9b4a-aec6db6459ed"
+      }
+    ]
+  },
+  "801417": {
+    "rxcui": "801417",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=801417&pagesize=100",
+    "spls": []
+  },
+  "803350": {
+    "rxcui": "803350",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=803350&pagesize=100",
+    "spls": []
+  },
+  "803354": {
+    "rxcui": "803354",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=803354&pagesize=100",
+    "spls": []
+  },
+  "825180": {
+    "rxcui": "825180",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=825180&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "070d5713-e018-2913-e054-00144ff8d46c",
+        "title": "BAYER CHEWABLE - ASPIRIN REGIMEN LOW DOSE ASPIRIN CHERRY FLAVORED (ASPIRIN) TABLET, CHEWABLE [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=070d5713-e018-2913-e054-00144ff8d46c"
+      },
+      {
+        "spl_id": "0c6ae05f-760f-34d1-e054-00144ff88e88",
+        "title": "BAYER ASPIRIN REGIMEN CHEWABLE LOW DOSE ASPIRIN ORANGE (ASPIRIN) TABLET, CHEWABLE [BAYER HEALTHCARE LLC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c6ae05f-760f-34d1-e054-00144ff88e88"
+      }
+    ]
+  },
+  "828555": {
+    "rxcui": "828555",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=828555&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "997b9551-c222-4a9c-8ba1-09a5f97495fa",
+        "title": "INFANTS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=997b9551-c222-4a9c-8ba1-09a5f97495fa"
+      },
+      {
+        "spl_id": "2143cc16-86db-4060-96da-5c228ae9207b",
+        "title": "INFANTS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2143cc16-86db-4060-96da-5c228ae9207b"
+      },
+      {
+        "spl_id": "3162733b-9382-39f1-e063-6294a90ac420",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3162733b-9382-39f1-e063-6294a90ac420"
+      },
+      {
+        "spl_id": "4a121a53-dbae-05c7-e063-6294a90aed89",
+        "title": "INFANTS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a121a53-dbae-05c7-e063-6294a90aed89"
+      },
+      {
+        "spl_id": "4b8f7a5a-2fc4-ea00-e063-6294a90ab95b",
+        "title": "GENTLE CARE KIT (ZINC OXIDE) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b8f7a5a-2fc4-ea00-e063-6294a90ab95b"
+      },
+      {
+        "spl_id": "42321456-d7dd-3b51-e063-6394a90ac292",
+        "title": "TYLENOL EXTRA STRENGTH (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42321456-d7dd-3b51-e063-6394a90ac292"
+      },
+      {
+        "spl_id": "5bb8ef99-a94b-49f9-89f9-cd1ce0a47a42",
+        "title": "TYLENOL FOR CHILDREN PLUS ADULTS (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bb8ef99-a94b-49f9-89f9-cd1ce0a47a42"
+      },
+      {
+        "spl_id": "f9de7c2f-016b-4f40-8b5e-141ad194be97",
+        "title": "INFANTS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9de7c2f-016b-4f40-8b5e-141ad194be97"
+      },
+      {
+        "spl_id": "333f6231-3778-4c1f-9558-2afddca22c86",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333f6231-3778-4c1f-9558-2afddca22c86"
+      },
+      {
+        "spl_id": "34247a3b-0846-4086-becd-76e630b3b721",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34247a3b-0846-4086-becd-76e630b3b721"
+      },
+      {
+        "spl_id": "46ddbfde-54ab-4373-b832-b9c0620b1e9d",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46ddbfde-54ab-4373-b832-b9c0620b1e9d"
+      },
+      {
+        "spl_id": "a51c2deb-c703-4dc8-9255-8ac9fe635170",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a51c2deb-c703-4dc8-9255-8ac9fe635170"
+      },
+      {
+        "spl_id": "babcb210-6a47-46ef-b4ea-bdde80411cd3",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=babcb210-6a47-46ef-b4ea-bdde80411cd3"
+      },
+      {
+        "spl_id": "ce0a1fbc-7345-462b-b0da-c7149bdc288c",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce0a1fbc-7345-462b-b0da-c7149bdc288c"
+      },
+      {
+        "spl_id": "d8aa3b1a-5f63-49db-998c-35cd11bd733f",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) SUSPENSION [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8aa3b1a-5f63-49db-998c-35cd11bd733f"
+      }
+    ]
+  },
+  "828557": {
+    "rxcui": "828557",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=828557&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "9782fe86-d72a-4231-b1ba-d3f3b4ee49e3",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) TABLET, CHEWABLE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9782fe86-d72a-4231-b1ba-d3f3b4ee49e3"
+      },
+      {
+        "spl_id": "b297aff8-a08b-4d37-b168-800a56564cbd",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) TABLET, CHEWABLE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b297aff8-a08b-4d37-b168-800a56564cbd"
+      },
+      {
+        "spl_id": "3a935584-6045-0a58-e063-6394a90a40c4",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) TABLET, CHEWABLE [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a935584-6045-0a58-e063-6394a90a40c4"
+      },
+      {
+        "spl_id": "babcb210-6a47-46ef-b4ea-bdde80411cd3",
+        "title": "CHILDRENS TYLENOL (ACETAMINOPHEN) KIT [KENVUE BRANDS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=babcb210-6a47-46ef-b4ea-bdde80411cd3"
+      }
+    ]
+  },
+  "836397": {
+    "rxcui": "836397",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=836397&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5d64d06a-1c95-4ec2-97ab-d0b2c57f261f",
+        "title": "ULTRACET (TRAMADOL HYDROCHLORIDE AND ACETAMINOPHEN) TABLET, COATED [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d64d06a-1c95-4ec2-97ab-d0b2c57f261f"
+      },
+      {
+        "spl_id": "750e7372-022b-454e-86c4-e4b325fb9f42",
+        "title": "ULTRACET (TRAMADOL HYDROCHLORIDE AND ACETAMINOPHEN) TABLET [REBEL DISTRIBUTORS CORP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=750e7372-022b-454e-86c4-e4b325fb9f42"
+      }
+    ]
+  },
+  "848166": {
+    "rxcui": "848166",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=848166&pagesize=100",
+    "spls": []
+  },
+  "853501": {
+    "rxcui": "853501",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=853501&pagesize=100",
+    "spls": []
+  },
+  "855290": {
+    "rxcui": "855290",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855290&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      },
+      {
+        "spl_id": "ba41b963-ec4a-4421-ac93-26654876a6be",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba41b963-ec4a-4421-ac93-26654876a6be"
+      }
+    ]
+  },
+  "855292": {
+    "rxcui": "855292",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855292&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855298": {
+    "rxcui": "855298",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855298&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      },
+      {
+        "spl_id": "ba41b963-ec4a-4421-ac93-26654876a6be",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba41b963-ec4a-4421-ac93-26654876a6be"
+      }
+    ]
+  },
+  "855300": {
+    "rxcui": "855300",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855300&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855304": {
+    "rxcui": "855304",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855304&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      }
+    ]
+  },
+  "855306": {
+    "rxcui": "855306",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855306&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855314": {
+    "rxcui": "855314",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855314&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      }
+    ]
+  },
+  "855316": {
+    "rxcui": "855316",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855316&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855320": {
+    "rxcui": "855320",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855320&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      },
+      {
+        "spl_id": "ba41b963-ec4a-4421-ac93-26654876a6be",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba41b963-ec4a-4421-ac93-26654876a6be"
+      }
+    ]
+  },
+  "855322": {
+    "rxcui": "855322",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855322&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855328": {
+    "rxcui": "855328",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855328&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855334": {
+    "rxcui": "855334",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855334&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      }
+    ]
+  },
+  "855336": {
+    "rxcui": "855336",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855336&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855340": {
+    "rxcui": "855340",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855340&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+        "title": "COUMADIN (WARFARIN SODIUM) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d"
+      }
+    ]
+  },
+  "855342": {
+    "rxcui": "855342",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855342&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855348": {
+    "rxcui": "855348",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855348&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+        "title": "JANTOVEN (WARFARIN SODIUM) TABLET [UPSHER-SMITH LABORATORIES, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+      }
+    ]
+  },
+  "855816": {
+    "rxcui": "855816",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855816&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "69ea2d58-5353-4222-b61f-cab976fa7e5e",
+        "title": "EFFIENT (PRASUGREL HYDROCHLORIDE) TABLET, COATED [COSETTE PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e"
+      },
+      {
+        "spl_id": "cb684ad9-0b72-406f-8a07-a419254ccd36",
+        "title": "EFFIENT (PRASUGREL HYDROCHLORIDE) TABLET, FILM COATED [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb684ad9-0b72-406f-8a07-a419254ccd36"
+      }
+    ]
+  },
+  "855820": {
+    "rxcui": "855820",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=855820&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "69ea2d58-5353-4222-b61f-cab976fa7e5e",
+        "title": "EFFIENT (PRASUGREL HYDROCHLORIDE) TABLET, COATED [COSETTE PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e"
+      }
+    ]
+  },
+  "856942": {
+    "rxcui": "856942",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=856942&pagesize=100",
+    "spls": []
+  },
+  "857001": {
+    "rxcui": "857001",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=857001&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "44b86290-2391-4b02-abd4-b1c0c611891e",
+        "title": "NORCO (HYDROCODONE BITATRATE AND ACETAMINOPHEN) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44b86290-2391-4b02-abd4-b1c0c611891e"
+      }
+    ]
+  },
+  "857004": {
+    "rxcui": "857004",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=857004&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "566bd196-3c0c-4f05-9e2e-4803ad3126d4",
+        "title": "NORCO (HYDROCODONE BITARTRATE AND ACETAMINOPHEN) TABLET [KELTMAN PHARMACEUTICALS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=566bd196-3c0c-4f05-9e2e-4803ad3126d4"
+      }
+    ]
+  },
+  "857007": {
+    "rxcui": "857007",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=857007&pagesize=100",
+    "spls": []
+  },
+  "858118": {
+    "rxcui": "858118",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=858118&pagesize=100",
+    "spls": []
+  },
+  "859088": {
+    "rxcui": "859088",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=859088&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "adb8d669-b91c-46f1-8a86-19f504840eff",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [REMEDYREPACK INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adb8d669-b91c-46f1-8a86-19f504840eff"
+      },
+      {
+        "spl_id": "d92c5d6b-ff10-4087-36a2-1cfc464cb967",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [GLAXOSMITHKLINE LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967"
+      },
+      {
+        "spl_id": "54d90668-5237-4330-e054-00144ff88e88",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [NUCARE PHARMACEUTICALS,INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54d90668-5237-4330-e054-00144ff88e88"
+      },
+      {
+        "spl_id": "1c50cca5-7c48-89de-e063-6394a90aeeb6",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [REDPHARM DRUG]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c50cca5-7c48-89de-e063-6394a90aeeb6"
+      },
+      {
+        "spl_id": "aff836e4-34f2-4ab9-bbf8-0c41ac848cb0",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aff836e4-34f2-4ab9-bbf8-0c41ac848cb0"
+      },
+      {
+        "spl_id": "6dc143e7-6bab-42c8-b3e9-9d604d202e73",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [PROFICIENT RX LP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dc143e7-6bab-42c8-b3e9-9d604d202e73"
+      },
+      {
+        "spl_id": "9ef8edbd-047a-40fe-a603-d71fce8ada68",
+        "title": "MODEL 2004FAA MODEL 3-EEMK MODEL 3-EEMK-1 MODEL AA-8565 MODEL AA-8565-LATAM MODEL AWFAREMK MODEL CHAUTAUQUAEMK MODEL EMK1000-10 MODEL FAREMK MODEL PMONTFAREMK MODEL SWEEMK MODEL SWEEMK-1 MODEL QXEMK MODEL G4FAREMK MODEL AA-8565 (EXCLUDING MIAMI AIR) () KIT [AEROSPACE ACCESSORY SERVICE, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ef8edbd-047a-40fe-a603-d71fce8ada68"
+      },
+      {
+        "spl_id": "01ac31ac-a9e2-4528-b4a4-89b17c59a2c9",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [RPK PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01ac31ac-a9e2-4528-b4a4-89b17c59a2c9"
+      },
+      {
+        "spl_id": "e1821db2-8a50-40e1-8448-4e59eafd2612",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [UNIT DOSE SERVICES]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1821db2-8a50-40e1-8448-4e59eafd2612"
+      },
+      {
+        "spl_id": "829f381a-7888-4579-a2c5-4359764813c3",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=829f381a-7888-4579-a2c5-4359764813c3"
+      },
+      {
+        "spl_id": "77f24a8c-0a9a-4708-a401-3f56b5d4f2c1",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [H.J. HARKINS COMPANY, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77f24a8c-0a9a-4708-a401-3f56b5d4f2c1"
+      },
+      {
+        "spl_id": "58860ee1-5a9d-4422-b9bc-78e8b7958b53",
+        "title": "VENTOLIN HFA (ALBUTEROL SULFATE) AEROSOL, METERED [DISPENSING SOLUTIONS INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58860ee1-5a9d-4422-b9bc-78e8b7958b53"
+      }
+    ]
+  },
+  "860895": {
+    "rxcui": "860895",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=860895&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "a5d389d2-d0e1-4395-a2a2-b552808e7f98",
+        "title": "SABRIL (VIGABATRIN) TABLET, FILM COATED [LUNDBECK PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5d389d2-d0e1-4395-a2a2-b552808e7f98"
+      }
+    ]
+  },
+  "860898": {
+    "rxcui": "860898",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=860898&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "a88ac1b4-e2c9-45c0-b321-4785902172e3",
+        "title": "SABRIL (VIGABATRIN) POWDER, FOR SOLUTION [LUNDBECK PHARMACEUTICALS LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a88ac1b4-e2c9-45c0-b321-4785902172e3"
+      }
+    ]
+  },
+  "884770": {
+    "rxcui": "884770",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=884770&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "a9301898-2c72-4ec0-bba1-1a2eb1962a38",
+        "title": "BACKPRIN (ACETAMINOPHEN, CAFFEINE, SALICYLAMIDE) TABLET [HART HEALTH]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9301898-2c72-4ec0-bba1-1a2eb1962a38"
+      }
+    ]
+  },
+  "991233": {
+    "rxcui": "991233",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=991233&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "d35b4697-3f3b-4aa1-b5d9-153993e83811",
+        "title": "TARGRETIN (BEXAROTENE) GEL [BAUSCH HEALTH US, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d35b4697-3f3b-4aa1-b5d9-153993e83811"
+      }
+    ]
+  },
+  "993837": {
+    "rxcui": "993837",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=993837&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "160cd55a-a8ed-43f2-baf7-046d3c3b317f",
+        "title": "TYLENOL WITH CODEINE (ACETAMINOPHEN AND CODEINE PHOSPHATE) TABLET [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=160cd55a-a8ed-43f2-baf7-046d3c3b317f"
+      }
+    ]
+  },
+  "994239": {
+    "rxcui": "994239",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=994239&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "1cab3106-1064-4b42-892b-39f405d9e02f",
+        "title": "ASCOMP WITH CODEINE (BUTALBITAL, ASPIRIN, CAFEINE, AND CODEINE PHOSPHATE) CAPSULE [LGM PHARMA SOLUTIONS, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1cab3106-1064-4b42-892b-39f405d9e02f"
+      },
+      {
+        "spl_id": "243a6aea-0f48-42a9-a85e-ff247ab94336",
+        "title": "ASCOMP WITH CODEINE (BUTALBITAL, ASPIRIN, CAFFEINE AND CODEINE PHOSPHATE) CAPSULE [BRECKENRIDGE PHARMACEUTICAL, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=243a6aea-0f48-42a9-a85e-ff247ab94336"
+      },
+      {
+        "spl_id": "ca3fe6e9-21ad-4fba-a602-e1c364cf3981",
+        "title": "ASCOMP WITH CODEINE (BUTALBITAL, ASPIRIN, CAFEINE, AND CODEINE PHOSPHATE) CAPSULE [NEXGEN PHARMA, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca3fe6e9-21ad-4fba-a602-e1c364cf3981"
+      }
+    ]
+  },
+  "994530": {
+    "rxcui": "994530",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=994530&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "be2761bc-e537-4039-846a-2ffa3d8b2afc",
+        "title": "NORGESIC (ORPHENADRINE CITRATE, ASPIRIN AND CAFFEINE) TABLET [GALT PHARMACEUTICALS, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be2761bc-e537-4039-846a-2ffa3d8b2afc"
+      }
+    ]
+  },
+  "994537": {
+    "rxcui": "994537",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=994537&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "85a3b808-b476-f2f0-e053-2a91aa0af21f",
+        "title": "NORGESIC FORTE (ORPHENADRINE CITRATE, ASPIRIN AND CAFFEINE) TABLET, MULTILAYER [POLY PHARMACEUTICALS, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=85a3b808-b476-f2f0-e053-2a91aa0af21f"
+      }
+    ]
+  },
+  "994539": {
+    "rxcui": "994539",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=994539&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "5bc485db-9d96-4291-aaa3-2a96ebf3098a",
+        "title": "ORPHENGESIC FORTE (ORPHENADRINE CITRATE, ASPIRIN AND CAFFEINE) TABLET [GALT PHARMACEUTICALS, LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc485db-9d96-4291-aaa3-2a96ebf3098a"
+      }
+    ]
+  },
+  "997422": {
+    "rxcui": "997422",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=997422&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "2de81a41-8488-7e39-e063-6294a90a394b",
+        "title": "ALLEGRA ALLERGY 24 HOUR (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [SELECT CONSUMER GROUP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2de81a41-8488-7e39-e063-6294a90a394b"
+      },
+      {
+        "spl_id": "b82d993a-16ff-4037-a182-7010de8e1cdd",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED ALLEGRA ALLERGY, TRAVEL BASIX (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [LIL' DRUG STORE PRODUCTS, INC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b82d993a-16ff-4037-a182-7010de8e1cdd"
+      },
+      {
+        "spl_id": "e8a00fa1-79af-4ce6-885f-0ce12c5da836",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [NAVAJO MANUFACTURING COMPANY INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8a00fa1-79af-4ce6-885f-0ce12c5da836"
+      },
+      {
+        "spl_id": "81c1dcbb-28b3-4ad5-9f3d-9ccc16ddd173",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81c1dcbb-28b3-4ad5-9f3d-9ccc16ddd173"
+      },
+      {
+        "spl_id": "490b4c5f-448b-4563-928b-837117b59b9f",
+        "title": "ALLEGRA HIVES 24HR (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=490b4c5f-448b-4563-928b-837117b59b9f"
+      },
+      {
+        "spl_id": "f061d6b1-89f7-4d5f-ac59-9c73408517c1",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, COATED [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f061d6b1-89f7-4d5f-ac59-9c73408517c1"
+      },
+      {
+        "spl_id": "b5ce28f8-f6c3-4113-9317-e1c98e5030ef",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5ce28f8-f6c3-4113-9317-e1c98e5030ef"
+      }
+    ]
+  },
+  "997484": {
+    "rxcui": "997484",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=997484&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "06115cea-5a44-409d-85ed-bb71743491c1",
+        "title": "CHILDRENS ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, ORALLY DISINTEGRATING [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06115cea-5a44-409d-85ed-bb71743491c1"
+      }
+    ]
+  },
+  "997493": {
+    "rxcui": "997493",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=997493&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "e2bd23c7-dfba-463a-adbe-2183970da740",
+        "title": "CHILDRENS ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) SUSPENSION [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2bd23c7-dfba-463a-adbe-2183970da740"
+      }
+    ]
+  },
+  "997502": {
+    "rxcui": "997502",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=997502&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "81c1dcbb-28b3-4ad5-9f3d-9ccc16ddd173",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81c1dcbb-28b3-4ad5-9f3d-9ccc16ddd173"
+      },
+      {
+        "spl_id": "b5ce28f8-f6c3-4113-9317-e1c98e5030ef",
+        "title": "ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED ALLEGRA ALLERGY (FEXOFENADINE HYDROCHLORIDE) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5ce28f8-f6c3-4113-9317-e1c98e5030ef"
+      }
+    ]
+  },
+  "997512": {
+    "rxcui": "997512",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=997512&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "b32e172a-abf5-4c17-aa39-19e517952b91",
+        "title": "ALLEGRA-D ALLERGY AND CONGESTION (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED, EXTENDED RELEASE [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b32e172a-abf5-4c17-aa39-19e517952b91"
+      },
+      {
+        "spl_id": "705e1087-61cb-43c3-8675-f56626a1707b",
+        "title": "ALLEGRA-D (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED, EXTENDED RELEASE [A-S MEDICATION SOLUTIONS]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=705e1087-61cb-43c3-8675-f56626a1707b"
+      },
+      {
+        "spl_id": "9ab3a26c-a030-43ff-a68d-f40f1e0c2ab1",
+        "title": "ALLEGRA D 12 HOUR ALLERGY AND CONGESTION (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED, EXTENDED RELEASE [REBEL DISTRIBUTORS CORP]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ab3a26c-a030-43ff-a68d-f40f1e0c2ab1"
+      },
+      {
+        "spl_id": "4021a77c-36ad-4f3a-bb4b-b44de96173b2",
+        "title": "ALLEGRA D-12 HOUR (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4021a77c-36ad-4f3a-bb4b-b44de96173b2"
+      }
+    ]
+  },
+  "997515": {
+    "rxcui": "997515",
+    "status": "records",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=997515&pagesize=100",
+    "spls": [
+      {
+        "spl_id": "1fb77d6a-fae2-40ae-8f8e-fa2dc66f4403",
+        "title": "ALLEGRA-D ALLERGY AND CONGESTION (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED, EXTENDED RELEASE [CHATTEM, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fb77d6a-fae2-40ae-8f8e-fa2dc66f4403"
+      },
+      {
+        "spl_id": "f7036088-40c5-444a-80d4-cead603d2f2e",
+        "title": "ALLEGRA--D 24 HOUR (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED, EXTENDED RELEASE [PHYSICIANS TOTAL CARE, INC.]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7036088-40c5-444a-80d4-cead603d2f2e"
+      },
+      {
+        "spl_id": "741e8b74-2bb5-4153-9727-92ad91e9e9a0",
+        "title": "ALLEGRA-D 24 HOUR (FEXOFENADINE HYDROCHLORIDE AND PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED [STAT RX USA LLC]",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=741e8b74-2bb5-4153-9727-92ad91e9e9a0"
+      }
+    ]
+  },
+  "998706": {
+    "rxcui": "998706",
+    "status": "no_spls",
+    "query_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?rxcui=998706&pagesize=100",
+    "spls": []
+  }
+}

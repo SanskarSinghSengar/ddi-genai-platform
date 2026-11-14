@@ -297,6 +297,62 @@ class ApiIntegrationTests(unittest.TestCase):
             self.assertEqual(result["items"][0]["display_name"], "Ethanol")
             self.assertEqual(result["items"][0]["pubchem_cid"], 702)
 
+    def test_medicine_search_uses_local_cache_without_external_lookup(self) -> None:
+        from ddi_platform import api
+        with tempfile.TemporaryDirectory() as directory:
+            catalog = DrugCatalog(CatalogTests._write_small_catalog(Path(directory) / "train.csv"))
+            profile = catalog.resolve("CCO")
+            catalog.attach_name(profile.smiles, "ethanol", 702, verified_smiles="OCC",
+                                selection_name="Ethanol", name_kind="pubchem_title")
+            profile = catalog.get(profile.drug_id)
+
+            class Resolver:
+                def rxnorm_candidates(self, query): raise AssertionError("typing path must stay local")
+            api.app.state.catalog, api.app.state.name_resolver = catalog, Resolver()
+            result = api.search_medicines(q="formulation query", limit=12)
+            self.assertEqual(result["lookup_status"], "no_matches")
+            local = api.search_medicines(q="ethanol", limit=12)
+            self.assertEqual(local["lookup_status"], "local")
+            self.assertEqual(local["items"][0]["drug_id"], profile.drug_id)
+
+    def test_supported_catalogue_is_local_first_and_excludes_unresolved_profiles(self) -> None:
+        from ddi_platform import api
+        with tempfile.TemporaryDirectory() as directory:
+            catalog = DrugCatalog(CatalogTests._write_small_catalog(Path(directory) / "train.csv"))
+            profile = catalog.resolve("CCO")
+            catalog.attach_name(profile.smiles, "ethanol", 702, verified_smiles="OCC",
+                                selection_name="Ethanol", name_kind="common_generic")
+
+            class Resolver:
+                def rxnorm_candidates(self, query): raise AssertionError("local match must bypass external lookup")
+
+            api.app.state.catalog, api.app.state.name_resolver = catalog, Resolver()
+            page = api.supported_medicines(limit=100, offset=0)
+            self.assertEqual(page["total"], 1)
+            self.assertEqual(page["items"][0]["active_ingredient"], "Ethanol")
+            result = api.search_medicines(q="ethanol", limit=12)
+            self.assertEqual(result["lookup_status"], "local")
+            self.assertEqual(result["items"][0]["drug_id"], profile.drug_id)
+
+    def test_rxnorm_product_lookup_is_cached_and_handles_missing_structure_without_substitution(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            resolver = PubChemNameResolver(Path(directory) / "names.json")
+            replies = [
+                {"approximateGroup": {"candidate": [{"rxcui": "123", "name": "Example Brand 10 mg tablet", "tty": "SBD", "score": "100"}]}},
+                {"propConceptGroup": {"propConcept": [
+                    {"propName": "Active Ingredient", "propValue": "example ingredient"},
+                    {"propName": "Dose Form", "propValue": "Oral Tablet"},
+                    {"propName": "Brand Name", "propValue": "Example Brand"},
+                ]}},
+            ]
+            with patch.object(resolver, "_rxnorm_request", side_effect=replies) as request:
+                result = resolver.rxnorm_candidates("Example Brand")
+                self.assertEqual(result[0]["rxcui"], "123")
+                self.assertEqual(result[0]["ingredients"], "example ingredient")
+                self.assertEqual(result[0]["dose_form"], "Oral Tablet")
+                self.assertEqual(resolver.rxnorm_candidates("Example Brand"), result)
+                self.assertEqual(request.call_count, 2)
+
     def test_prediction_explanation_and_rag_are_separate_paths(self) -> None:
         from ddi_platform import api
         from ddi_platform.application.catalog import DrugProfile
@@ -349,8 +405,14 @@ class FinalModelIntegrationTests(unittest.TestCase):
         )
         catalog = DrugCatalog(ROOT / "data/raw/train.csv")
         profiles = list(catalog.by_smiles.values())
-        result = service.predict(profiles[0], profiles[1])
-        reversed_result = service.predict(profiles[1], profiles[0])
+        from ddi_platform import api
+        api.app.state.catalog = catalog
+        api.app.state.predictor = service
+        api.app.state.analyses = {}
+        result = api.predict(api.PairRequest(drug_a=profiles[0].drug_id, drug_b=profiles[1].drug_id))
+        reversed_result = api.predict(api.PairRequest(drug_a=profiles[1].drug_id, drug_b=profiles[0].drug_id))
+        result = {key: value for key, value in result.items() if key != "analysis_id"}
+        reversed_result = {key: value for key, value in reversed_result.items() if key != "analysis_id"}
         self.assertEqual(result["drug_a"]["smiles"], profiles[0].smiles)
         self.assertEqual(result["drug_b"]["smiles"], profiles[1].smiles)
         self.assertIn(result["severity"]["label"], {"Major", "Moderate", "Minor"})
@@ -361,6 +423,7 @@ class FinalModelIntegrationTests(unittest.TestCase):
         self.assertTrue(all(item["present"] == (item["probability"] >= 0.5)
                             for item in result["side_effects"]))
         self.assertTrue(all(torch.isfinite(torch.tensor(item["value"])) for item in result["prr"]))
+        self.assertEqual(len(result["prr"]), 50)
         self.assertEqual(service.model_info["validation_metrics"], None)
         np.testing.assert_allclose(
             list(result["severity"]["probabilities"].values()),
@@ -369,6 +432,10 @@ class FinalModelIntegrationTests(unittest.TestCase):
         np.testing.assert_allclose(
             [item["probability"] for item in result["side_effects"]],
             [item["probability"] for item in reversed_result["side_effects"]], atol=1e-6,
+        )
+        np.testing.assert_allclose(
+            [item["value"] for item in result["prr"]],
+            [item["value"] for item in reversed_result["prr"]], atol=1e-6,
         )
 
 

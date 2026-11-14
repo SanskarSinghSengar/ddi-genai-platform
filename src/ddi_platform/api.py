@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -19,6 +20,9 @@ from ddi_platform.application.explanation import generate_explanation, local_sum
 from ddi_platform.application.predictor import DDIModelService
 from ddi_platform.application.rag import EvidenceIndex, build_evidence_index
 from ddi_platform.application.name_resolver import PubChemNameResolver
+from ddi_platform.application.medicine_store import MedicineStore
+from ddi_platform.application.medicine_importer import MedicineImporter
+from ddi_platform.application.identity_catalog import IdentityCatalog
 
 logger = logging.getLogger(__name__)
 
@@ -42,6 +46,10 @@ class PairRequest(BaseModel):
 class ResolveRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     identifier: str = Field(min_length=1, max_length=10000)
+
+
+class MedicineImportRequest(BaseModel):
+    names: list[str] = Field(min_length=1, max_length=100)
 
 
 class ExplanationRequest(PairRequest):
@@ -85,6 +93,9 @@ def _resolve(catalog: DrugCatalog, identifier: str) -> DrugProfile:
 
 def _predict(app: FastAPI, pair: PairRequest) -> tuple[DrugProfile, DrugProfile, dict[str, Any]]:
     drug_a, drug_b = _resolve(app.state.catalog, pair.drug_a), _resolve(app.state.catalog, pair.drug_b)
+    for side, profile in (("Drug A", drug_a), ("Drug B", drug_b)):
+        if profile.drug_id not in app.state.catalog.by_id:
+            raise HTTPException(status_code=422, detail=f"{side} does not resolve to an exact model profile in the supplied dataset.")
     try:
         prediction = app.state.predictor.predict(drug_a, drug_b)
     except (ValueError, RuntimeError) as exc:
@@ -109,6 +120,12 @@ async def lifespan(app: FastAPI):
         Path(os.getenv("DDI_PUBCHEM_CACHE", ROOT / "artifacts/cache/pubchem_names.json"))
     )
     app.state.name_resolver.apply_cached_names(app.state.catalog)
+    database_path = Path(os.getenv("DDI_MEDICINE_DB", ROOT / "artifacts/medicine_catalog/medicines.sqlite3"))
+    app.state.medicine_store = MedicineStore(database_path)
+    app.state.medicine_importer = MedicineImporter(app.state.medicine_store, model_catalog=app.state.catalog)
+    app.state.identity_catalog = IdentityCatalog(
+        ROOT / "reports/ingredient_brand_mapping_20261112", app.state.catalog, app.state.medicine_store
+    )
     app.state.analyses = {}
     if all((RAG_INDEX_DIR / name).is_file() for name in ("chunks.jsonl", "tfidf_vectors.npz", "vectorizer.pkl")):
         app.state.evidence = EvidenceIndex.load(RAG_INDEX_DIR)
@@ -120,6 +137,41 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="DDI Intelligence Platform", version="0.1.0", lifespan=lifespan)
 origins = [item.strip() for item in os.getenv("DDI_CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if item.strip()]
 app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"], allow_headers=["*"])
+
+
+@app.get("/identities/search")
+def search_identities(mode: str = Query(pattern="^(medicine|salt)$"), q: str = Query(default="", max_length=300),
+                      limit: int = Query(default=25, ge=1, le=100), offset: int = Query(default=0, ge=0)) -> dict[str, Any]:
+    """Search local verified medicine/product names or the complete dataset structure set."""
+    return app.state.identity_catalog.search(mode, q, limit, offset)
+
+
+@app.get("/identities/compatibility/check")
+def check_identity_compatibility(drug_a: str = Query(min_length=1, max_length=200),
+                                 drug_b: str = Query(min_length=1, max_length=200)) -> dict[str, Any]:
+    return app.state.identity_catalog.compatibility(drug_a, drug_b)
+
+
+@app.get("/identities/{identity_id:path}")
+def identity_details(identity_id: str) -> dict[str, Any]:
+    item = app.state.identity_catalog.detail(identity_id)
+    if item is None:
+        raise HTTPException(status_code=404, detail="Identity not found in the local catalogue.")
+    return item
+
+
+@app.get("/knowledge/medicines")
+def knowledge_medicines(q: str = Query(default="", max_length=200), limit: int = Query(default=25, ge=1, le=100),
+                        offset: int = Query(default=0, ge=0), model_supported: bool | None = None) -> dict[str, Any]:
+    """Search only the local API-backed knowledge store; never calls remote APIs."""
+    return app.state.medicine_store.search(q, limit, offset, model_supported=model_supported)
+
+
+@app.post("/knowledge/medicines/import")
+def import_knowledge_medicines(request: MedicineImportRequest) -> dict[str, Any]:
+    """Explicitly import names from external sources (separate from dropdown search)."""
+    results = app.state.medicine_importer.import_batch(request.names, max_items=100)
+    return {"results": [result.__dict__ for result in results], "counts": app.state.medicine_store.counts()}
 
 
 @app.get("/health")
@@ -175,6 +227,163 @@ def search_drugs(
         "resolved_names_cached": app.state.name_resolver.resolved_count,
     })
     return result
+
+
+@app.get("/medicines/search")
+def search_medicines(q: str = Query(default="", max_length=200), limit: int = Query(default=20, ge=1, le=100),
+                     offset: int = Query(default=0, ge=0)) -> dict[str, Any]:
+    """Search the unique, exact-profile, single-ingredient generic medicine catalogue."""
+    identities = app.state.identity_catalog
+    term = " ".join(q.casefold().split())
+    grouped: dict[str, dict[str, Any]] = {}
+
+    def normalize(value: Any) -> str:
+        return " ".join(str(value or "").casefold().split())
+
+    def looks_like_combination(value: Any) -> bool:
+        normalized = normalize(value)
+        return bool(re.search(r"\s(?:/|\+|;)\s|\b(?:and|plus)\b", normalized))
+
+    # Each verified, single-ingredient RxNorm product is reduced to its exact
+    # dataset structure/profile. Strengths and dosage forms therefore collapse.
+    for product in identities.products.values():
+        item = identities._product_item(product)
+        structure_ids = sorted(set(item.get("structure_ids", [])))
+        ingredients = sorted({normalize(value) for value in item.get("ingredients", []) if normalize(value)})
+        if item.get("combination_product") or len(structure_ids) != 1 or len(ingredients) != 1:
+            continue
+        structure_id = structure_ids[0]
+        structure = identities.structures.get(structure_id)
+        profile_id = structure.get("model_profile_id") if structure else None
+        profile = identities.catalog.by_id.get(profile_id) if profile_id else None
+        if (not profile or not structure.get("model_profile_exact_match")
+                or not item.get("model_profile_exact_match") or not item.get("model_compatible")):
+            continue
+        candidate = grouped.setdefault(profile_id, {
+            "profile_id": profile_id, "structure": structure, "name_counts": {},
+            "aliases": set(), "brand_aliases": set(), "product_rxcuis": set(),
+        })
+        generic_name = next(value for value in item.get("ingredients", []) if normalize(value))
+        name_key = normalize(generic_name)
+        candidate["name_counts"][name_key] = candidate["name_counts"].get(name_key, 0) + 1
+        candidate["aliases"].add(generic_name)
+        candidate["aliases"].update(structure.get("synonyms", []))
+        candidate["brand_aliases"].update(item.get("brand_names", []))
+        candidate["product_rxcuis"].add(str(item.get("product_rxcui")))
+
+    # Verified local catalogue aliases and product relationships are also
+    # reusable, but are admitted only after IdentityCatalog resolves their exact
+    # structure to one of the existing model profiles.
+    store = getattr(app.state, "medicine_store", None)
+    if store is not None:
+        first_page = store.search("", limit=100, offset=0)
+        records = list(first_page["items"])
+        while len(records) < first_page["total"]:
+            page = store.search("", limit=100, offset=len(records))
+            if not page["items"]:
+                break
+            records.extend(page["items"])
+        for record in records:
+            if (record.get("verification_status") != "verified"
+                    or not record.get("rxnorm_rxcui")
+                    or looks_like_combination(record.get("generic_name"))):
+                continue
+            item = identities.detail(f"medicine:{record['medicine_id']}")
+            if not item or item.get("kind") != "product" or not item.get("model_profile_exact_match"):
+                continue
+            profile_id = item.get("model_profile_id")
+            candidate = grouped.get(profile_id)
+            if not candidate:
+                structure = next((entry for entry in identities.structures.values()
+                                  if entry.get("model_profile_id") == profile_id
+                                  and entry.get("model_profile_exact_match")), None)
+                if not structure:
+                    continue
+                candidate = grouped.setdefault(profile_id, {
+                    "profile_id": profile_id, "structure": structure, "name_counts": {},
+                    "aliases": set(), "brand_aliases": set(), "product_rxcuis": set(),
+                })
+            generic_name = str(record.get("generic_name") or "").strip()
+            if not generic_name:
+                continue
+            candidate["name_counts"][normalize(generic_name)] = candidate["name_counts"].get(normalize(generic_name), 0) + 1
+            candidate["aliases"].add(generic_name)
+            candidate["aliases"].update(alias.get("alias", "") for alias in record.get("aliases", [])
+                                         if alias.get("alias") and not looks_like_combination(alias.get("alias")))
+            if record.get("brand_name"):
+                candidate["brand_aliases"].add(record["brand_name"])
+            candidate["product_rxcuis"].add(str(record["rxnorm_rxcui"]))
+
+    # Resolve the display name from the most frequently repeated verified
+    # RxNorm generic ingredient label for each exact structure.
+    catalogue = []
+    for candidate in grouped.values():
+        name_key = sorted(candidate["name_counts"].items(), key=lambda pair: (-pair[1], pair[0]))[0][0]
+        original_name = next((alias for alias in candidate["aliases"] if normalize(alias) == name_key), name_key)
+        display_name = original_name.strip().title()
+        structure = candidate["structure"]
+        aliases = {value.strip() for value in candidate["aliases"] | candidate["brand_aliases"] if value and value.strip()}
+        catalogue.append({
+            "identity_id": structure["identity_id"], "kind": "product", "display_name": display_name,
+            "generic_name": display_name, "canonical_name": display_name, "aliases": sorted(aliases, key=str.casefold),
+            "synonyms": sorted(aliases, key=str.casefold), "brand_names": [], "ingredients": [],
+            "combination_product": False, "structure_id": structure["structure_id"],
+            "structure_ids": [structure["structure_id"]], "smiles": structure["smiles"],
+            "model_profile_id": candidate["profile_id"], "model_profile_exact_match": True,
+            "model_compatible": True, "compatibility_reason": None,
+            "pubchem_resolved": structure.get("pubchem_resolved", False),
+            "verification_status": "verified_single_ingredient_medicine",
+            "medicine_label": "Verified generic medicine", "product_count": len(candidate["product_rxcuis"]),
+            "source": ["ingredient_brand_mapping.csv", "RxNorm", "dataset_structure_inventory.csv"],
+        })
+
+    if term:
+        catalogue = [item for item in catalogue if any(
+            term in normalize(value)
+            for value in [item["display_name"], *item["aliases"], item["structure_id"]]
+            if value
+        )]
+    items = sorted(catalogue, key=lambda item: (normalize(item["display_name"]), item["identity_id"]))
+    total = len(items)
+    page = items[offset:offset + limit]
+    return {"items": page, "total": total, "offset": offset, "limit": limit,
+            "has_more": offset + len(page) < total, "catalog_total": len(grouped),
+            "lookup_status": "local" if page else "no_matches",
+            "source": "local verified RxNorm single-ingredient catalogue with exact model profiles"}
+
+
+def _medicine_search_item(profile: DrugProfile, item: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Serialize a named, supported local structure without inventing formulation data."""
+    from ddi_platform.molecular.graph import smiles_to_graph
+
+    smiles_to_graph(profile.smiles)
+    result = {**(item or app.state.catalog.serialize(profile))}
+    result.update({
+        "product_name": profile.display_name,
+        "active_ingredient": profile.display_name if profile.display_name_kind == "common_generic" else None,
+        "dose_form": None,
+        "predictable": True,
+        "resolution_note": "Verified structure matched to a local model profile.",
+    })
+    return result
+
+
+@app.get("/medicines/catalog")
+def supported_medicines(limit: int = Query(default=100, ge=1, le=100), offset: int = Query(default=0, ge=0)) -> dict[str, Any]:
+    """Return the locally supported, named and RDKit-valid model catalogue only."""
+    catalog = app.state.catalog
+    profiles = [profile for profile in catalog.by_canonical.values() if profile.display_name and profile.pubchem_cid]
+    profiles.sort(key=lambda profile: (profile.display_name.casefold(), profile.drug_id))
+    total = len(profiles)
+    selected = profiles[offset:offset + limit]
+    items = []
+    for profile in selected:
+        try:
+            items.append(_medicine_search_item(profile))
+        except (TypeError, ValueError):
+            continue
+    return {"items": items, "total": total, "offset": offset, "limit": limit,
+            "has_more": offset + limit < total, "source": "verified local model catalogue"}
 
 
 @app.post("/drugs/resolve")

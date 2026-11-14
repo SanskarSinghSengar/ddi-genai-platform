@@ -389,6 +389,55 @@ class PubChemNameResolver:
             return [catalog.by_canonical[key] for key in found]
         return []
 
+    def rxnorm_candidates(self, query: str) -> list[dict[str, Any]] | None:
+        """Search RxNorm names; results require explicit user selection.
+
+        RxNorm is used for product/ingredient identity only. Structures are
+        attached later through PubChem and an exact local catalog match.
+        """
+        if os.getenv("DDI_RXNORM_LOOKUP", "true").casefold() in {"0", "false", "no"}:
+            return None
+        key = "rxnorm:" + " ".join(query.casefold().split())
+        with self._lock:
+            cached = self.cache.get(key)
+        if cached and cached.get("status") == "resolved":
+            return list(cached.get("items", []))
+        safe = quote(query.strip(), safe="")
+        payload = self._rxnorm_request(f"approximateTerm.json?term={safe}&maxEntries=12")
+        if payload is None:
+            return None
+        concepts = (((payload.get("approximateGroup") or {}).get("candidate")) or [])
+        results = []
+        for concept in concepts:
+            rxcui = str(concept.get("rxcui", ""))
+            if not rxcui:
+                continue
+            detail = self._rxnorm_request(f"rxcui/{quote(rxcui, safe='')}/allProperties.json?prop=all")
+            props = (((detail or {}).get("propConceptGroup") or {}).get("propConcept")) or []
+            names = {str(p.get("propName")): str(p.get("propValue", "")) for p in props}
+            results.append({
+                "rxcui": rxcui, "name": str(concept.get("name", "")),
+                "tty": str(concept.get("tty", "")), "score": concept.get("score"),
+                "ingredients": names.get("Active Ingredient", ""),
+                "dose_form": names.get("Dose Form", ""), "brand": names.get("Brand Name", ""),
+            })
+        with self._lock:
+            self.cache[key] = {"status": "resolved", "items": results}
+            self._persist()
+        return results
+
+    @staticmethod
+    def _rxnorm_request(path: str) -> dict[str, Any] | None:
+        if os.getenv("DDI_RXNORM_LOOKUP", "true").casefold() in {"0", "false", "no"}:
+            return None
+        request = Request(f"https://rxnav.nlm.nih.gov/REST/{path}", headers={"User-Agent": "DDI-Platform/0.1"})
+        try:
+            with urlopen(request, timeout=3.0) as response:
+                return json.loads(response.read())
+        except (HTTPError, URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
+            logger.info("RxNorm lookup unavailable: %s", exc)
+            return None
+
     @property
     def resolved_count(self) -> int:
         with self._lock:

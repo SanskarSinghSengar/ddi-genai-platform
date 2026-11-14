@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { DrugPicker } from './DrugPicker.jsx';
+import { API_BASE_URL, apiRequest } from './api.js';
 import { formatProbabilityPercent } from './formatting.js';
 import './style.css';
 
-const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
+const API = API_BASE_URL;
 
 function App() {
   const [a, setA] = useState(null), [b, setB] = useState(null);
@@ -15,9 +16,10 @@ function App() {
     setBusy(true); setError(''); setResult(null);
     let analysisId = null;
     try {
-      const response = await fetch(`${API}/predict`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ drug_a: a.drug_id, drug_b: b.drug_id }) });
-      const payload = await response.json();
-      if (!response.ok) throw new Error(payload.detail || 'Analysis failed');
+      const checkParams = new URLSearchParams({ drug_a: a.identity_id, drug_b: b.identity_id });
+      const check = await apiRequest(`/identities/compatibility/check?${checkParams}`);
+      if (!check.compatible) throw new Error(check.reason || 'This pair is not supported by the model.');
+      const payload = await apiRequest('/predict', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ drug_a: check.drug_a.model_profile_id, drug_b: check.drug_b.model_profile_id }) });
       analysisId = payload.analysis_id;
       const { analysis_id: id, ...prediction } = payload;
       setResult({ analysis_id: id, prediction, evidence: [], evidence_status: 'pending', genai_explanation: { status: 'pending', message: 'Evidence lookup and optional explanation are running separately.' }, interpretation: { summary: 'Model prediction is ready; source retrieval is in progress.' } });
@@ -25,9 +27,7 @@ function App() {
     finally { setBusy(false); }
     if (analysisId) {
       try {
-        const response = await fetch(`${API}/explain`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ analysis_id: analysisId }) });
-        const payload = await response.json();
-        if (!response.ok) throw new Error(payload.detail || 'Explanation unavailable');
+        const payload = await apiRequest('/explain', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ analysis_id: analysisId }) });
         setResult(current => current?.analysis_id === analysisId ? { ...current, ...payload } : current);
       } catch (e) {
         setResult(current => current?.analysis_id === analysisId ? { ...current, evidence_status: 'unavailable', genai_explanation: { status: 'unavailable', message: e.message || 'Evidence explanation unavailable.' } } : current);
@@ -43,9 +43,11 @@ function App() {
   return <main>
     <header><div className="brand">DDI <span>INTELLIGENCE</span></div><div className="header-meta">Multimodal research platform <span className="status-dot"/> model ready</div></header>
     <section className="hero"><p className="eyebrow">PREDICTION · EVIDENCE · TRANSPARENCY</p><h1>Explore a drug pair</h1><p>Select structures from the supplied dataset catalog. The trained model estimates severity, side effects, and PRR; retrieval and optional generation are separate from prediction.</p>
-      <div className="selectors"><DrugPicker title="DRUG A" value={a} onSelect={setA}/><div className="plus">+</div><DrugPicker title="DRUG B" value={b} onSelect={setB}/></div>
-      <button className="primary" disabled={!a || !b || busy || a.drug_id === b.drug_id} onClick={analyze}>{busy ? 'Analyzing…' : 'Analyze interaction'} <span>→</span></button>
-      {a?.drug_id === b?.drug_id && <small className="error">Choose two different structures.</small>}{error && <p className="error">{error}</p>}
+      <div className="selectors"><DrugPicker title="DRUG A" value={a} otherValue={b} onSelect={setA}/><div className="plus">+</div><DrugPicker title="DRUG B" value={b} otherValue={a} onSelect={setB}/></div>
+      <button className="primary" disabled={!a || !b || busy || !a.model_compatible || !b.model_compatible || a.model_profile_id === b.model_profile_id} onClick={analyze}>{busy ? 'Analyzing…' : 'Analyze interaction'} <span>→</span></button>
+      {a && !a.model_compatible && <small className="error">Drug A is not prediction compatible: {a.compatibility_reason || 'no exact model profile was resolved'}.</small>}
+      {b && !b.model_compatible && <small className="error">Drug B is not prediction compatible: {b.compatibility_reason || 'no exact model profile was resolved'}.</small>}
+      {a?.model_profile_id && a.model_profile_id === b?.model_profile_id && <small className="error">Choose two different chemical structures.</small>}{error && <p className="error">{error}</p>}
     </section>
     <div className="notice"><b>Research decision support only.</b> Model predictions are not clinical evidence or patient-level risk. They do not replace a physician or pharmacist.</div>
     {prediction && <section className="results">

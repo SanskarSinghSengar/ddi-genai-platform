@@ -1,0 +1,53 @@
+export const architectureFacts = {
+  modelName: 'MultiTaskDDIModel',
+  severityClasses: ['Major', 'Moderate', 'Minor'],
+  atomFeatures: [
+    ['Atomic number', 'Element identity represented as an integer category.'],
+    ['Degree', 'Number of directly connected neighboring atoms.'],
+    ['Formal charge', 'Integer formal charge on the atom.'],
+    ['Hybridization ID', 'RDKit hybridization category ID.'],
+    ['Aromaticity', 'Whether the atom is aromatic (0 or 1).'],
+    ['Ring membership', 'Whether the atom belongs to a ring (0 or 1).'],
+    ['Attached hydrogen count', 'Total hydrogen count including neighboring atoms.'],
+  ],
+  bondFeatures: [
+    ['Bond type ID', 'RDKit bond type category ID.'],
+    ['Conjugation', 'Whether the bond is conjugated (0 or 1).'],
+    ['Ring membership', 'Whether the bond belongs to a ring (0 or 1).'],
+    ['Stereochemistry ID', 'RDKit bond stereo category ID.'],
+  ],
+  gnnOperations: [
+    { title: 'Seven atom-category embeddings', dims: '7 categories × 64 values → 64', detail: 'Each categorical atom feature selects a learned 64-wide embedding. The seven vectors are summed for each atom.', kind: 'input' },
+    { title: 'Atom normalization and activation', dims: '64 → 64', detail: 'LayerNorm stabilizes the summed atom representation; SiLU adds a nonlinear transformation.', kind: 'atom' },
+    { title: 'Four bond-category embeddings', dims: '4 categories × 64 values → 64', detail: 'Bond type, conjugation, ring membership, and stereochemistry each select a learned 64-wide embedding. The four vectors are summed per directed edge.', kind: 'edge' },
+    { title: 'Bond normalization and activation', dims: '64 → 64', detail: 'LayerNorm and SiLU produce the edge representation consumed by message construction.', kind: 'edge' },
+    { title: 'Message construction', dims: 'source atom 64 + bond 64 → 128', detail: 'For each directed bond, concatenate the source atom state with that bond’s edge embedding.', kind: 'message' },
+    { title: 'Message MLP', dims: '128 → 64 → 64', detail: 'Linear(128→64), SiLU, then Linear(64→64) transforms each source-and-bond message.', kind: 'message' },
+    { title: 'Incoming-message aggregation', dims: 'many messages → 64 per destination atom', detail: 'Sum messages by destination atom, then divide by incoming degree. Atoms with no incoming edges receive a zero aggregate.', kind: 'aggregate' },
+    { title: 'State and aggregate concatenation', dims: 'previous atom state 64 + aggregate 64 → 128', detail: 'Join each atom’s previous state with the mean incoming message.', kind: 'update' },
+    { title: 'Residual node update', dims: '128 → 64; add prior 64', detail: 'Linear(128→64), SiLU, dropout module, residual addition to the previous node state, then LayerNorm. The actual encoder is instantiated with dropout 0.0.', kind: 'update' },
+    { title: 'Second message-passing layer', dims: 'same sequence and widths as layer 1', detail: 'The same architecture is applied again with its own learned parameters, updating every atom from its neighbors.', kind: 'layer2' },
+    { title: 'Mean graph pooling', dims: 'N atom states × 64 → 64', detail: 'Average the final state of every atom in the molecule. Disconnected components remain in the same graph and contribute their atoms to this mean.', kind: 'pool' },
+    { title: 'Graph projection', dims: '64 → 64', detail: 'LayerNorm, Linear(64→64), and SiLU produce the final molecular graph representation.', kind: 'output' },
+  ],
+  guidedStages: [
+    { id: 'selection', tab: 'inputs', title: 'Drug Selection', dimension: 'catalog ID / SMILES + profile fields', detail: 'The API resolves a selected catalog ID or SMILES into a structure profile. Names are display labels; the model consumes the structure and selected pharmacology fields.' },
+    { id: 'graph', tab: 'graph', title: 'Molecular Graph', dimension: 'N atoms × 7 features; E directed edges × 4 features', detail: 'RDKit sanitizes the SMILES and builds atom features plus two directed edges for each chemical bond. The screen graph is illustrative, not the selected molecule.' },
+    { id: 'gnn1', tab: 'gnn', title: 'GNN Layer 1', dimension: 'atom state 64; edge state 64', detail: 'Atom and bond categories are embedded, then source-and-bond messages are transformed, aggregated by destination degree, and added through a residual node update.' },
+    { id: 'gnn2', tab: 'gnn', title: 'GNN Layer 2', dimension: '64-wide atom states and messages', detail: 'A second bond-aware message-passing layer repeats the same operations with its own learned weights.' },
+    { id: 'pool', tab: 'gnn', title: 'Graph Pooling', dimension: 'N × 64 → 64 molecular vector', detail: 'The final atom states are averaged across all atoms, then projected by LayerNorm, Linear(64→64), and SiLU.' },
+    { id: 'pharma', tab: 'pharma', title: 'Pharmacology Encoder', dimension: '115 input features → 128 representation', detail: 'TF-IDF/SVD Indication and Warning features, CYP slots, and missingness flags form a 115-wide vector; the encoder maps it to 128 dimensions.' },
+    { id: 'fusion', tab: 'pair', title: 'Per-Drug Fusion', dimension: '64 graph + 128 pharmacology → 128', detail: 'Concatenate the graph and pharmacology vectors for each drug, then apply Linear(192→128), GELU, and LayerNorm.' },
+    { id: 'pair', tab: 'pair', title: 'Pair Encoder', dimension: 'A+B, abs(A−B), A×B → 384 → 128 → 64', detail: 'Sum, absolute difference, and elementwise product make a swap-invariant 384-wide pair vector, which the pair MLP projects to 64.' },
+    { id: 'heads', tab: 'predictions', title: 'Prediction Heads', dimension: '64 → 3 severity + 50 side-effect + 50 PRR outputs', detail: 'Three linear heads produce severity logits, side-effect logits, and PRR values. The displayed example outputs are synthetic demonstration values.' },
+  ],
+};
+
+export const tabs = [
+  { id: 'inputs', label: 'Drug Inputs', icon: '01' },
+  { id: 'graph', label: 'Molecular Graph', icon: '02' },
+  { id: 'gnn', label: 'GNN Layers', icon: '03' },
+  { id: 'pharma', label: 'Pharmacology', icon: '04' },
+  { id: 'pair', label: 'Pair Encoder', icon: '05' },
+  { id: 'predictions', label: 'Predictions', icon: '06' },
+];
