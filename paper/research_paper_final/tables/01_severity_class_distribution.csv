@@ -1,0 +1,4 @@
+severity_class,count,fraction_of_training_rows,training_rows
+Major,4086,0.2673383930908139,15284
+Minor,630,0.041219576027218006,15284
+Moderate,10568,0.6914420308819681,15284

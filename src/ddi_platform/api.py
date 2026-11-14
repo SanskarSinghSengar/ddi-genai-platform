@@ -178,8 +178,13 @@ def import_knowledge_medicines(request: MedicineImportRequest) -> dict[str, Any]
 def health() -> dict[str, Any]:
     ready = hasattr(app.state, "predictor")
     provider = os.getenv("DDI_LLM_PROVIDER", "none").strip().lower()
-    llm_ready = bool(os.getenv("DDI_LLM_MODEL")) and (
-        provider == "ollama" or (provider == "openai" and bool(os.getenv("DDI_LLM_API_KEY")))
+    model_configured = bool(os.getenv("DDI_LLM_MODEL", "").strip())
+    llm_ready = model_configured and (
+        provider == "ollama"
+        or (provider == "openai" and bool(os.getenv("DDI_LLM_API_KEY", "").strip()))
+        or (provider == "gemini" and bool(
+            os.getenv("GEMINI_API_KEY", "").strip() or os.getenv("DDI_LLM_API_KEY", "").strip()
+        ))
     )
     return {"status": "ready" if ready else "starting", "model_loaded": ready,
             "llm_provider": provider, "llm_configured": llm_ready,

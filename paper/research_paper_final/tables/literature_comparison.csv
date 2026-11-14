@@ -1,0 +1,10 @@
+work,year,method,dataset_or_task,verified_identifier,comparison_note
+Deep learning improves prediction of drug-drug and drug-food interactions,2018,DeepDDI neural interaction type prediction,Published DDI and DDI-food interaction types,10.1073/pnas.1803294115,Different task and protocol
+A multimodal deep learning framework for predicting drug-drug interaction events,2020,DDIMDL feature-specific DNN fusion,Substructures targets enzymes pathways and DDI events,10.1093/bioinformatics/btaa501,Different dataset and protocol
+SSI-DDI,2021,Substructure interaction graph learning,Multi-type DDI prediction,10.1093/bib/bbab133,Different label space
+How Attentive Are Graph Attention Networks,2022,GATv2 operator,General graph benchmarks,OpenReview F72ximsx7C1,Architectural baseline inspiration only
+DDI-KGAT,2024,Knowledge graph attention,KEGG DDI prediction,10.1109/ACCESS.2024.3483993,Different graph and task
+MMDDI-MGPFF,2024,Molecular graph plus pharmacological fusion,DDI event prediction,10.1109/BIBM62325.2024.10822838,Related multimodal work; not a reproduction
+MultiPT-DDI,2024,Probability transfer multimodal representation,DDI prediction,10.1109/BIBM62325.2024.10822124,Author/page metadata unavailable in accessible record
+MRLF-DDI,2026,Multi-view representation learning,DDI event prediction,10.1109/JBHI.2025.3592643,Online 2025; issue 2026; not comparable
+Feature-Attentive GATv2,2026,Feature attention and graph attention,DDI prediction,10.1109/ISEAE69422.2026.11544474,Different experiment; not reproduced

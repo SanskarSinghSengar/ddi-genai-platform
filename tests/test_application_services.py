@@ -202,6 +202,201 @@ class ExplanationProviderTests(unittest.TestCase):
             "DDI_LLM_API_KEY": "test-secret-key-never-log", "DDI_LLM_TIMEOUT_SECONDS": "3",
         })
 
+    @staticmethod
+    def _gemini_response(content: str) -> io.BytesIO:
+        envelope = {"candidates": [{"content": {"parts": [{"text": content}]}}]}
+        return io.BytesIO(json.dumps(envelope).encode())
+
+    @staticmethod
+    def _valid_explanation(citation: str = "S1") -> str:
+        return json.dumps({"summary": f"Model estimate with context [{citation}]", "severity_explanation": "Model score only.",
+                           "top_side_effects": [], "evidence_quality": "Limited dataset context.", "limitations": ["Not clinical advice."],
+                           "safety_note": "Research use only.", "citations": [citation]})
+
+    def test_gemini_request_uses_default_model_header_and_parses_response(self) -> None:
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret",
+                                       "DDI_LLM_API_KEY": "ignored-key", "DDI_LLM_TIMEOUT_SECONDS": "3"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", return_value=self._gemini_response(self._valid_explanation())) as open_url:
+            result = explanation.generate_explanation({"severity": {"label": "Moderate"}}, list(self.evidence))
+        request = open_url.call_args.args[0]
+        self.assertEqual(request.full_url, "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent")
+        self.assertEqual(request.get_header("X-goog-api-key"), "gemini-secret")
+        body = json.loads(request.data)
+        self.assertEqual(body["generationConfig"]["responseMimeType"], "application/json")
+        schema = body["generationConfig"]["responseSchema"]
+        self.assertEqual(schema["type"], "OBJECT")
+        self.assertEqual(set(schema["required"]), {"summary", "severity_explanation", "top_side_effects", "evidence_quality", "limitations", "safety_note", "citations"})
+        self.assertEqual(schema["properties"]["summary"]["type"], "STRING")
+        self.assertEqual(schema["properties"]["limitations"]["items"]["type"], "STRING")
+        effect_schema = schema["properties"]["top_side_effects"]["items"]
+        self.assertEqual(effect_schema["type"], "OBJECT")
+        self.assertEqual(set(effect_schema["required"]), {"event", "explanation", "citations"})
+        self.assertEqual(effect_schema["properties"]["citations"]["items"]["type"], "STRING")
+        self.assertEqual(result["status"], "available")
+        self.assertEqual(result["provider"], "gemini")
+        self.assertNotIn("gemini-secret", str(result))
+
+    def test_gemini_missing_key_is_diagnosed_and_correction_prompt_is_specific(self) -> None:
+        invalid = json.dumps({"summary": "Private response text", "severity_explanation": "x",
+                              "evidence_quality": "x", "limitations": [], "safety_note": "x", "citations": ["S1"]})
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", side_effect=[self._gemini_response(invalid), self._gemini_response(invalid)]) as open_url, \
+                self.assertLogs(explanation.logger, level="WARNING") as captured:
+            result = explanation.generate_explanation({}, list(self.evidence))
+        self.assertEqual(result["status"], "schema_validation_failed")
+        self.assertEqual(open_url.call_count, 2)
+        correction = json.loads(open_url.call_args_list[1].args[0].data)["contents"][-1]["parts"][0]["text"]
+        self.assertIn("validation category schema_validation_failed", correction)
+        self.assertIn("limitations (array of strings)", correction)
+        self.assertIn("JSON only", correction)
+        self.assertIn("allowed IDs: ['S1']", correction)
+        log_text = " ".join(captured.output)
+        self.assertIn("missing_keys=['top_side_effects']", log_text)
+        self.assertNotIn("Private response text", log_text)
+        self.assertNotIn("Verified evidence excerpt", log_text)
+        self.assertNotIn("gemini-secret", log_text)
+
+    def test_gemini_incorrect_nested_field_type_is_rejected_and_logged_structurally(self) -> None:
+        malformed = json.loads(self._valid_explanation())
+        malformed["top_side_effects"] = [{"event": "nausea", "explanation": "unsupported private text", "citations": "S1"}]
+        content = json.dumps(malformed)
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", side_effect=[self._gemini_response(content), self._gemini_response(content)]), \
+                self.assertLogs(explanation.logger, level="WARNING") as captured:
+            result = explanation.generate_explanation({}, list(self.evidence))
+        self.assertEqual(result["status"], "schema_validation_failed")
+        log_text = " ".join(captured.output)
+        self.assertIn("nested_array_entries_valid=False", log_text)
+        self.assertNotIn("unsupported private text", log_text)
+        self.assertNotIn("gemini-secret", log_text)
+
+    def test_gemini_correction_attempt_can_recover_to_valid_response(self) -> None:
+        invalid = json.dumps({"summary": "Missing required fields"})
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", side_effect=[
+                    self._gemini_response(invalid), self._gemini_response(self._valid_explanation())
+                ]) as open_url:
+            result = explanation.generate_explanation({}, list(self.evidence))
+        self.assertEqual(result["status"], "available")
+        self.assertEqual(open_url.call_count, 2)
+        retry_body = json.loads(open_url.call_args_list[1].args[0].data)
+        self.assertIn("JSON only", retry_body["contents"][-1]["parts"][0]["text"])
+        self.assertIn("allowed IDs: ['S1']", retry_body["contents"][-1]["parts"][0]["text"])
+
+    def test_gemini_prompt_distinguishes_individual_and_pair_evidence_and_limits_claims(self) -> None:
+        evidence = [{**self.evidence[0], "drug_ids": ["drug-a"]}]
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", return_value=self._gemini_response(self._valid_explanation())) as open_url:
+            explanation.generate_explanation({"severity": {"label": "Moderate"}}, evidence)
+        request_body = json.loads(open_url.call_args.args[0].data)
+        prompt = request_body["systemInstruction"]["parts"][0]["text"]
+        input_data = json.loads(request_body["contents"][0]["parts"][0]["text"])
+        self.assertIn("Two individual-drug excerpts do not establish an interaction", prompt)
+        self.assertIn("pair-specific evidence is insufficient", prompt)
+        self.assertIn("60–100 words", prompt)
+        self.assertEqual(input_data["evidence"][0]["evidence_scope"], "individual_drug")
+
+    def test_unsupported_pair_claim_from_individual_evidence_is_rejected(self) -> None:
+        unsupported = json.loads(self._valid_explanation())
+        unsupported["summary"] = "These drugs interact to increase bleeding [S1]."
+        self.assertEqual(explanation._invalid_content(json.dumps(unsupported), {"S1"}), "unsupported_pair_claim")
+        self.assertEqual(explanation._invalid_content(json.dumps(unsupported), {"S1"}, pair_specific_citations={"S2"}), "unsupported_pair_claim")
+        self.assertIsNone(explanation._invalid_content(json.dumps(unsupported), {"S1"}, pair_specific_citations={"S1"}))
+
+    def test_duplicate_citations_in_a_claim_are_rejected_without_dropping_them(self) -> None:
+        duplicate = json.loads(self._valid_explanation())
+        duplicate["summary"] = "The excerpt reports a pharmacology fact [S1] [S1]."
+        self.assertEqual(explanation._invalid_content(json.dumps(duplicate), {"S1"}), "duplicate_citations")
+        duplicate["summary"] = "The excerpt reports a pharmacology fact [S9]."
+        self.assertEqual(explanation._invalid_content(json.dumps(duplicate), {"S1"}), "citation_validation_failed")
+
+    def test_uncited_pharmacology_claim_is_rejected_but_insufficiency_is_allowed(self) -> None:
+        uncited = json.loads(self._valid_explanation())
+        uncited["summary"] = "The excerpt describes a metabolic interaction."
+        self.assertEqual(explanation._invalid_content(json.dumps(uncited), {"S1"}), "uncited_evidence_claim")
+        uncited["summary"] = "No evidence of renal toxicity is available."
+        self.assertEqual(explanation._invalid_content(json.dumps(uncited), {"S1"}), "uncited_evidence_claim")
+        uncited["summary"] = "The excerpt describes a metabolic interaction [S1]."
+        self.assertIsNone(explanation._invalid_content(json.dumps(uncited), {"S1"}))
+        for statement in (
+            "No pair-specific evidence is available.",
+            "No direct interaction evidence was retrieved.",
+            "The available evidence is insufficient to establish an interaction.",
+            "Retrieved sources do not establish a specific interaction.",
+            "There is insufficient evidence to characterize this drug pair.",
+        ):
+            with self.subTest(statement=statement):
+                uncited["summary"] = statement
+                self.assertIsNone(explanation._invalid_content(json.dumps(uncited), {"S1"}))
+
+    def test_uncited_rejection_diagnostics_and_correction_are_structural(self) -> None:
+        claim = "The excerpt describes a metabolic interaction."
+        invalid = json.loads(self._valid_explanation())
+        invalid["summary"] = claim
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", side_effect=[
+                    self._gemini_response(json.dumps(invalid)), self._gemini_response(self._valid_explanation())
+                ]) as open_url, self.assertLogs(explanation.logger, level="WARNING") as captured:
+            result = explanation.generate_explanation({}, list(self.evidence))
+        self.assertEqual(result["status"], "available")
+        log_text = " ".join(captured.output)
+        self.assertIn("uncited_claim_locations=[{'field': 'summary', 'sentence_index': 1}]", log_text)
+        self.assertNotIn(claim, log_text)
+        self.assertNotIn("Verified evidence excerpt", log_text)
+        self.assertNotIn("gemini-secret", log_text)
+        correction = json.loads(open_url.call_args_list[1].args[0].data)["contents"][-1]["parts"][0]["text"]
+        self.assertIn("Explicit evidence-insufficiency statements", correction)
+        self.assertIn("summary sentence 1", correction)
+
+    def test_insufficient_evidence_still_uses_existing_fallback(self) -> None:
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen") as open_url:
+            result = explanation.generate_explanation({"severity": {"label": "Moderate"}}, [])
+        self.assertEqual(result["status"], "insufficient_evidence")
+        self.assertFalse(open_url.called)
+        fallback = local_summary({"severity": {"label": "Moderate", "probability": 0.6}}, [])
+        self.assertEqual(fallback["status"], "insufficient_evidence")
+        self.assertIn("No sufficiently relevant evidence", fallback["evidence_note"])
+
+    def test_gemini_uses_compatible_key_and_rejects_unretrieved_citations(self) -> None:
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "", "DDI_LLM_API_KEY": "fallback-key"}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen", side_effect=[self._gemini_response(self._valid_explanation("S9")), self._gemini_response(self._valid_explanation("S9"))]) as open_url, \
+                self.assertLogs(explanation.logger, level="WARNING"):
+            result = explanation.generate_explanation({}, list(self.evidence))
+        self.assertEqual(open_url.call_count, 2)
+        self.assertEqual(open_url.call_args_list[0].args[0].get_header("X-goog-api-key"), "fallback-key")
+        self.assertEqual(result["status"], "citation_validation_failed")
+
+    def test_gemini_provider_errors_timeout_and_malformed_response_are_safe(self) -> None:
+        cases = [
+            (self._http_error(401, "UNAUTHENTICATED", "bad key"), "authentication_error"),
+            (self._http_error(429, "RESOURCE_EXHAUSTED", "quota exceeded"), "quota_exceeded"),
+            (self._http_error(429, "RATE_LIMIT_EXCEEDED", "too many requests"), "rate_limited"),
+            (self._http_error(404, "NOT_FOUND", "model not found"), "model_unavailable"),
+            (TimeoutError(), "timeout"),
+            (io.BytesIO(b"not-json"), "malformed_response"),
+            (io.BytesIO(json.dumps({"candidates": []}).encode()), "malformed_response"),
+        ]
+        for response_or_error, expected in cases:
+            with self.subTest(status=expected), patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "gemini-secret"}, clear=False):
+                if isinstance(response_or_error, BaseException):
+                    manager = patch.object(explanation.urllib.request, "urlopen", side_effect=response_or_error)
+                else:
+                    manager = patch.object(explanation.urllib.request, "urlopen", return_value=response_or_error)
+                with manager:
+                    result = explanation.generate_explanation({}, list(self.evidence))
+            self.assertEqual(result["status"], expected)
+            self.assertNotIn("gemini-secret", str(result))
+
+    def test_gemini_unconfigured_uses_existing_deterministic_summary(self) -> None:
+        with patch.dict("os.environ", {"DDI_LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "", "DDI_LLM_API_KEY": "", "DDI_LLM_MODEL": ""}, clear=False), \
+                patch.object(explanation.urllib.request, "urlopen") as open_url:
+            result = explanation.generate_explanation({"severity": {"label": "Moderate", "probability": 0.6}}, list(self.evidence))
+        self.assertEqual(result["status"], "unavailable")
+        self.assertFalse(open_url.called)
+        fallback = local_summary({"severity": {"label": "Moderate", "probability": 0.6}}, list(self.evidence))
+        self.assertIn("Moderate", fallback["summary"])
+
     def test_http_failures_are_categorized_without_logging_secrets(self) -> None:
         cases = [
             (401, "invalid_api_key", "Incorrect API key provided: test-secret-key-never-log", "authentication_error"),
@@ -247,6 +442,23 @@ class ExplanationProviderTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("fastapi"), "FastAPI optional app dependency is not installed")
 class ApiIntegrationTests(unittest.TestCase):
+    def test_health_llm_readiness_matches_provider_configuration(self) -> None:
+        from ddi_platform import api
+
+        cases = [
+            ({"DDI_LLM_PROVIDER": "ollama", "DDI_LLM_MODEL": "local-model"}, True),
+            ({"DDI_LLM_PROVIDER": "ollama", "DDI_LLM_MODEL": " "}, False),
+            ({"DDI_LLM_PROVIDER": "openai", "DDI_LLM_MODEL": "model", "DDI_LLM_API_KEY": "key"}, True),
+            ({"DDI_LLM_PROVIDER": "openai", "DDI_LLM_MODEL": "model", "DDI_LLM_API_KEY": " "}, False),
+            ({"DDI_LLM_PROVIDER": "gemini", "DDI_LLM_MODEL": "gemini-model", "GEMINI_API_KEY": "key"}, True),
+            ({"DDI_LLM_PROVIDER": "gemini", "DDI_LLM_MODEL": "gemini-model", "GEMINI_API_KEY": "", "DDI_LLM_API_KEY": "fallback"}, True),
+            ({"DDI_LLM_PROVIDER": "gemini", "DDI_LLM_MODEL": "gemini-model", "GEMINI_API_KEY": "", "DDI_LLM_API_KEY": " "}, False),
+            ({"DDI_LLM_PROVIDER": "gemini", "DDI_LLM_MODEL": "", "GEMINI_API_KEY": "key"}, False),
+        ]
+        for environment, expected in cases:
+            with self.subTest(environment=environment), patch.dict("os.environ", environment, clear=True):
+                self.assertEqual(api.health()["llm_configured"], expected)
+
     def test_predict_api_preserves_all_binary_probability_values(self) -> None:
         from ddi_platform import api
         from ddi_platform.application.catalog import DrugProfile

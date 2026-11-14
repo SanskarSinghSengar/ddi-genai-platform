@@ -1,0 +1,67 @@
+\begin{table*}[t]
+\caption{Severity class-wise pooled OOF performance for all models. Supports are the same across models because the outer folds share rows.}\label{tab:classes}\centering\scriptsize
+\begin{tabular}{llrrrr}\toprule Model & Class & Precision & Recall & F1 & Support \\ \midrule
+ExtraTrees & Major & 0.5790 & 0.7868 & 0.6671 & 4,086 \\
+ExtraTrees & Minor & 0.4982 & 0.6762 & 0.5737 & 630 \\
+ExtraTrees & Moderate & 0.8947 & 0.7514 & 0.8168 & 10,568 \\
+Fingerprint Logistic & Major & 0.6650 & 0.8008 & 0.7266 & 4,086 \\
+Fingerprint Logistic & Minor & 0.3442 & 0.7556 & 0.4729 & 630 \\
+Fingerprint Logistic & Moderate & 0.9145 & 0.7772 & 0.8402 & 10,568 \\
+Fingerprint MLP & Major & 0.7542 & 0.8368 & 0.7934 & 4,086 \\
+Fingerprint MLP & Minor & 0.4840 & 0.7222 & 0.5796 & 630 \\
+Fingerprint MLP & Moderate & 0.9276 & 0.8612 & 0.8932 & 10,568 \\
+GATv2-inspired & Major & 0.5175 & 0.4121 & 0.4589 & 4,086 \\
+GATv2-inspired & Minor & 0.1133 & 0.5444 & 0.1875 & 630 \\
+GATv2-inspired & Moderate & 0.7707 & 0.6565 & 0.7090 & 10,568 \\
+P1 & Major & 0.7223 & 0.7335 & 0.7279 & 4,086 \\
+P1 & Minor & 0.5105 & 0.5397 & 0.5247 & 630 \\
+P1 & Moderate & 0.8810 & 0.8727 & 0.8768 & 10,568 \\
+\bottomrule\end{tabular}\end{table*}
+
+\begin{table*}[t]
+\caption{Five-fold mean $\pm$ sample standard deviation. These descriptive summaries are not confidence intervals.}\label{tab:foldmeans}\centering\scriptsize
+\begin{tabular}{lrrrr}\toprule Model & Severity accuracy & Severity Macro-F1 & Event micro-F1 & PRR RMSE \\ \midrule
+ExtraTrees & .7579$\pm$.0121 & .6851$\pm$.0152 & .5988$\pm$.0080 & 4.5389$\pm$.1224 \\
+Fingerprint Logistic & .7826$\pm$.0150 & .6798$\pm$.0146 & .7126$\pm$.0119 & 4.5935$\pm$.4023 \\
+Fingerprint MLP & .8489$\pm$.0251 & .7560$\pm$.0203 & .7446$\pm$.0079 & 4.4106$\pm$.1195 \\
+GATv2-inspired & .5870$\pm$.1130 & .4485$\pm$.1325 & .3530$\pm$.1532 & 4.7449$\pm$.0866 \\
+P1 & .8217$\pm$.0125 & .7096$\pm$.0132 & .7235$\pm$.0198 & 4.4610$\pm$.1181 \\
+\bottomrule\end{tabular}\end{table*}
+
+\begin{table}[t]
+\caption{Implementation-verified model configurations.}\label{tab:models}\centering\scriptsize
+\begin{tabularx}{\columnwidth}{lXX}\toprule Model & Representation & Prediction heads \\ \midrule
+ExtraTrees & Morgan, MACCS, 11 descriptors; symmetric pair features & Severity, 50 binary, 50 PRR \\
+Fingerprint Logistic & Morgan + MACCS pair vector & Three task heads \\
+Fingerprint MLP & Morgan + MACCS; 384/192 hidden units & Three task heads \\
+GATv2-inspired & Graph attention project baseline per run configuration & Three task heads \\
+P1 & Bond-aware graph + indication/warning/CYP pharmacology; symmetric fusion & Severity, 50 binary, 50 PRR \\
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[t]
+\caption{Selected P1 training and preprocessing configuration.}\label{tab:hyper}\centering\scriptsize
+\begin{tabular}{ll}\toprule Setting & Recorded value \\ \midrule
+Outer folds / seed & 5 / 42 \\
+Epoch cap / batch & 50 / 8 \\
+Optimizer & AdamW, $10^{-3}$ learning rate \\
+Weight decay & $10^{-4}$ \\
+Task loss weights & 1 / 1 / 1 \\
+Early stopping & Patience 5; severity Macro-F1 \\
+Text preprocessing & Indication 32-D; warning 64-D SVD \\
+CYP450 & 16 slots + missingness indicators \\
+Runtime & Python 3.11.16; PyTorch 2.11.0+cu130; RTX 3050 6 GB \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table*}[t]
+\caption{Selected related work. Published tasks and datasets differ; numerical scores are omitted from direct ranking against our challenge-set OOF results.}\label{tab:related}\centering\small
+\begin{tabularx}{\textwidth}{lclXX}\toprule Work & Year & Method focus & Data/task summary & Relation to this study \\ \midrule
+DeepDDI~\cite{ryu2018deepddi} & 2018 & Deep neural DDI event prediction & Structural features; interaction types & Motivates structure-based prediction; different labels/protocol \\
+DDIMDL~\cite{deng2020ddimdl} & 2020 & Multimodal DNN fusion & Substructures, targets, enzymes, pathways & Motivates modality fusion \\
+SSI-DDI~\cite{nyamabo2021ssi} & 2021 & Substructure interaction learning & Molecular graphs; multi-type DDI & Graph motivation; our encoder does not implement SSI co-attention \\
+GATv2~\cite{brody2022gatv2} & 2022 & Dynamic graph attention & General graph benchmarks & Inspiration for project baseline, not exact reproduction \\
+DDI-KGAT~\cite{zhang2024ddikgat} & 2024 & Biomedical knowledge-graph attention & KEGG-based DDI prediction & Different graph, labels, and evaluation \\
+MMDDI-MGPFF~\cite{wang2024mmddi} & 2024 & Molecular graph and pharmacology fusion & DDI event prediction & Closest multimodal motivation; no score comparison \\
+MultiPT-DDI~\cite{li2024multipt} & 2024 & Probability-transfer multimodal representation & DDI prediction; AUC/AUPR reported & Different task and protocol \\
+MRLF-DDI~\cite{li2026mrlf} & 2026 & Multi-view graph representation & DDI event prediction & Not comparable with pair-grouped multitask evaluation \\
+Feature-Attentive GATv2~\cite{tang2026featuregat} & 2026 & Feature attention and graph attention & DDI prediction & Related graph attention work; not reproduced \\
+\bottomrule\end{tabularx}\end{table*}

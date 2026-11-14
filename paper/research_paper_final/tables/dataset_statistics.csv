@@ -1,0 +1,13 @@
+item,value,source
+training_rows,15284,data/raw/train.csv; comparison_metrics.json
+official_test_rows_not_scored,3974,data/raw/test.csv
+severity_major,4086,comparison_metrics.json pooled severity support
+severity_minor,630,comparison_metrics.json pooled severity support
+severity_moderate,10568,comparison_metrics.json pooled severity support
+severity_major_percent,26.72,counts divided by 15284
+severity_minor_percent,4.12,counts divided by 15284
+severity_moderate_percent,69.14,counts divided by 15284
+binary_target_count,50,comparison_metrics.json target metadata
+prr_target_count,50,comparison_metrics.json target metadata
+positive_finite_prr_cells,164684,comparison_metrics.json pooled mask count
+contraindication_training_labels,0,data/raw/train.csv severity labels

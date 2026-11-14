@@ -1,0 +1,5 @@
+feature_subset_key,feature_subset,severity_accuracy,severity_macro_f1
+morgan,Morgan,0.7488877257262496,0.6696344909211381
+maccs,MACCS,0.7125752420832243,0.6345588891062395
+physchem,Physicochemical,0.6156110965715781,0.4964452751677993
+fingerprints,Morgan + MACCS,0.757327924627061,0.6856339550794722

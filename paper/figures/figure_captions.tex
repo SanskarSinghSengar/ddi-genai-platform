@@ -1,0 +1,78 @@
+% Generated from verified grouped five-fold OOF artifacts.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/01_training_severity_distribution.pdf}
+\caption{Severity class distribution across the 15,284 labeled training rows used in the seed-42 grouped five-fold out-of-fold evaluation.}
+\label{fig:01:training:severity:distribution}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/02_fingerprint_mlp_confusion_raw.pdf}
+\caption{Raw-count confusion matrix for the fingerprint MLP using grouped five-fold OOF predictions. Rows denote actual class and columns predicted class; class support is shown on the axes.}
+\label{fig:02:fingerprint:mlp:confusion:raw}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/03_fingerprint_mlp_confusion_normalized.pdf}
+\caption{Row-normalized confusion matrix for the fingerprint MLP using grouped five-fold OOF predictions. Each row is normalized by actual-class support.}
+\label{fig:03:fingerprint:mlp:confusion:normalized}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/04_severity_macro_f1_comparison.pdf}
+\caption{Pooled severity macro-F1 for five models on the same seed-42 grouped five-fold OOF rows.}
+\label{fig:04:severity:macro:f1:comparison}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/05_severity_accuracy_comparison.pdf}
+\caption{Pooled severity accuracy for five models on the same seed-42 grouped five-fold OOF rows.}
+\label{fig:05:severity:accuracy:comparison}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/06_side_effect_micro_metrics_comparison.pdf}
+\caption{Pooled micro-precision, micro-recall, and micro-F1 for the 50 adverse-event targets at a fixed probability threshold of 0.5.}
+\label{fig:06:side:effect:micro:metrics:comparison}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/07_side_effect_macro_f1_comparison.pdf}
+\caption{Pooled side-effect macro-F1 across the 50 adverse-event targets for five models on common grouped five-fold OOF rows.}
+\label{fig:07:side:effect:macro:f1:comparison}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/08_fingerprint_mlp_prr_actual_vs_predicted.pdf}
+\caption{Fingerprint MLP out-of-fold predictions versus actual PRR for the 164,684 finite positive observed targets. The dashed line indicates equality; values are on the original PRR scale.}
+\label{fig:08:fingerprint:mlp:prr:actual:vs:predicted}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/09_fingerprint_mlp_prr_residual_distribution.pdf}
+\caption{Distribution of fingerprint MLP PRR residuals (predicted minus actual) for the same finite positive observed OOF targets shown in Fig. 8.}
+\label{fig:09:fingerprint:mlp:prr:residual:distribution}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/10_five_fold_stability_comparison.pdf}
+\caption{Per-fold severity macro-F1, side-effect micro-F1, and masked PRR RMSE. Points show individual folds; diamonds and error bars show mean and sample standard deviation across five folds.}
+\label{fig:10:five:fold:stability:comparison}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\columnwidth]{figures/11_extratrees_feature_subset_ablation.pdf}
+\caption{Saved ExtraTrees severity-only feature-subset ablation on the common grouped five-fold OOF split. This comparison is not a modality ablation.}
+\label{fig:11:extratrees:feature:subset:ablation}
+\end{figure}
+

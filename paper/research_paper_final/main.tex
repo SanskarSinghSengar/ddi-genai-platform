@@ -1,0 +1,161 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,multirow}
+\usepackage{url}
+\usepackage{balance}
+\usepackage{xcolor}
+\graphicspath{{figures/}}
+\title{Beyond Molecular Structure: A Comparative Multitask Framework for Drug--Drug Interaction Prediction Using Molecular and Pharmacological Information}
+\author{\IEEEauthorblockN{Priyanka Gupta \hspace{1.3em} Sanskar Sengar \hspace{1.3em} Pulkit Malik}
+\IEEEauthorblockA{School of Computer Science Engineering and Technology\\Bennett University, Greater Noida, India\\priyanka.gupta@bennett.edu.in \quad E23CSEU0667@bennett.edu.in \quad E23CSEU0677@bennett.edu.in}}
+\begin{document}\maketitle
+\begin{abstract}
+Drug--drug interaction (DDI) prediction is commonly framed as an event-classification problem, although practical risk characterization also involves severity, adverse-event profiles, and reporting disproportionality. We present a comparative study of five multitask configurations on the Deep-Pharma challenge training set and place a Molecular GNN + Pharmacology model at its center. The proposed system encodes each drug with a bond-aware molecular graph network and a pharmacological feature encoder, combines drug embeddings with a permutation-invariant pair representation, and shares this representation across severity, 50 adverse-event, and 50 PRR prediction heads. Under a common grouped five-fold out-of-fold protocol over 15,284 training pairs, the model achieved the highest event micro-precision (0.7711) of the five evaluated configurations, while Fingerprint MLP achieved the strongest severity accuracy (0.8489), severity Macro-F1 (0.7554), event micro-F1 (0.7444), and PRR errors (RMSE 4.4141; MAE 2.0757). Thus the results support a complementary, task-dependent view of representations rather than universal superiority. The multimodal model's precision advantage is meaningful for prioritizing a smaller set of predicted event labels for review, but its lower recall and the retrospective, pair-grouped evaluation constrain interpretation. PRR is treated as a reporting-disproportionality measure, not a clinical probability or causal estimate. No unseen-drug or official-test performance is claimed.
+\end{abstract}
+\begin{IEEEkeywords}drug--drug interaction, molecular graph neural network, pharmacological features, multitask learning, adverse-event prediction, proportional reporting ratio\end{IEEEkeywords}
+
+\section{Introduction}
+Concomitant drug use can alter expected therapeutic response or be associated with adverse outcomes. Computational DDI screening can help prioritize combinations for further investigation, but the prediction target, evidence source, and validation protocol determine what a score means. A model trained on labeled pairs does not establish a clinical interaction, mechanism, causality, or patient-specific risk. This distinction is especially important when combining model outputs with pharmacological descriptions or spontaneous-report statistics.
+
+Molecular representations capture structural motifs from which substructure and interaction models can learn \,\cite{ryu2018deepddi,nyamabo2021ssi}. Fingerprints are efficient and competitive, but are fixed summaries. Message-passing networks instead update atom representations through bonds, while pharmacological descriptors can supply complementary indication, warning, and CYP450 information. Recent DDI approaches explore multimodal feature fusion and graph representations \cite{deng2020ddimdl,wang2024mmddi,li2024multipt,brody2022gatv2,li2026mrlf}.
+
+This study evaluates five distinct model configurations on one common set of grouped out-of-fold (OOF) predictions. Our central approach is a compact Molecular GNN + Pharmacology system with three prediction tasks. Its strongest measured result is event micro-precision of 0.7711, compared with 0.6506 for Fingerprint MLP. This comes with lower recall (0.6821 versus 0.8697) and lower event micro-F1 (0.7239 versus 0.7444), so the result is a precision--recall operating-point difference, not a blanket performance gain. Fingerprint MLP remains the strongest severity classifier and PRR regressor in these experiments.
+
+\subsection{Contributions}
+The contributions are: (1) a source-verified description of a bond-aware molecular and pharmacological pair encoder with multitask outputs; (2) a five-model comparison on common grouped five-fold OOF predictions covering severity, adverse events, and PRR; (3) task-specific analysis that foregrounds the multimodal model's event precision while reporting its tradeoffs; and (4) explicit safeguards in interpretation of reporting ratios and generalization claims. This is an empirical comparison, not a claim of clinical validation or exact reproduction of prior published architectures.
+
+\section{Related Work}
+DeepDDI used drug structures and a neural prediction pipeline to classify interaction types and generate text descriptions \cite{ryu2018deepddi}. DDIMDL combines chemical substructures, targets, enzymes, and pathways using modality-specific representations and a joint DNN \cite{deng2020ddimdl}. SSI-DDI directly models interactions between molecular substructures using graph-based encoders and co-attention \cite{nyamabo2021ssi}. These studies motivate structure-aware pair modeling but use datasets and tasks that differ from the multi-output challenge dataset used here.
+
+Graph attention networks provide a learned neighborhood aggregation mechanism; GATv2 modifies attention scoring to permit query-dependent neighbor ranking \cite{brody2022gatv2}. Our evaluated GATv2-inspired baseline is a project implementation and is not asserted to reproduce that paper's architecture or protocol. Other recent studies include graph attention over biomedical knowledge graphs (DDI-KGAT), multimodal graph and pharmacological fusion (MMDDI-MGPFF), probability-transfer multimodal learning (MultiPT-DDI), and multiview DDI representations (MRLF-DDI) \cite{zhang2024ddikgat,wang2024mmddi,li2024multipt,li2026mrlf}. Their outputs and data settings are not directly comparable to our grouped OOF metrics. The local bibliography records are verified against publisher or primary-index sources; this paper does not transpose their reported scores into our results table.
+
+\section{Dataset and Problem Formulation}
+The local training file contains 15,284 drug-pair rows with observed labels and the held-out challenge test file contains 3,974 rows. Only the training file contributes to this study's OOF evaluation. The targets comprise one severity class, 50 binary adverse-event indicators, and 50 PRR values. The observed severity set is \{Major, Minor, Moderate\}; no Contraindication label occurs in training. Table~\ref{tab:data} summarizes the observed labels. Severity is imbalanced: Moderate accounts for 69.14\% of rows and Minor for 4.12\%.
+
+For pair $i$, let $y_i^{(s)}$ be a severity class, $\mathbf{y}_i^{(e)}\in\{0,1\}^{50}$ its event vector, and $\mathbf{y}_i^{(r)}\in\mathbb{R}^{50}$ its PRR vector with observed-cell mask $\mathbf{m}_i$. The tasks are severity classification, multi-label event estimation, and masked PRR regression. Binary outputs are evaluated at threshold 0.5. PRR values quantify disproportionality in reported events under the source dataset's construction; they are not incidence probabilities, proof of causality, or an individual's risk.
+
+\begin{table}[t]\caption{Observed training-set target distribution. Test rows are not used in the reported evaluation.}\label{tab:data}\centering\small\begin{tabular}{lr}\toprule Item & Count \\ \midrule Training pairs & 15,284 \\ Held-out test pairs (not scored) & 3,974 \\ Major & 4,086 (26.72\%) \\ Minor & 630 (4.12\%) \\ Moderate & 10,568 (69.14\%) \\ Binary adverse-event targets & 50 \\ PRR targets & 50 \\ Positive finite observed PRR cells & 164,684 \\ Contraindication training labels & 0 \\ \bottomrule\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=0.82\columnwidth]{01_training_severity_distribution.pdf}\caption{Severity distribution in training labels used in grouped five-fold OOF evaluation. The 3,974 official test rows are excluded.}\label{fig:dist}\end{figure}
+
+\section{Proposed Molecular GNN + Pharmacology Architecture}
+Fig.~\ref{fig:arch} depicts the model implemented by the shared multimodal encoder and multitask model. Each drug is encoded independently by a molecular graph branch and a pharmacology branch. Their embeddings are concatenated and projected to a shared drug space. An order-invariant pair encoder combines the two drug vectors and feeds severity, event, and PRR heads. Shared parameters allow the three supervised objectives to shape the pair representation; this is a design choice, not evidence that every task benefits equally.
+
+\subsection{Molecular graph construction and message passing}
+Each molecular graph $G=(V,E)$ uses RDKit-derived categorical atom and bond fields. The atom feature vector contains atomic number, degree, formal charge, hybridization, aromaticity, ring membership, and attached hydrogen count. Bond features encode bond type, conjugation, ring membership, and stereochemistry. The source maps categorical features into learned 64-dimensional embeddings and sums/normalizes the atom embeddings. Bond fields are similarly embedded to edge states.
+
+At message layer $\ell$, for directed bond $(u,v)$ with edge embedding $e_{uv}$, the implementation computes a message from the source-node and bond states, averages incoming messages by destination degree, then applies a residual node update:
+\begin{align}
+m_{u\to v}^{(\ell)} &= \phi_m([h_u^{(\ell)};e_{uv}]),\\
+a_v^{(\ell)} &= \frac{1}{\max(1,d_v)}\sum_{u:(u,v)\in E}m_{u\to v}^{(\ell)},\\
+h_v^{(\ell+1)} &= \mathrm{LN}\!\left(h_v^{(\ell)}+\mathrm{Dropout}\left(\mathrm{SiLU}(W_u[h_v^{(\ell)};a_v^{(\ell)}])\right)\right).
+\end{align}
+Two bond-aware layers are applied. Mean pooling over atoms, followed by a learned projection, yields a 64-dimensional molecular embedding $g_d$. Bond states therefore mediate within-molecule relational updates; the model does not explicitly calculate cross-molecule atom-pair interactions or claim mechanistic attribution.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{architecture.pdf}\caption{Verified P1 computation graph. Two molecular graph layers and the pharmacology encoder operate per drug; the symmetric pair vector supports three task heads.}\label{fig:arch}\end{figure}
+
+\subsection{Pharmacological feature encoding}
+Pharmacology inputs are constructed by training-time preprocessing. Indication text is TF--IDF vectorized and reduced to 32 SVD dimensions; warning text is reduced to 64 dimensions; CYP450 tokens occupy 16 feature slots. Three missingness indicators accompany these feature groups, giving 115 input dimensions. The trainable encoder applies a 115-to-128 hidden projection with GELU and dropout, followed by a 128-dimensional projection and layer normalization. For drug $d$, write this representation as $p_d\in\mathbb{R}^{128}$. The exact text vocabulary and SVD transformations are fitted within the training portion for each outer fold; outer validation is not used for preprocessing fit.
+
+\begin{figure}[t]\centering\includegraphics[width=0.92\columnwidth]{pharmacology.pdf}\caption{Pharmacology feature preparation and learned projection. Text reduction and CYP slots are accompanied by missingness indicators.}\label{fig:pharm}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.98\columnwidth]{molecular_message_passing.pdf}\caption{Schematic of bond-conditioned message computation, degree-normalized aggregation, and residual node updates.}\label{fig:mp}\end{figure}
+
+\subsection{Drug fusion, symmetric pair representation, and task heads}
+The molecular and pharmacology embeddings concatenate to a 192-dimensional vector, then project to a 128-dimensional drug representation $z_d$. For an unordered pair $(A,B)$, the input to the pair projection is
+\begin{equation}
+\begin{aligned}
+q_{AB}&=[z_A+z_B;\ |z_A-z_B|;\ z_A\odot z_B],\\
+r_{AB}&=f_{pair}(q_{AB})\in\mathbb{R}^{64}.
+\end{aligned}
+\end{equation}
+All three pair operations are invariant to exchanging $A$ and $B$. Linear heads map $r_{AB}$ to three severity logits, 50 event logits, and 50 PRR predictions. The implementation therefore supports shared multimodal features with task-specific output layers.
+
+\begin{figure}[t]\centering\includegraphics[width=0.95\columnwidth]{workflow.pdf}\caption{Technical workflow from fold-specific feature fitting through common OOF scoring. No official test examples enter training, selection, or figures.}\label{fig:workflow}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.96\columnwidth]{multimodal_fusion.pdf}\caption{Symmetric pair fusion and the three-task prediction pipeline.}\label{fig:fusion}\end{figure}
+
+\subsection{Training objective}
+The source implementation uses weighted cross-entropy for severity, binary cross-entropy with logits for event labels, and Smooth L1 loss on observed PRR cells. Let $\mathcal{M}=\{(i,j):m_{ij}=1\}$:
+\begin{align}
+\mathcal{L} &= \lambda_s\mathcal{L}_s+\lambda_e\mathcal{L}_e+\lambda_r\mathcal{L}_r,\\
+\mathcal{L}_r &= \frac{1}{|\mathcal{M}|}\sum_{(i,j)\in\mathcal{M}}\mathrm{SmoothL1}(\hat y_{ij}^{(r)},y_{ij}^{(r)}).
+\end{align}
+For P1, recorded task weights are each 1.0; severity class weights are derived from training labels only. Zero and missing PRR cells are excluded from the loss/evaluation mask. The reported OOF PRR errors are on the original PRR scale after the evaluator's inverse transformation.
+
+\section{Experimental Setup}
+\subsection{Evaluation protocol}
+All reported comparisons use seed 42 and five outer folds generated by `ddi-pair-fold-v1`. The grouping key is the exact unordered pair of raw SMILES, so repeated and reversed exact pairs remain within one fold. The same outer rows and labels are used for all five configurations. P1 uses nested target-blind grouped selection: outer validation is held for OOF scoring, while inner folds select checkpoint/epoch and fit preprocessing. The five configurations are ExtraTrees, Fingerprint Logistic Regression, Fingerprint MLP, a GATv2-inspired adaptation, and P1. R1 duplicates P1 OOF predictions and is excluded as a separate entry.
+
+\subsection{Baselines and implementation}
+ExtraTrees uses Morgan and MACCS fingerprints plus physicochemical descriptors with symmetric pair features. Fingerprint Logistic Regression uses a fixed fingerprint pair vector and affine task heads. Fingerprint MLP applies 384- and 192-unit hidden layers, GELU, dropout, and LayerNorm. The GATv2-inspired project baseline is described by its own run configuration; the name indicates inspiration and is not a claim of exact reproduction. P1 uses the architecture described in Section~IV.
+
+P1's archived manifest records PyTorch 2.11.0+cu130, Python 3.11.16, NumPy 2.4.6, scikit-learn 1.9.1, RDKit 2026.03.6, CUDA and an NVIDIA RTX 3050 6 GB Laptop GPU. Its training configuration specifies AdamW, learning rate $10^{-3}$, weight decay $10^{-4}$, batch size 8, maximum 50 epochs, AMP, gradient norm clipping at 1.0, early-stopping patience 5, and ReduceLROnPlateau. These are P1-specific recorded values, not global settings for the other baselines. No reliable like-for-like runtime or peak-memory data are available.
+
+\subsection{Metrics}
+Severity uses accuracy and unweighted macro-F1; class-wise precision, recall, and F1 are also reported for P1 from pooled OOF labels. Event threshold metrics use a 0.5 threshold; micro scores aggregate all row-label decisions before calculating precision/recall/F1, while macro-F1 averages label-level F1. PRR RMSE and MAE are calculated over 164,684 finite positive target cells. Fold mean and sample standard deviation summarize five folds; they are descriptive stability measures, not confidence intervals or significance tests.
+
+\section{Results}
+\subsection{Pooled OOF comparison}
+Table~\ref{tab:pooled} gives pooled metrics. P1 achieves the highest event micro-precision (0.7711), 0.1204 above Fingerprint MLP (0.6506), but it has lower event micro-recall (0.6821 versus 0.8697) and micro-F1 (0.7239 versus 0.7444). P1's precision corresponds to fewer false positive label decisions at the chosen threshold in this evaluation; it may be useful when review capacity prioritizes precision. It does not mean the predicted events are confirmed clinical events. Fingerprint MLP leads in severity accuracy, severity Macro-F1, event micro-F1, event Macro-F1, and PRR errors. The task-specific rankings reject an overall winner interpretation.
+
+\begin{table*}[t]\caption{Pooled grouped five-fold OOF performance. Binary scores use threshold 0.5; PRR metrics use observed positive cells only.}\label{tab:pooled}\centering\scriptsize\setlength{\tabcolsep}{3pt}\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrrrr}\toprule Model & Sev. Acc. & Sev. Macro-F1 & Event micro-P & Event micro-R & Event micro-F1 & Event Macro-F1 & PRR RMSE & PRR MAE \\ \midrule
+ExtraTrees & 0.7578 & 0.6859 & 0.4691 & 0.8278 & 0.5988 & 0.5968 & 4.5413 & 2.1682 \\
+Fingerprint Logistic Regression & 0.7826 & 0.6799 & 0.6009 & 0.8743 & 0.7123 & 0.7103 & 4.6136 & 2.1175 \\
+Fingerprint MLP & \textbf{0.8489} & \textbf{0.7554} & 0.6506 & 0.8697 & \textbf{0.7444} & \textbf{0.7426} & \textbf{4.4141} & \textbf{2.0757} \\
+GATv2-inspired adaptation & 0.5866 & 0.4518 & 0.2660 & 0.4704 & 0.3399 & 0.3101 & 4.7465 & 2.3020 \\
+Molecular GNN + Pharmacology (P1) & 0.8218 & 0.7098 & \textbf{0.7711} & 0.6821 & 0.7239 & 0.7213 & 4.4635 & 2.1589 \\
+\bottomrule\end{tabular}}\end{table*}
+\input{tables/supplementary_tables.tex}
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{05_severity_accuracy_comparison.pdf}\caption{Severity accuracy, pooled OOF.}\label{fig:acc}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{04_severity_macro_f1_comparison.pdf}\caption{Severity Macro-F1, pooled OOF.}\label{fig:mf1}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{06_side_effect_micro_metrics_comparison.pdf}\caption{Adverse-event micro precision, recall and F1, pooled OOF at threshold 0.5.}\label{fig:binary}\end{figure}
+
+\subsection{Severity analysis}
+The class distribution in Fig.~\ref{fig:dist} is imbalanced, with Minor the smallest class. P1 pooled class results are: Major precision/recall/F1 = 0.7223/0.7335/0.7279 (support 4,086); Minor = 0.5105/0.5397/0.5247 (support 630); Moderate = 0.8810/0.8727/0.8768 (support 10,568). The model performs best on the majority Moderate class and has the weakest F1 on Minor, consistent with limited support. These aggregate results do not identify a causal reason for errors.
+
+The available archived figure package contains the Fingerprint MLP OOF confusion matrices. Fig.~\ref{fig:cm} reports raw counts and Fig.~\ref{fig:cmnorm} row-normalized rates, with actual and predicted axes. It illustrates confusion from saved predictions, not P1; P1's class-wise values above come from its saved metric record. We avoid presenting confusion matrices derived from aggregate scores.
+
+\begin{figure}[t]\centering\includegraphics[width=0.94\columnwidth]{02_fingerprint_mlp_confusion_raw.pdf}\caption{Fingerprint MLP raw-count OOF confusion matrix; actual rows and predicted columns, class support shown in the saved figure.}\label{fig:cm}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.94\columnwidth]{03_fingerprint_mlp_confusion_normalized.pdf}\caption{Fingerprint MLP row-normalized OOF confusion matrix.}\label{fig:cmnorm}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.94\columnwidth]{p1_confusion_raw.pdf}\caption{P1 raw-count severity confusion matrix from the saved pooled OOF metric record.}\label{fig:p1cm}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.94\columnwidth]{p1_confusion_normalized.pdf}\caption{P1 row-normalized severity confusion matrix; rows are actual labels and columns predicted labels.}\label{fig:p1cmn}\end{figure}
+
+\subsection{Adverse-event analysis}
+P1 reaches event micro-precision 0.7711 and Macro-F1 0.7213, with recall 0.6821. Precision measures the fraction of positive model label decisions that match positive dataset labels under this threshold; higher precision can reduce the number of false-positive flags presented for review. The tradeoff is missed positive labels, reflected in lower recall. This performance is dataset-label agreement, not a guarantee about clinical validity. Fingerprint MLP produces the highest pooled event micro-F1 (0.7444) and Macro-F1 (0.7426), while P1's event Macro-F1 is 0.7213.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{07_side_effect_macro_f1_comparison.pdf}\caption{Adverse-event Macro-F1, pooled OOF at threshold 0.5.}\label{fig:binmacro}\end{figure}
+
+\subsection{PRR regression analysis}
+Fingerprint MLP gives the lowest PRR RMSE and MAE in the pooled comparison (4.4141 and 2.0757), followed by P1 (4.4635 and 2.1589). Only finite positive observed PRR cells count; zeros and missing values are masked. PRR error is reported on the source scale after inverse transformation. It must not be interpreted as error in clinical probability. Fig.~\ref{fig:prrcompare} compares saved RMSE and MAE. Figs.~\ref{fig:scatter} and~\ref{fig:resid} visualize Fingerprint MLP OOF predictions; the large range of observed target values and low predicted range indicate compression/underestimation at the upper tail. This is descriptive and should not be extrapolated to other datasets.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{prr_error_comparison.pdf}\caption{Pooled OOF masked PRR RMSE and MAE for each model.}\label{fig:prrcompare}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{08_fingerprint_mlp_prr_actual_vs_predicted.pdf}\caption{Fingerprint MLP actual-versus-predicted PRR values from observed OOF cells; line denotes equality.}\label{fig:scatter}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{09_fingerprint_mlp_prr_residual_distribution.pdf}\caption{Fingerprint MLP OOF PRR residual distribution on observed cells.}\label{fig:resid}\end{figure}
+
+\subsection{Fold-level stability}
+The fold-level plot (Fig.~\ref{fig:fold}) reports severity Macro-F1, event micro-F1, and masked PRR RMSE per fold. Fingerprint MLP has fold mean $0.7560\pm0.0203$ for severity Macro-F1, $0.7446\pm0.0079$ for event micro-F1, and $4.4106\pm0.1195$ PRR RMSE. P1 has corresponding values $0.7096\pm0.0132$, $0.7235\pm0.0198$, and $4.4610\pm0.1181$. GATv2-inspired adaptation varies more across folds (severity Macro-F1 $0.4485\pm0.1325$; event micro-F1 $0.3530\pm0.1532$). These are descriptive fold summaries; five folds do not justify a statistical-significance claim.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{10_five_fold_stability_comparison.pdf}\caption{Five-fold OOF stability for severity Macro-F1, event micro-F1 and masked PRR RMSE.}\label{fig:fold}\end{figure}
+
+\section{Discussion}
+The principal evidence for the proposed multimodal model is its event micro-precision advantage under the common threshold and grouped OOF protocol. Compared with Fingerprint MLP, the 0.1204 precision difference is accompanied by 0.1876 lower recall and 0.0205 lower micro-F1. This suggests different operating behavior: P1 makes fewer positive calls relative to the true positives captured, while the fingerprint MLP captures a larger fraction of labels. A deployment study would need calibrated thresholds, explicit decision costs, external validation, and human review; none is established here.
+
+The architecture combines graph-local chemical context with pharmacological descriptors, but the experiments do not isolate modality contributions for P1. Accordingly, complementary representation learning is a motivation supported by architecture and the task-specific metric pattern, not a demonstrated causal ablation. The available ExtraTrees subset experiment evaluates severity feature subsets only and cannot attribute P1 results to graph or pharmacology branches. Fingerprint MLP's strong severity and PRR performance reinforces that compact structural features remain powerful for these targets.
+
+Minor severity has only 630 examples, and its P1 F1 is 0.5247 compared with 0.8768 for Moderate. Class imbalance, label ambiguity, and limited examples are plausible contributors but are not individually tested. The GATv2-inspired baseline's lower pooled scores and fold variation are observations about this specific adaptation and dataset, not evidence against graph attention generally. Grouping exact unordered pairs reduces pair reversal leakage but does not hold out all drugs: a given drug can occur across folds. Therefore the study evaluates pair-grouped interpolation, not cold-start generalization to unseen compounds.
+
+\section{Limitations}
+The evaluation uses one challenge dataset and five grouped folds. The held-out official test set remains unscored here, and no external cohort or unseen-drug split is available. Shared drugs across folds may allow identity-related information to recur even though exact pairs are grouped. No confidence intervals or paired significance tests are reported. Threshold 0.5 is common across compared methods but may not be optimal for any operating objective. PRR targets are partially observed and positive-masked. The three-label training set contains no Contraindication examples; the model cannot learn or validate that category. Finally, pharmacological descriptors and dataset labels may contain coverage or reporting biases, and model outputs should not be read as clinical findings.
+
+\section{Conclusion and Future Work}
+We compared the multitask Molecular GNN + Pharmacology model with four baselines using shared grouped five-fold OOF rows. P1's strongest measured advantage is adverse-event micro-precision (0.7711), while Fingerprint MLP leads severity, event F1, and PRR errors. The result supports task-aware representations rather than universal superiority. P1 combines bond-aware molecular messages, pharmacological descriptors, symmetric pair fusion, and three task heads.
+
+Future work should test P1 modality ablations, calibrated threshold selection, unseen-drug and scaffold-aware splits, external datasets, and expert review. PRR analysis should include target-wise coverage and errors. These are proposed experiments, not findings of this study.
+
+\scriptsize
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,6 @@
+model,masked_rmse,masked_mae,valid_cells,source
+ExtraTrees,4.541280119754711,2.168190502903045,164684,comparison_metrics.json
+Fingerprint Logistic,4.613628088040513,2.1174635488813447,164684,comparison_metrics.json
+Fingerprint MLP,4.414080222632122,2.075680181998265,164684,comparison_metrics.json
+GATv2-inspired,4.746511198871482,2.301950831670376,164684,comparison_metrics.json
+Molecular GNN + Pharmacology,4.463516633282594,2.1589156970265373,164684,comparison_metrics.json

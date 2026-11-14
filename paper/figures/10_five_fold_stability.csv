@@ -1,0 +1,76 @@
+model_key,model,color,fold,metric,value
+classical_extratrees,ExtraTrees,#555B66,0,Severity macro-F1,0.6915614353754819
+classical_extratrees,ExtraTrees,#555B66,0,Side-effect micro-F1,0.5963950007327234
+classical_extratrees,ExtraTrees,#555B66,0,Masked PRR RMSE,4.714803166506856
+classical_extratrees,ExtraTrees,#555B66,1,Severity macro-F1,0.6920135434657175
+classical_extratrees,ExtraTrees,#555B66,1,Side-effect micro-F1,0.5911788067093399
+classical_extratrees,ExtraTrees,#555B66,1,Masked PRR RMSE,4.522086091901689
+classical_extratrees,ExtraTrees,#555B66,2,Severity macro-F1,0.6905030547829311
+classical_extratrees,ExtraTrees,#555B66,2,Side-effect micro-F1,0.604214793183106
+classical_extratrees,ExtraTrees,#555B66,2,Masked PRR RMSE,4.419027222176727
+classical_extratrees,ExtraTrees,#555B66,3,Severity macro-F1,0.6579306428599168
+classical_extratrees,ExtraTrees,#555B66,3,Side-effect micro-F1,0.5923891891891891
+classical_extratrees,ExtraTrees,#555B66,3,Masked PRR RMSE,4.601689997982199
+classical_extratrees,ExtraTrees,#555B66,4,Severity macro-F1,0.6935234869631995
+classical_extratrees,ExtraTrees,#555B66,4,Side-effect micro-F1,0.6098081972319879
+classical_extratrees,ExtraTrees,#555B66,4,Masked PRR RMSE,4.437026990216855
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,0,Severity macro-F1,0.7020176733967495
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,0,Side-effect micro-F1,0.7069706373836238
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,0,Masked PRR RMSE,4.614813248512661
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,1,Severity macro-F1,0.6779691196011649
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,1,Side-effect micro-F1,0.7110501212395748
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,1,Masked PRR RMSE,4.39286444131865
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,2,Severity macro-F1,0.6614340282248231
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,2,Side-effect micro-F1,0.7036933277303077
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,2,Masked PRR RMSE,4.324345521304042
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,3,Severity macro-F1,0.6816189352016598
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,3,Side-effect micro-F1,0.707727443905876
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,3,Masked PRR RMSE,5.283378548375962
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,4,Severity macro-F1,0.6760667576989755
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,4,Side-effect micro-F1,0.7334176757636002
+fingerprint_logistic,Fingerprint Logistic Regression,#4477AA,4,Masked PRR RMSE,4.352106054275283
+fingerprint_mlp,Fingerprint MLP,#228833,0,Severity macro-F1,0.7425098572917236
+fingerprint_mlp,Fingerprint MLP,#228833,0,Side-effect micro-F1,0.7413773691124038
+fingerprint_mlp,Fingerprint MLP,#228833,0,Masked PRR RMSE,4.580138043031998
+fingerprint_mlp,Fingerprint MLP,#228833,1,Severity macro-F1,0.7547700504360765
+fingerprint_mlp,Fingerprint MLP,#228833,1,Side-effect micro-F1,0.7467945580894587
+fingerprint_mlp,Fingerprint MLP,#228833,1,Masked PRR RMSE,4.329587753526378
+fingerprint_mlp,Fingerprint MLP,#228833,2,Severity macro-F1,0.7353549232887522
+fingerprint_mlp,Fingerprint MLP,#228833,2,Side-effect micro-F1,0.7404930418494726
+fingerprint_mlp,Fingerprint MLP,#228833,2,Masked PRR RMSE,4.33753196792892
+fingerprint_mlp,Fingerprint MLP,#228833,3,Severity macro-F1,0.7594164392885503
+fingerprint_mlp,Fingerprint MLP,#228833,3,Side-effect micro-F1,0.7369927554587365
+fingerprint_mlp,Fingerprint MLP,#228833,3,Masked PRR RMSE,4.493450413269007
+fingerprint_mlp,Fingerprint MLP,#228833,4,Severity macro-F1,0.788171843619196
+fingerprint_mlp,Fingerprint MLP,#228833,4,Side-effect micro-F1,0.7572636556726646
+fingerprint_mlp,Fingerprint MLP,#228833,4,Masked PRR RMSE,4.312508575270192
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,0,Severity macro-F1,0.6570687171259625
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,0,Side-effect micro-F1,0.6268192968111201
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,0,Masked PRR RMSE,4.838255996406128
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,1,Severity macro-F1,0.39239621581311446
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,1,Side-effect micro-F1,0.27442100307154227
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,1,Masked PRR RMSE,4.71793762638146
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,2,Severity macro-F1,0.4660385436084334
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,2,Side-effect micro-F1,0.2873406913127352
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,2,Masked PRR RMSE,4.63966056923403
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,3,Severity macro-F1,0.2970800560293249
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,3,Side-effect micro-F1,0.2895489199491741
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,3,Masked PRR RMSE,4.830457712044409
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,4,Severity macro-F1,0.4297387750212396
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,4,Side-effect micro-F1,0.2869952402886535
+gatv2_corrected,GATv2-inspired adaptation,#CC6677,4,Masked PRR RMSE,4.698260611513133
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,0,Severity macro-F1,0.6977631562770631
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,0,Side-effect micro-F1,0.7188136086071533
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,0,Masked PRR RMSE,4.647531324961726
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,1,Severity macro-F1,0.6944796042889837
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,1,Side-effect micro-F1,0.7072803173338414
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,1,Masked PRR RMSE,4.421325011248973
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,2,Severity macro-F1,0.7167977948757199
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,2,Side-effect micro-F1,0.7400133207354285
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,2,Masked PRR RMSE,4.353166858245818
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,3,Severity macro-F1,0.7131220434236196
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,3,Side-effect micro-F1,0.7032818723460285
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,3,Masked PRR RMSE,4.500470884608979
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,4,Severity macro-F1,0.7257239988112403
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,4,Side-effect micro-F1,0.7480477573410778
+multimodal_gnn_text,Molecular GNN + Pharmacology (P1),#AA4499,4,Masked PRR RMSE,4.3822637360353776
