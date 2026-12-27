@@ -1,86 +1,448 @@
-# DDI GenAI Platform
+# Deep Pharma Multimodal Intelligence (DDI) Platform
 
-A research prototype for multimodal drug–drug interaction prediction, safety profiling, and evidence-grounded explanations. Prediction, evidence retrieval, and generation are separate system responsibilities; a GenAI component must not replace or modify model predictions.
+### An AI-powered research platform for Drug–Drug Interaction Prediction using Molecular Representations, Siamese Networks, and Multimodal Deep Learning.
 
-The repository includes a multimodal molecular/pharmacology multi-task pipeline, grouped pair validation, final full-data inference, a FastAPI service, a React interface, local evidence retrieval, and an optional citation-validated LLM explanation. Prediction remains separate from retrieval and generation.
+<p align="center">
 
-## Environment
+**Deep Learning · Computational Pharmacology · Drug Interaction Prediction · Multimodal AI**
 
-Development uses the `ddi_ai` Conda environment with Python 3.11 and the existing CUDA-enabled PyTorch installation. The current project foundation uses the Python standard library for configuration and logging; PyTorch is provisioned by the development environment and is not part of an automatic dependency installation step.
+</p>
 
-Activate the environment before running commands:
+---
+
+## Overview
+
+Drug–Drug Interactions (DDIs) represent an important challenge in computational pharmacology and clinical decision support. When multiple drugs are administered together, their interactions may alter therapeutic effectiveness, introduce adverse effects, or increase the risk of serious complications.
+
+**Deep Pharma Multimodal Intelligence (DDI)** is a research-oriented AI platform designed to investigate drug–drug interaction prediction through molecular representations, pharmacological information, and deep learning architectures.
+
+The project explores how complementary molecular and textual representations can be combined to learn meaningful relationships between drug pairs.
+
+It integrates a Siamese multitask learning architecture, a separate multimodal model pathway, molecular feature engineering, and a full-stack application built with FastAPI and React.
+
+The platform provides an integrated environment for drug interaction prediction, regimen analysis, evidence retrieval, and model-assisted explanations.
+
+## Key Features
+
+- **Molecular Feature Engineering:** Drug representations using Morgan fingerprints, MACCS keys, and RDKit molecular descriptors.
+- **Siamese Neural Architecture:** Shared drug representations and symmetric drug-pair learning.
+- **Multimodal Learning:** Integration of molecular and pharmacological text features.
+- **Interaction Severity Prediction:** Classification of drug-pair interaction severity.
+- **Side-Effect Prediction:** Multitask prediction of interaction-associated side effects.
+- **PRR Estimation:** Predictive reporting ratio outputs through the Siamese inference pathway.
+- **Regimen Analysis:** Prediction capabilities for multi-drug regimens.
+- **Explainability:** Attribution and similarity-based analysis to support model interpretation.
+- **Evidence Retrieval:** Dataset-derived pharmacological text retrieval.
+- **Full-Stack Application:** Interactive React frontend backed by FastAPI services.
+
+*Feature availability and outputs depend on the selected model pathway and its required artifacts.*
+
+## System Architecture
+
+The platform follows a modular architecture connecting the user interface, API services, molecular feature extraction, model inference, and prediction outputs.
+
+```mermaid
+flowchart TD
+    A[User / Researcher] --> B[React Frontend]
+    B --> C[FastAPI Backend]
+
+    C --> D[Input Validation]
+    D --> E[Drug Representation]
+
+    E --> F[Molecular Features]
+    E --> G[Pharmacological Text Features]
+
+    F --> H[Morgan Fingerprints]
+    F --> I[MACCS Keys]
+    F --> J[RDKit Descriptors]
+
+    G --> K[TF-IDF / SVD]
+    G --> L[CYP-related Pair Features]
+
+    H --> M[Siamese Model]
+    I --> M
+    J --> M
+    K --> N[Multimodal Model Path]
+    L --> M
+
+    M --> O[Prediction Outputs]
+    N --> O
+
+    O --> P[Severity / Side Effects / PRR]
+    O --> Q[Evidence and Explanations]
+
+    P --> R[Frontend Results]
+    Q --> R
+```
+
+## Model Architecture and Methodology
+
+The project explores two complementary model pathways.
+
+### 1. Siamese Multitask Learning Architecture
+
+The Siamese architecture learns representations for individual drugs through shared drug encoders.
+
+Rather than treating a drug pair as two unrelated inputs, the architecture learns drug-level representations and combines them into a pair-level representation.
+
+The implementation includes:
+
+- Shared drug encoding.
+- Molecular feature integration.
+- Symmetric drug-pair representation.
+- Multitask prediction outputs.
+- Attribution and similarity analysis.
+
+The Siamese inference pathway supports severity classification, side-effect predictions, and PRR outputs.
+
+### 2. Multimodal Learning Architecture
+
+A separate multimodal model pathway investigates the integration of different information sources.
+
+The feature engineering pipeline includes:
+
+| Feature representation | Purpose |
+|---|---|
+| Morgan Fingerprints | Molecular substructure representation |
+| MACCS Keys | Structural key-based representation |
+| RDKit Descriptors | Molecular physicochemical descriptors |
+| TF-IDF | Pharmacological text representation |
+| SVD | Dimensionality reduction of text features |
+| CYP-related Features | Drug-pair pharmacological interaction information |
+
+The objective is to explore how structural and pharmacological information can complement each other in drug interaction prediction.
+
+### 3. Drug-Pair Learning
+
+The platform uses drug-pair representations to model relationships between two interacting compounds.
+
+The implementation includes a symmetric pair representation, supporting consistent drug-pair processing.
+
+### 4. Multitask Prediction
+
+The Siamese inference pathway supports multiple prediction objectives:
+
+- Interaction severity classification.
+- Side-effect prediction.
+- PRR estimation.
+
+These outputs provide complementary perspectives on potential drug interaction patterns.
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, JavaScript |
+| Deep Learning | PyTorch |
+| Machine Learning | Scikit-learn |
+| Molecular Processing | RDKit |
+| Text Processing | TF-IDF, SVD |
+| Backend | FastAPI, Uvicorn |
+| Frontend | React 19, Vite |
+| Data Processing | NumPy, Pandas, SciPy |
+| Development | VS Code, Git, Jupyter Notebook |
+
+## Application Modules
+
+The frontend provides multiple interfaces for interacting with the platform.
+
+| Module | Description |
+|---|---|
+| Research | Research-oriented interaction analysis |
+| Regimen | Multi-drug regimen analysis |
+| Discovery | Drug discovery interface |
+| Consumer | User-facing interaction functionality |
+| Label Check | Drug label checking interface |
+| Drug Picker | Drug selection interface |
+
+The backend exposes services for:
+
+- Health and model information.
+- Drug and medicine search.
+- Drug interaction prediction.
+- Regimen prediction.
+- Evidence retrieval.
+- Model-assisted explanations.
+- Research overview.
+- Discovery functionality.
+
+The exact available outputs depend on the selected inference pathway and loaded artifacts.
+
+## Screenshots and Application Preview
+
+Screenshots of the actual running application will be added manually.
+
+Create a `screenshots/` directory in the project root and place the captured images there.
+
+Suggested organization:
+
+| Screenshot | Description |
+|---|---|
+| `01-dashboard.png` | Main application dashboard |
+| `02-research.png` | Research interface |
+| `03-drug-picker.png` | Drug selection interface |
+| `04-prediction.png` | Interaction prediction results |
+| `05-regimen.png` | Regimen analysis |
+| `06-explanation.png` | Evidence and explanation interface |
+| `07-api-docs.png` | FastAPI Swagger documentation |
+| `08-architecture.png` | Model architecture |
+
+Once the images are added, embed them using:
+
+```markdown
+![Application Dashboard](screenshots/01-dashboard.png)
+
+![Drug Interaction Prediction](screenshots/04-prediction.png)
+
+![API Documentation](screenshots/07-api-docs.png)
+```
+
+Only genuine application screenshots and verified outputs should be included.
+
+## Project Structure
+
+The following is a logical overview of the main project components. Refer to the actual repository tree for the complete file structure.
+
+```text
+ddi-final/
+│
+├── configs/
+│   └── Application configurations
+│
+├── data/
+│   ├── raw/
+│   └── Processed data and feature resources
+│
+├── artifacts/
+│   └── Local model and preprocessing artifacts
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── vite.config.*
+│
+├── src/
+│   └── ddi_platform/
+│       ├── api.py
+│       ├── Model and inference modules
+│       ├── Feature extraction modules
+│       └── Supporting services
+│
+├── scripts/
+│   ├── Training scripts
+│   ├── Evaluation scripts
+│   └── Prediction utilities
+│
+├── audit/
+│   └── Research and architecture audits
+│
+├── docs/
+│   └── Project documentation
+│
+├── screenshots/
+│   └── Application screenshots
+│
+├── tests/
+│   └── Automated tests
+│
+├── .env.example
+├── .gitignore
+├── pyproject.toml
+├── requirements.txt
+└── README.md
+```
+
+## Installation and Setup
+
+### Prerequisites
+
+- Python 3.11
+- Node.js and npm
+- Conda or another Python environment manager
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/SanskarSinghSengar/deep-pharma-multimodal-intelligence.git
+
+cd deep-pharma-multimodal-intelligence
+```
+
+### 2. Set up the Python environment
 
 ```powershell
+conda create -n ddi_ai python=3.11 -y
+
 conda activate ddi_ai
 ```
 
-## Device diagnostics
-
-The centralized device helper supports `auto`, `cuda`, and `cpu`. `auto` chooses CUDA when PyTorch reports it available and CPU otherwise. Explicitly requesting unavailable CUDA raises a clear error.
+### 3. Install Python dependencies
 
 ```powershell
-python scripts/check_device.py
-python scripts/check_device.py --device cpu
-python scripts/check_device.py --device cuda
+python -m pip install --upgrade pip
+
+pip install -r requirements.txt
 ```
 
-The diagnostic reports the PyTorch/CUDA build, visible GPU, memory, selected device, and result of a small tensor operation.
+### 4. Configure environment variables
 
-## Configuration and logging
+Create a local `.env` file using `.env.example` as a reference.
 
-Defaults live in [configs/app.toml](configs/app.toml). Environment overrides are supported through `DDI_DEVICE`, `DDI_LOG_LEVEL`, `DDI_LOG_FORMAT`, and `DDI_CONFIG_FILE`. `.env.example` documents the supported variables; Phase 0 reads values from the process environment and does not automatically load a `.env` file. Secrets and local environment files are ignored by Git. Logging supports JSON and readable text output.
+Add the required configuration values according to the actual application setup.
 
-## Project layout
+Never commit `.env` or private credentials.
 
-```text
-configs/                 Runtime configuration
-data/                    Raw, interim, processed, and external data (ignored)
-artifacts/                Reports, checkpoints, and experiment outputs (ignored)
-src/ddi_platform/         Reusable Python package
-scripts/                  Developer and project commands
-tests/                    Lightweight standard-library test suite
-docs/                     Project specification and documentation
-```
+### 5. Start the backend
 
-The dataset must be audited before preprocessing or model work. Follow `AGENTS.md` and `docs/CODEX_DDI_MASTER_SPEC.md` for the staged implementation and architecture requirements.
-
-## Phase 0 smoke tests
-
-Run the standard-library test suite from the repository root:
+From the project root:
 
 ```powershell
-python -m unittest discover -s tests -v
+$env:PYTHONPATH="$PWD\src"
+
+$env:DDI_DEVICE="auto"
+
+python -m uvicorn ddi_platform.api:app --app-dir src --host 127.0.0.1 --port 8000
 ```
 
-Tests cover configuration overrides, logging setup, device selection, and small CPU/CUDA tensor computations (the CUDA test is skipped when no CUDA device is available).
+The backend will be available at:
 
-## Multi-task training and submission
+**API:** http://127.0.0.1:8000
 
-The final model is already trained at `artifacts/checkpoints/multitask_final_20261014/`. The web application loads that full-data checkpoint and its matching fitted TruncatedSVD adapter. Do not use fold checkpoints for live prediction.
+**Swagger Documentation:** http://127.0.0.1:8000/docs
 
-```powershell
-python scripts/predict_multitask_submission.py --checkpoint artifacts/checkpoints/multitask_final_20261014/model.pt --pharmacology-adapter artifacts/checkpoints/multitask_final_20261014/pharmacology_adapter.pkl --output artifacts/submissions/submission_final_20261014.csv --device auto
-```
+### 6. Start the frontend
 
-The prediction script checks row count, Pair_ID order, and column order against `sample_submission.csv`; the saved adapter preserves the exact full-data SVD preprocessing.
-
-## End-to-end application
-
-Install the app extra in the existing Python environment and the frontend dependencies once:
+Open another terminal:
 
 ```powershell
-python -m pip install -e ".[app]"
 cd frontend
+
 npm install
-cd ..
+
+npm run dev
 ```
 
-Optional: build the local target-free pharmacology evidence index with `python scripts/ingest_rag.py`. Without it, the API builds an in-memory index at startup. This corpus is dataset-derived TF-IDF/BM25 evidence, not external or independently verified clinical sources.
+The frontend will be available at:
 
-Start the backend from the repository root with `python -m uvicorn ddi_platform.api:app --app-dir src --host 127.0.0.1 --port 8000`. Start the UI in another terminal with `cd frontend` then `npm run dev -- --host 127.0.0.1`. Set `VITE_API_BASE_URL` only if the backend is not at `http://localhost:8000`.
+**http://localhost:5173**
 
-The dataset has no drug-name fields. The selector prefers verified INN/generic synonyms, then readable PubChem compound titles; it does not use systematic IUPAC names as selection labels. Each name is associated with a PubChem CID whose stereochemistry-aware SMILES matches one of the 983 train/test catalogue structures. Successful name mappings are cached in `artifacts/cache/pubchem_names.json`; unresolved entries remain searchable by molecule ID. To fill or refresh catalogue mappings, run `python scripts/resolve_catalog_names.py` (requires PubChem access). A valid supplied SMILES outside the catalogue is accepted with missing pharmacology features and no local evidence or name lookup. Set `DDI_LLM_PROVIDER=openai`, `DDI_LLM_MODEL`, and `DDI_LLM_API_KEY` for OpenAI, or use `DDI_LLM_PROVIDER=ollama`, `DDI_LLM_MODEL`, and an optional `DDI_LLM_BASE_URL`. If no provider is configured, predictions and retrieved excerpts still work and the UI labels generated explanation as unavailable.
+Keep the backend and frontend terminals running simultaneously.
 
-## Safety and scope
+### 7. Production frontend build
 
-This system is a research prototype, not clinical guidance. Model predictions are computational estimates, evidence summaries are tied to retrieved sources, and neither should be used as a substitute for a licensed clinician, pharmacist, drug label, or official clinical guidance.
+From the frontend directory:
+
+```bash
+npm run build
+```
+
+## Model Training and Evaluation
+
+The project includes scripts for model training, evaluation, baseline experimentation, device checks, and prediction.
+
+The research pipeline explores:
+
+- Molecular feature extraction.
+- Drug-level representation learning.
+- Drug-pair feature construction.
+- Siamese multitask learning.
+- Multimodal feature integration.
+- Model evaluation and prediction.
+
+Refer to the actual scripts and their argument definitions before running training or evaluation.
+
+Model training can require significant computational resources and access to the authorized dataset and preprocessing artifacts.
+
+## Evaluation and Research Considerations
+
+The project includes existing evaluation and audit reports.
+
+Saved grouped five-fold out-of-fold metrics are documented in the project's research artifacts.
+
+These metrics should be interpreted as validation results, not independent test-set performance.
+
+An architecture audit also documents an inner-validation leakage concern in one research-upgrade feature construction path.
+
+This limitation is important when interpreting the corresponding experimental results.
+
+The project therefore distinguishes between:
+
+- Implemented model functionality.
+- Existing validation results.
+- Experimental research pathways.
+- Known methodological limitations.
+
+Further leakage-safe evaluation and independent validation remain important areas of research.
+
+## Data and Model Artifacts
+
+The project uses drug-related training and test data for model development and evaluation.
+
+Raw datasets, competition files, private mappings, and restricted resources are intentionally excluded from the public repository.
+
+Required model checkpoints and preprocessing bundles may also be excluded because of their size and unresolved redistribution permissions.
+
+Users must obtain authorized data and model artifacts separately or reproduce them using the documented pipeline.
+
+**Do not distribute restricted competition datasets or private model artifacts.**
+
+## Limitations
+
+- Prediction quality depends on the selected model and available molecular and pharmacological information.
+- Model outputs are computational predictions, not confirmed clinical outcomes.
+- Dataset-derived evidence retrieval should not be interpreted as independently verified external clinical evidence.
+- LLM-generated explanations, where enabled, are optional and should not be treated as authoritative medical guidance.
+- Certain research pathways require further leakage-safe validation.
+- Reproduction depends on obtaining compatible datasets and model artifacts.
+
+**This project is intended for research and educational purposes. It is not a clinical decision-making system and should not replace professional medical judgment.**
+
+## Future Work
+
+Potential directions for further development include:
+
+- More extensive leakage-safe evaluation.
+- Improved molecular graph representation learning.
+- Expanded multimodal feature fusion.
+- Better model calibration and uncertainty estimation.
+- More comprehensive external validation.
+- Enhanced explainability and evidence verification.
+- Improved deployment and inference efficiency.
+
+## Research Context
+
+This project investigates the application of multimodal machine learning and Siamese representation learning to computational drug–drug interaction prediction.
+
+It aims to explore how molecular structure and pharmacological information can be combined to support more informative drug-pair prediction systems.
+
+## Author
+
+**Sanskar Sengar**
+
+Generative AI Engineer | LLM & Applied Machine Learning
+
+B.Tech, Computer Science and Engineering  
+Specialization in Artificial Intelligence  
+Bennett University
+
+- GitHub: [SanskarSinghSengar](https://github.com/SanskarSinghSengar)
+- LinkedIn: [Sanskar Sengar](https://linkedin.com/in/sanskar-singh-sengar-04485a238)
+- Portfolio: [sanskarsengar.lovable.app](https://sanskarsengar.lovable.app)
+
+## Acknowledgements
+
+This project builds upon open-source machine learning, deep learning, molecular processing, and web development technologies.
+
+Acknowledgements and dataset citations should be added according to the actual sources, licenses, and research contributions used in the project.
+
+---
+
+<p align="center">
+
+**Deep Pharma Multimodal Intelligence**
+
+*Exploring the intersection of molecular science and artificial intelligence.*
+
+</p>
